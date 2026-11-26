@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pesquisa de Mercado | Bruna Antunes</title>
+  <meta name="description" content="Projeto: app de pesquisa de mercado em campo para uma farmacêutica multinacional, com fluxo curto, formulários rápidos e modo offline, em low-code, por Bruna Antunes.">
+  <meta property="og:title" content="Pesquisa de Mercado | Bruna Antunes">
+  <meta property="og:description" content="As pesquisas de mercado de uma farmacêutica saíram do papel e viraram um app simples para o trabalho de campo.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') d.setAttribute('lang', 'en');
+      d.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Open+Sans:wght@400;600;700&family=Jost:wght@200&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/case.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name">Pesquisa de Mercado</span>
+    <span class="loader__count">0</span>
+  </div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-i18n="cursor.view">Ver projeto</span></div>
+
+  <header class="header">
+    <a href="../index.html" class="logo" aria-label="Bruna Antunes — início">
+      <span class="brand-sign" data-brand-sign="header"></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html" class="nav__link" data-i18n="nav.home">Home</a>
+      <a href="../projetos.html" class="nav__link" data-i18n="nav.work">Projetos</a>
+      <a href="../index.html#sobre" class="nav__link" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" class="nav__link" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro" data-i18n-aria="theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="../index.html" data-i18n="nav.home">Home</a>
+    <a href="../projetos.html" data-i18n="nav.work">Projetos</a>
+    <a href="../index.html#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#contato" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main id="conteudo">
+    <!-- ============ CAPA ============ -->
+    <section class="hero hero--case">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <a href="../projetos.html#produtos" class="back reveal-up">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span class="pt">Todos os projetos</span><span class="en">All projects</span>
+        </a>
+        <p class="eyebrow reveal-up"><span class="pt">Produtos Digitais · Saúde · App de pesquisa em campo</span><span class="en">Digital Products · Healthcare · Field research app</span></p>
+        <h1 class="hero__title case__title" aria-label="Pesquisa de Mercado">
+          <span class="line"><span class="split">Pesquisa de</span></span>
+          <span class="line"><span class="split">Mercado</span></span>
+        </h1>
+        <p class="case__subtitle reveal-up">
+          <span class="pt">As pesquisas de mercado de uma farmacêutica multinacional saíram do papel e viraram um app simples, rápido de preencher durante a visita a hospitais e farmácias.</span>
+          <span class="en">A multinational pharma company's market research moved off paper into a simple app, quick to fill in while visiting hospitals and pharmacies.</span>
+        </p>
+        <div class="result-badge reveal-up">
+          <span class="result-badge__num" data-count="5">0</span>
+          <span class="result-badge__label"><span class="pt">países da América Latina usando o app</span><span class="en">Latin American countries using the app</span></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="case__cover media-reveal">
+        <img src="../assets/img/pesquisa/capa.jpg" alt="Cinco telas do app: pesquisa qualitativa, menu principal, abertura, produtos disponíveis e histórico">
+      </figure>
+    </div>
+
+    <!-- ============ VISÃO GERAL ============ -->
+    <section class="case-section" id="visao-geral">
+      <div class="container case-grid">
+        <dl class="meta">
+          <div class="meta__item reveal-up"><dt><span class="pt">Cliente</span><span class="en">Client</span></dt>
+            <dd><span class="pt">Farmacêutica multinacional</span><span class="en">Multinational pharma company</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Empresa</span><span class="en">Company</span></dt><dd><span class="pt">Empresa de tecnologia</span><span class="en">Technology company</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Prazo</span><span class="en">Timeline</span></dt><dd><span class="pt">2 semanas · 2023</span><span class="en">2 weeks · 2023</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Plataforma</span><span class="en">Platform</span></dt>
+            <dd><span class="pt">Low-code · celular e tablet</span><span class="en">Low-code · phone and tablet</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Países</span><span class="en">Countries</span></dt>
+            <dd><span class="pt">Argentina, Chile, Colômbia, Peru e Uruguai</span><span class="en">Argentina, Chile, Colombia, Peru and Uruguay</span></dd></div>
+        </dl>
+
+        <div class="case-body">
+          <p class="lead-text reveal-up">
+            <span class="pt">Agentes da empresa visitam hospitais e farmácias para registrar quais medicamentos são mais vendidos e procurados, e quem são os profissionais que indicam cada um. Tudo era anotado em papel e planilhas. Desenhei um app com um fluxo curto e formulários rápidos de preencher, que funciona até sem internet.</span>
+            <span class="en">The company's agents visit hospitals and pharmacies to record which medicines sell and are requested most, and which professionals recommend each one. Everything was noted on paper and spreadsheets. I designed an app with a short flow and quick forms, which works even offline.</span>
+          </p>
+          <div class="role reveal-up">
+            <h2 class="role__label"><span class="pt">Meu papel</span><span class="en">My role</span></h2>
+            <p><span class="pt">UX/UI Designer, do fluxo às telas no celular e no tablet.</span>
+              <span class="en">UX/UI Designer, from the flow to the phone and tablet screens.</span></p>
+            <ul class="chips"><li><span class="pt">Fluxo</span><span class="en">Flow</span></li><li><span class="pt">Formulários</span><span class="en">Forms</span></li><li>UI</li><li><span class="pt">Testes</span><span class="en">Testing</span></li><li>Low-code</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 PROBLEMA ============ -->
+    <section class="case-section" id="problema">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>01</span> <span class="pt">O problema</span><span class="en">The problem</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Pesquisas em <em>papel e planilhas</em></span><span class="en">Research on <em>paper and spreadsheets</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">O agente anotava as respostas durante a visita e, depois, alguém precisava passar tudo para o computador e juntar os dados de cinco países.</span>
+            <span class="en">Agents wrote answers down during the visit, and someone later had to type everything in and merge data from five countries.</span></p>
+        </header>
+
+        <div class="learnings">
+          <article class="learning reveal-up"><span class="learning__n">01</span><h3><span class="pt">Informação perdida</span><span class="en">Lost information</span></h3>
+            <p><span class="pt">Formulários extraviados, campos em branco e anotações difíceis de ler.</span><span class="en">Misplaced forms, blank fields and hard-to-read notes.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">02</span><h3><span class="pt">Dados atrasados</span><span class="en">Late data</span></h3>
+            <p><span class="pt">Os dados demoravam a chegar, e as decisões eram tomadas com informação antiga.</span><span class="en">Data took a long time to arrive, so decisions relied on old information.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">03</span><h3><span class="pt">Trabalho manual</span><span class="en">Manual work</span></h3>
+            <p><span class="pt">Tudo era digitado de novo e consolidado à mão, país por país.</span><span class="en">Everything was retyped and merged by hand, country by country.</span></p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 FLUXO ============ -->
+    <section class="case-section" id="fluxo">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>02</span> <span class="pt">O fluxo</span><span class="en">The flow</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">A pesquisa cabe <em>em uma visita</em></span><span class="en">The survey fits <em>in one visit</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Transformei o formulário de papel em um fluxo linear e curto, que o agente segue sem pensar. Os dados do local são preenchidos uma única vez, no início, e as duas pesquisas começam do mesmo jeito.</span>
+            <span class="en">I turned the paper form into a short, linear flow agents can follow without thinking. Location details are filled in once, at the start, and both surveys begin the same way.</span></p>
+        </header>
+
+        <div class="flow">
+          <ol class="flow__steps">
+            <li class="flow__step"><span>1</span><p><span class="pt">Entrar no app</span><span class="en">Sign in</span></p></li>
+            <li class="flow__step"><span>2</span><p><span class="pt">Escolher a pesquisa: qualitativa ou quantitativa</span><span class="en">Pick the survey: qualitative or quantitative</span></p></li>
+            <li class="flow__step"><span>3</span><p><span class="pt">Informar o local: país, canal, instituição e cidade</span><span class="en">Enter the location: country, channel, institution and city</span></p></li>
+            <li class="flow__step"><span>4</span><p><span class="pt">Responder e guardar, mesmo sem internet</span><span class="en">Answer and save, even offline</span></p></li>
+            <li class="flow__step"><span>5</span><p><span class="pt">Consultar no histórico</span><span class="en">Look it up in the history</span></p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 TELAS ============ -->
+    <section class="case-section case-section--tint" id="telas">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>03</span> <span class="pt">Telas</span><span class="en">Screens</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Feito para <em>preencher rápido</em></span><span class="en">Built to <em>fill in fast</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Duas ações grandes no menu, listas de seleção no lugar de campos de texto para evitar erros de digitação, e os botões Anterior e Guardar sempre no mesmo lugar, ao alcance do polegar. Uma interface em azul, com fundo claro nos formulários para facilitar a leitura.</span>
+            <span class="en">Two large actions on the menu, dropdowns instead of text fields to avoid typos, and the Back and Save buttons always in the same place, within thumb reach. A blue interface with light form backgrounds for easy reading.</span></p>
+        </header>
+
+        <div class="app-row">
+          <figure class="reveal-up"><img src="../assets/img/pesquisa/tela-menu.webp" alt="Menu principal com os botões Pesquisa Qualitativa e Pesquisa Quantitativa" width="414" height="868" loading="lazy"><figcaption><span class="pt">Menu principal</span><span class="en">Main menu</span></figcaption></figure>
+          <figure class="reveal-up"><img src="../assets/img/pesquisa/tela-qualitativa.webp" alt="Pesquisa qualitativa com dados da instituição e lista de decisores" width="414" height="868" loading="lazy"><figcaption><span class="pt">Pesquisa qualitativa</span><span class="en">Qualitative survey</span></figcaption></figure>
+          <figure class="reveal-up"><img src="../assets/img/pesquisa/tela-produtos.webp" alt="Cadastro de produto disponível com listas de seleção" width="414" height="868" loading="lazy"><figcaption><span class="pt">Produtos disponíveis</span><span class="en">Available products</span></figcaption></figure>
+          <figure class="reveal-up"><img src="../assets/img/pesquisa/tela-historico.webp" alt="Histórico de pesquisas com abas, busca e lista de visitas" width="414" height="868" loading="lazy"><figcaption><span class="pt">Histórico</span><span class="en">History</span></figcaption></figure>
+        </div>
+
+        <h3 class="screen-group reveal-up"><span>Tablet</span> <span class="pt">O mesmo fluxo na tela maior</span><span class="en">The same flow on a bigger screen</span></h3>
+        <div class="tablet-row">
+          <figure class="reveal-up"><img src="../assets/img/pesquisa/tablet-login.webp" alt="Login no tablet" width="870" height="1230" loading="lazy"></figure>
+          <figure class="reveal-up"><img src="../assets/img/pesquisa/tablet-qualitativa.webp" alt="Início da pesquisa qualitativa no tablet, com os dados do local" width="870" height="1230" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 RESULTADOS ============ -->
+    <section class="case-section" id="resultados">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>04</span> <span class="pt">Resultados e aprendizados</span><span class="en">Results and learnings</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Todas as pesquisas <em>pelo app</em></span><span class="en">Every survey <em>in the app</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">O app foi lançado e todas as pesquisas passaram a ser feitas por ele, nos cinco países. O papel e as planilhas saíram do processo, e os dados passaram a chegar organizados, sem perdas e sem a etapa manual de consolidação.</span>
+            <span class="en">The app launched and every survey moved to it, in all five countries. Paper and spreadsheets left the process, and data now arrives organised, with no losses and no manual merging step.</span></p>
+        </header>
+
+        <div class="learnings">
+          <article class="learning reveal-up"><span class="learning__n">01</span><h3><span class="pt">Simples é uma decisão</span><span class="en">Simple is a decision</span></h3>
+            <p><span class="pt">Em duas semanas, o foco foi resolver bem o essencial: um fluxo curto e formulários fáceis.</span><span class="en">In two weeks, the focus was solving the essentials well: a short flow and easy forms.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">02</span><h3><span class="pt">O contexto define o produto</span><span class="en">Context shapes the product</span></h3>
+            <p><span class="pt">Pensar na visita real, com pouco tempo e sinal ruim, levou ao modo offline e aos campos de seleção.</span><span class="en">Thinking about the real visit, with little time and poor signal, led to offline mode and dropdowns.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">03</span><h3><span class="pt">Formulários merecem teste</span><span class="en">Forms deserve testing</span></h3>
+            <p><span class="pt">Testado com os agentes antes do lançamento: pequenos ajustes contam quando a pesquisa se repete centenas de vezes.</span><span class="en">Tested with agents before launch: small tweaks matter when a survey is repeated hundreds of times.</span></p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMO PROJETO + CONTATO ============ -->
+    <a href="clic.html" class="next-project" data-cursor>
+      <div class="container">
+        <p class="eyebrow"><span class="pt">Próximo projeto</span><span class="en">Next project</span></p>
+        <p class="next-project__title">Clic
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+      </div>
+    </a>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="contact.eyebrow">Contato</p>
+        <h2 class="contact__title">
+          <span class="line"><span class="split" data-i18n="contact.t1">Vamos criar</span></span>
+          <span class="line"><em class="split" data-i18n="contact.t2">algo juntos?</em></span>
+        </h2>
+        <div class="contact__links">
+          <a href="mailto:antunessbrunaa@gmail.com" class="contact__mail magnetic">antunessbrunaa@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span class="year">2026</span> Bruna Antunes</p>
+      <p data-i18n="footer.made">Desenhado com cuidado no Brasil</p>
+      <a href="#" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../js/brand.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

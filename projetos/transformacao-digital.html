@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Transformação Digital | Bruna Antunes</title>
+  <meta name="description" content="Projeto: transformação digital de um instituto de saúde, com um app principal e seis apps de gestão em low-code, design system único e uma cor por app, por Bruna Antunes.">
+  <meta property="og:title" content="Transformação Digital | Bruna Antunes">
+  <meta property="og:description" content="A operação de um instituto de saúde saiu das planilhas e do papel e virou um ecossistema de apps.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') d.setAttribute('lang', 'en');
+      d.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Open+Sans:wght@400;600;700&family=Jost:wght@200&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/case.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name">Transformação Digital</span>
+    <span class="loader__count">0</span>
+  </div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-i18n="cursor.view">Ver projeto</span></div>
+
+  <header class="header">
+    <a href="../index.html" class="logo" aria-label="Bruna Antunes — início">
+      <span class="brand-sign" data-brand-sign="header"></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html" class="nav__link" data-i18n="nav.home">Home</a>
+      <a href="../projetos.html" class="nav__link" data-i18n="nav.work">Projetos</a>
+      <a href="../index.html#sobre" class="nav__link" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" class="nav__link" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro" data-i18n-aria="theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="../index.html" data-i18n="nav.home">Home</a>
+    <a href="../projetos.html" data-i18n="nav.work">Projetos</a>
+    <a href="../index.html#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#contato" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main id="conteudo">
+    <!-- ============ CAPA ============ -->
+    <section class="hero hero--case">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <a href="../projetos.html#produtos" class="back reveal-up">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span class="pt">Todos os projetos</span><span class="en">All projects</span>
+        </a>
+        <p class="eyebrow reveal-up"><span class="pt">Produtos Digitais · Saúde · Ecossistema de apps</span><span class="en">Digital Products · Healthcare · App ecosystem</span></p>
+        <h1 class="hero__title case__title" aria-label="Transformação Digital">
+          <span class="line"><span class="split">Transformação</span></span>
+          <span class="line"><span class="split">Digital</span></span>
+        </h1>
+        <p class="case__subtitle reveal-up">
+          <span class="pt">A operação de um instituto de saúde saiu das planilhas e do papel e virou um ecossistema de apps: um app principal e seis apps de gestão.</span>
+          <span class="en">A health institute's operations moved off spreadsheets and paper into an app ecosystem: one main app and six management apps.</span>
+        </p>
+        <div class="result-badge reveal-up">
+          <span class="result-badge__num" data-count="7">0</span>
+          <span class="result-badge__label"><span class="pt">apps com um design system único</span><span class="en">apps sharing one design system</span></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="case__cover media-reveal">
+        <img src="../assets/img/instituto-saude/capa.jpg" alt="Telas iniciais dos apps de equipamentos, ambulâncias, app principal, gestor hospitalar e gestão multidisciplinar">
+      </figure>
+    </div>
+
+    <!-- ============ VISÃO GERAL ============ -->
+    <section class="case-section" id="visao-geral">
+      <div class="container case-grid">
+        <dl class="meta">
+          <div class="meta__item reveal-up"><dt><span class="pt">Cliente</span><span class="en">Client</span></dt>
+            <dd><span class="pt">Instituto que administra hospitais e serviços de saúde pública</span><span class="en">Institute that runs hospitals and public health services</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Empresa</span><span class="en">Company</span></dt><dd><span class="pt">Empresa de tecnologia</span><span class="en">Technology company</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Prazo</span><span class="en">Timeline</span></dt><dd><span class="pt">3 meses · 2022</span><span class="en">3 months · 2022</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Plataforma</span><span class="en">Platform</span></dt>
+            <dd><span class="pt">Aplicativos mobile em low-code</span><span class="en">Mobile apps built in low-code</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Entregas</span><span class="en">Deliverables</span></dt>
+            <dd><span class="pt">App principal + 6 apps de gestão e um design system</span><span class="en">Main app + 6 management apps and a design system</span></dd></div>
+        </dl>
+
+        <div class="case-body">
+          <p class="lead-text reveal-up">
+            <span class="pt">Inventário em planilhas, ambulâncias agendadas à mão, escalas em papel e políticas espalhadas em arquivos. Conversei com os gestores de cada área e transformei cada rotina em um app rápido e prático, todos reunidos em um app principal.</span>
+            <span class="en">Inventory in spreadsheets, ambulances booked by hand, rosters on paper and policies scattered across files. I talked to each area's managers and turned every routine into a quick, practical app, all gathered in one main app.</span>
+          </p>
+          <div class="role reveal-up">
+            <h2 class="role__label"><span class="pt">Meu papel</span><span class="en">My role</span></h2>
+            <p><span class="pt">UX/UI Designer, com o Product Owner, o analista de requisitos e os gestores de cada área.</span>
+              <span class="en">UX/UI Designer, with the Product Owner, the requirements analyst and each area's managers.</span></p>
+            <ul class="chips"><li>Discovery</li><li><span class="pt">Arquitetura</span><span class="en">Architecture</span></li><li>Design System</li><li>UI</li><li><span class="pt">Testes</span><span class="en">Testing</span></li><li>Low-code</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 PROBLEMA ============ -->
+    <section class="case-section" id="problema">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>01</span> <span class="pt">O problema</span><span class="en">The problem</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Uma operação em <em>planilhas e papel</em></span><span class="en">Operations run on <em>spreadsheets and paper</em></span></h2>
+        </header>
+
+        <div class="learnings learnings--4">
+          <article class="learning reveal-up"><span class="learning__n">01</span><h3><span class="pt">Informação desatualizada</span><span class="en">Outdated information</span></h3>
+            <p><span class="pt">Uma planilha alterada por uma pessoa não chegava às outras.</span><span class="en">A spreadsheet changed by one person never reached the others.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">02</span><h3><span class="pt">Pouco controle</span><span class="en">Little control</span></h3>
+            <p><span class="pt">Difícil saber onde estava um equipamento ou quem estava de plantão.</span><span class="en">Hard to know where equipment was or who was on shift.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">03</span><h3><span class="pt">Retrabalho</span><span class="en">Rework</span></h3>
+            <p><span class="pt">Dados copiados do papel para a planilha, e de uma planilha para outra.</span><span class="en">Data copied from paper to spreadsheet, and from one spreadsheet to another.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">04</span><h3><span class="pt">Processos lentos</span><span class="en">Slow processes</span></h3>
+            <p><span class="pt">Uma troca de escala ou um inventário levavam muito mais tempo do que deveriam.</span><span class="en">A shift swap or an inventory took far longer than it should.</span></p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 DESCOBERTA E ESTRATÉGIA ============ -->
+    <section class="case-section" id="estrategia">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>02</span> <span class="pt">Descoberta e estratégia</span><span class="en">Discovery and strategy</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Um hub e <em>seis apps</em></span><span class="en">One hub and <em>six apps</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Fiz rodadas de conversa com os gestores de cada área, sempre com o mesmo roteiro: como o processo funciona hoje, onde ele trava e como seria um dia ideal. Em todas apareceu o mesmo padrão: as equipes não precisavam de sistemas complexos, e sim de apps rápidos e práticos.</span>
+            <span class="en">I ran conversations with each area's managers, always with the same script: how the process works today, where it gets stuck and what an ideal day would look like. The same pattern showed up every time: teams didn't need complex systems, but quick, practical apps.</span></p>
+        </header>
+
+        <figure class="shot eco-shot media-reveal"><img src="../assets/img/instituto-saude/ecossistema.png" alt="Diagrama: um app principal reúne os seis apps de gestão, cada um com sua cor" loading="lazy"></figure>
+        <p class="insight reveal-up"><span class="pt">Em vez de um sistema gigante, um app pequeno e focado para cada área, com uma só porta de entrada. No low-code, cada app pôde ser desenhado, testado e lançado no seu ritmo.</span>
+          <span class="en">Instead of one giant system, a small, focused app for each area, with a single front door. In low-code, each app could be designed, tested and launched at its own pace.</span></p>
+      </div>
+    </section>
+
+    <!-- ============ 03 OS SEIS APPS ============ -->
+    <section class="case-section" id="apps">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>03</span> <span class="pt">Os seis apps</span><span class="en">The six apps</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Do papel para <em>o celular</em></span><span class="en">From paper to <em>the phone</em></span></h2>
+        </header>
+
+        <div class="bt">
+          <div class="bt__row bt__row--head" aria-hidden="true"><span>App</span><span><span class="pt">Antes</span><span class="en">Before</span></span><span><span class="pt">Com o app</span><span class="en">With the app</span></span></div>
+          <div class="bt__row reveal-up"><strong><span class="pt">Gestão de Equipamentos</span><span class="en">Equipment Management</span></strong><p class="bt__old"><span class="pt">Inventário em planilhas, sem saber onde estava cada equipamento</span><span class="en">Inventory in spreadsheets, not knowing where each item was</span></p><p class="bt__new"><span class="pt">Cadastro, localização e inventário pelo celular</span><span class="en">Registration, location and inventory on the phone</span></p></div>
+          <div class="bt__row reveal-up"><strong><span class="pt">Gestão de Ambulâncias</span><span class="en">Ambulance Management</span></strong><p class="bt__old"><span class="pt">Agendamentos anotados à mão e pouco controle sobre o uso</span><span class="en">Bookings written by hand and little control over use</span></p><p class="bt__new"><span class="pt">Agendamento e controle do tempo de uso de cada ambulância</span><span class="en">Booking and usage-time tracking for each ambulance</span></p></div>
+          <div class="bt__row reveal-up"><strong><span class="pt">Gestor Hospitalar</span><span class="en">Hospital Manager</span></strong><p class="bt__old"><span class="pt">Protocolos e rubricas espalhados em papéis e arquivos</span><span class="en">Protocols and sign-offs scattered across paper and files</span></p><p class="bt__new"><span class="pt">Gestão dos hospitais, com protocolos e rubricas em um só lugar</span><span class="en">Hospital management, with protocols and sign-offs in one place</span></p></div>
+          <div class="bt__row reveal-up"><strong><span class="pt">Gestão de Conteúdo</span><span class="en">Content Management</span></strong><p class="bt__old"><span class="pt">Políticas e informativos dispersos, difíceis de encontrar</span><span class="en">Policies and notices scattered and hard to find</span></p><p class="bt__new"><span class="pt">Conteúdos e políticas centralizados e sempre atualizados</span><span class="en">Content and policies centralised and always up to date</span></p></div>
+          <div class="bt__row reveal-up"><strong><span class="pt">Gestão Multidisciplinar</span><span class="en">Multidisciplinary Management</span></strong><p class="bt__old"><span class="pt">Escalas em papel e trocas combinadas no boca a boca</span><span class="en">Rosters on paper and swaps agreed by word of mouth</span></p><p class="bt__new"><span class="pt">Escala, troca com aprovação do gestor e ponto com crachá</span><span class="en">Rosters, manager-approved swaps and badge clock-in</span></p></div>
+          <div class="bt__row reveal-up"><strong><span class="pt">Educação Continuada</span><span class="en">Continuing Education</span></strong><p class="bt__old"><span class="pt">Treinamentos sobre os sistemas internos sem um canal próprio</span><span class="en">Training on internal systems with no dedicated channel</span></p><p class="bt__new"><span class="pt">Cursos sobre sistemas e ferramentas internas</span><span class="en">Courses on internal systems and tools</span></p></div>
+        </div>
+
+        <div class="flow">
+          <h3 class="case-h3 reveal-up"><span class="pt">Destaque: troca de escala em três passos</span><span class="en">Highlight: shift swap in three steps</span></h3>
+          <ol class="flow__steps flow__steps--3">
+            <li class="flow__step"><span>1</span><p><span class="pt">O colaborador solicita a troca, escolhendo o plantão e o colega</span><span class="en">The employee requests the swap, choosing the shift and the colleague</span></p></li>
+            <li class="flow__step"><span>2</span><p><span class="pt">O colega aceita pelo app</span><span class="en">The colleague accepts in the app</span></p></li>
+            <li class="flow__step"><span>3</span><p><span class="pt">O gestor aprova, e a escala é atualizada para todos</span><span class="en">The manager approves and the roster updates for everyone</span></p></li>
+          </ol>
+        </div>
+        <p class="case-intro reveal-up"><span class="pt">O ponto passou a ser registrado por crachás com chip, lidos por antenas nas unidades. O app precisava mostrar com clareza quando um registro tinha sido feito, e dar valor logo de cara: ver o próprio ponto e a própria escala no celular.</span>
+          <span class="en">Clock-in moved to chip badges read by antennas at each unit. The app had to show clearly when a record was made, and offer value from day one: seeing your own clock-ins and roster on your phone.</span></p>
+      </div>
+    </section>
+
+    <!-- ============ 04 DESIGN SYSTEM E UI ============ -->
+    <section class="case-section case-section--tint" id="telas">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>04</span> <span class="pt">Design system e UI</span><span class="en">Design system and UI</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Uma cor <em>para cada app</em></span><span class="en">One colour <em>per app</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Um design system único, com os mesmos componentes, ícones e navegação: quem aprendia um app já sabia usar os outros. E cada app ganhou a sua cor, para o colaborador saber sempre onde está. O design system partiu dos componentes da própria plataforma low-code.</span>
+            <span class="en">One design system with the same components, icons and navigation: learn one app and you know them all. Each app got its own colour, so people always know where they are. The design system was built from the low-code platform's own components.</span></p>
+        </header>
+
+        <div class="app-row">
+          <figure class="reveal-up"><img src="../assets/img/instituto-saude/app-equipamentos.webp" alt="Home do app de Gestão de Equipamentos, em amarelo" loading="lazy"><figcaption><span class="pt">Equipamentos</span><span class="en">Equipment</span></figcaption></figure>
+          <figure class="reveal-up"><img src="../assets/img/instituto-saude/app-ambulancias.webp" alt="Home do app de Gestão de Ambulâncias, em vermelho" loading="lazy"><figcaption><span class="pt">Ambulâncias</span><span class="en">Ambulances</span></figcaption></figure>
+          <figure class="reveal-up"><img src="../assets/img/instituto-saude/app-hospitalar.webp" alt="Home do app Gestor Hospitalar, em azul" loading="lazy"><figcaption><span class="pt">Gestor Hospitalar</span><span class="en">Hospital Manager</span></figcaption></figure>
+          <figure class="reveal-up"><img src="../assets/img/instituto-saude/app-multidisciplinar.webp" alt="Home do app de Gestão Multidisciplinar, em laranja" loading="lazy"><figcaption><span class="pt">Multidisciplinar</span><span class="en">Multidisciplinary</span></figcaption></figure>
+        </div>
+
+        <h3 class="screen-group reveal-up"><span>Web</span> <span class="pt">Educação Continuada</span><span class="en">Continuing Education</span></h3>
+        <div class="browser reveal-up">
+          <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span><span class="pt">Educação Continuada</span><span class="en">Continuing Education</span></span></div>
+          <div class="browser__screen browser__screen--static">
+            <img src="../assets/img/instituto-saude/educacao-web.jpg" alt="Plataforma de Educação Continuada com banner e categorias de cursos" width="2358" height="1378" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 RESULTADOS ============ -->
+    <section class="case-section" id="resultados">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>05</span> <span class="pt">Teste, resultados e aprendizados</span><span class="en">Testing, results and learnings</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Mais sobre <em>pessoas</em> do que sobre telas</span><span class="en">More about <em>people</em> than screens</span></h2>
+        </header>
+
+        <div class="case-grid">
+          <div class="case-body">
+            <p class="reveal-up"><span class="pt">Cada app foi testado com pelo menos dois usuários reais da área. O maior ajuste não foi de botões, e sim de entendimento: telas iniciais que explicam para que serve cada app, rótulos com os termos que a equipe já usava e chamadas de ação mais diretas.</span>
+              <span class="en">Each app was tested with at least two real users from its area. The biggest change wasn't buttons but understanding: intro screens explaining what each app is for, labels in the team's own words and clearer calls to action.</span></p>
+          </div>
+          <div class="kv kv--wide">
+            <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Ambulâncias</span><span class="en">Ambulances</span></p><p><span class="pt">Mais controle sobre os agendamentos e o tempo de uso</span><span class="en">More control over bookings and usage time</span></p></div>
+            <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Multidisciplinar</span><span class="en">Multidisciplinary</span></p><p><span class="pt">Trocas de escala e registro de ponto mais rápidos</span><span class="en">Faster shift swaps and clock-ins</span></p></div>
+            <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Equipamentos</span><span class="en">Equipment</span></p><p><span class="pt">Inventário feito em menos tempo, de forma mais prática</span><span class="en">Inventory done faster and more easily</span></p></div>
+          </div>
+        </div>
+
+        <div class="learnings">
+          <article class="learning reveal-up"><span class="learning__n">01</span><h3><span class="pt">Pessoas antes de telas</span><span class="en">People before screens</span></h3>
+            <p><span class="pt">O maior desafio foi fazer as equipes trocarem um hábito antigo por um novo.</span><span class="en">The biggest challenge was getting teams to swap an old habit for a new one.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">02</span><h3><span class="pt">Ouvir encurta o caminho</span><span class="en">Listening shortens the path</span></h3>
+            <p><span class="pt">As conversas mostraram onde cada processo travava e evitaram funções desnecessárias.</span><span class="en">The conversations showed where each process got stuck and avoided unnecessary features.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">03</span><h3><span class="pt">Design system em escala</span><span class="en">A design system at scale</span></h3>
+            <p><span class="pt">Com sete apps, garantiu consistência e acelerou cada novo módulo.</span><span class="en">With seven apps, it ensured consistency and sped up every new module.</span></p></article>
+        </div>
+        <p class="case-intro reveal-up"><span class="pt">Os apps foram lançados aos poucos. Saí da empresa antes de acompanhar todos os lançamentos.</span><span class="en">The apps launched gradually. I left the company before following every launch.</span></p>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMO PROJETO + CONTATO ============ -->
+    <a href="sim-maternidade.html" class="next-project" data-cursor>
+      <div class="container">
+        <p class="eyebrow"><span class="pt">Próximo projeto</span><span class="en">Next project</span></p>
+        <p class="next-project__title">SIM Maternidade
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+      </div>
+    </a>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="contact.eyebrow">Contato</p>
+        <h2 class="contact__title">
+          <span class="line"><span class="split" data-i18n="contact.t1">Vamos criar</span></span>
+          <span class="line"><em class="split" data-i18n="contact.t2">algo juntos?</em></span>
+        </h2>
+        <div class="contact__links">
+          <a href="mailto:antunessbrunaa@gmail.com" class="contact__mail magnetic">antunessbrunaa@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span class="year">2026</span> Bruna Antunes</p>
+      <p data-i18n="footer.made">Desenhado com cuidado no Brasil</p>
+      <a href="#" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../js/brand.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

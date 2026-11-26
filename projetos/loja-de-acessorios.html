@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E-commerce Loja de Acessórios | Bruna Antunes</title>
+  <meta name="description" content="Projeto: e-commerce de relógios e acessórios esportivos multimarcas na Tray, com fluxograma, filtros completos e barra de frete grátis no carrinho, por Bruna Antunes.">
+  <meta property="og:title" content="E-commerce Loja de Acessórios | Bruna Antunes">
+  <meta property="og:description" content="Um catálogo grande de relógios e acessórios de marcas renomadas, organizado para o cliente achar o modelo certo em poucos cliques.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') d.setAttribute('lang', 'en');
+      d.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Titillium+Web:wght@400;700&family=Jost:wght@200&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/case.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name">Loja de Acessórios</span>
+    <span class="loader__count">0</span>
+  </div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-i18n="cursor.view">Ver projeto</span></div>
+
+  <header class="header">
+    <a href="../index.html" class="logo" aria-label="Bruna Antunes — início">
+      <span class="brand-sign" data-brand-sign="header"></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html" class="nav__link" data-i18n="nav.home">Home</a>
+      <a href="../projetos.html" class="nav__link" data-i18n="nav.work">Projetos</a>
+      <a href="../index.html#sobre" class="nav__link" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" class="nav__link" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro" data-i18n-aria="theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="../index.html" data-i18n="nav.home">Home</a>
+    <a href="../projetos.html" data-i18n="nav.work">Projetos</a>
+    <a href="../index.html#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#contato" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main id="conteudo">
+    <!-- ============ CAPA ============ -->
+    <section class="hero hero--case">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <a href="../projetos.html#ecommerce" class="back reveal-up">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span class="pt">Todos os projetos</span><span class="en">All projects</span>
+        </a>
+        <p class="eyebrow reveal-up">Web &amp; E-commerce</p>
+        <h1 class="hero__title case__title" aria-label="Loja de Acessórios">
+          <span class="line"><span class="split">Loja de</span></span>
+          <span class="line"><span class="split">Acessórios</span></span>
+        </h1>
+        <p class="case__subtitle reveal-up">
+          <span class="pt">Um catálogo grande de relógios e acessórios de marcas renomadas, organizado para o cliente achar o modelo certo em poucos cliques.</span>
+          <span class="en">A large catalogue of watches and accessories from renowned brands, organised so customers find the right model in a few clicks.</span>
+        </p>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="case__cover media-reveal">
+        <img src="../assets/img/loja-de-acessorios/capa.jpg" alt="Loja de relógios e acessórios em notebook, carrinho lateral e celular">
+      </figure>
+    </div>
+
+    <!-- ============ VISÃO GERAL ============ -->
+    <section class="case-section" id="visao-geral">
+      <div class="container case-grid">
+        <dl class="meta">
+          <div class="meta__item reveal-up"><dt><span class="pt">Cliente</span><span class="en">Client</span></dt>
+            <dd><span class="pt">Loja multimarcas de relógios e acessórios esportivos · Agência</span><span class="en">Multi-brand watch and sports accessories retailer · Agency</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Prazo e plataforma</span><span class="en">Timeline and platform</span></dt><dd><span class="pt">5 dias · 2022 · Tray</span><span class="en">5 days · 2022 · Tray</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Meu papel</span><span class="en">My role</span></dt><dd><span class="pt">Fluxograma, layout completo e style guide</span><span class="en">Flowchart, complete layout and style guide</span></dd></div>
+        </dl>
+
+        <div class="case-body">
+          <p class="lead-text reveal-up">
+            <span class="pt">A loja vendia em marketplaces e queria uma plataforma própria para os clientes explorarem relógios de marcas como Casio, Citizen e Garmin. Comecei pelo fluxograma do site e desenhei uma loja com filtros completos, página de produto detalhada e um carrinho que incentiva o cliente a levar mais.</span>
+            <span class="en">The retailer sold on marketplaces and wanted its own platform for customers to explore watches from brands like Casio, Citizen and Garmin. I started with the site flowchart and designed a store with complete filters, a detailed product page and a cart that encourages customers to buy more.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 PROBLEMA ============ -->
+    <section class="case-section" id="problema">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>01</span> <span class="pt">O problema</span><span class="en">The problem</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Um catálogo grande <em>sem identidade</em></span><span class="en">A large catalogue <em>with no identity</em></span></h2>
+        </header>
+        <div class="case-grid">
+          <div></div>
+          <div class="case-body">
+            <p class="reveal-up"><span class="pt">Relógios clássicos, esportivos, smartwatches e acessórios, de várias marcas. Nos marketplaces, eles ficavam misturados com os de outros vendedores. O público, homens de 29 a 42 anos que comparam modelos e especificações, precisava filtrar e conferir detalhes antes de decidir.</span>
+              <span class="en">Classic and sports watches, smartwatches and accessories, from many brands. On marketplaces, they were mixed with other sellers' products. The audience, men aged 29 to 42 who compare models and specs, needed to filter and check details before deciding.</span></p>
+          </div>
+        </div>
+
+        <blockquote class="challenge reveal-up">
+          <p class="challenge__label"><span class="pt">Desafio de design</span><span class="en">Design challenge</span></p>
+          <p class="challenge__text"><span class="pt">Como transformar um catálogo grande e variado em uma loja própria, fácil de explorar e com a cara de quem entende de relógios?</span>
+            <span class="en">How might we turn a large, varied catalogue into a store of its own, easy to explore and with the feel of a watch expert?</span></p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ 02 SOLUÇÃO ============ -->
+    <section class="case-section" id="solucao">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>02</span> <span class="pt">A solução</span><span class="en">The solution</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Estrutura <em>antes de tela</em></span><span class="en">Structure <em>before screens</em></span></h2>
+        </header>
+
+        <div class="flowchart reveal-up" aria-label="Fluxograma do site">
+          <div class="flowchart__root">Home</div>
+          <div class="flowchart__branches">
+            <div class="flowchart__col"><span class="flowchart__node"><span class="pt">Categorias</span><span class="en">Categories</span></span><span class="flowchart__leaf">Cat 01 · Cat 02 · Cat 03 · Cat 04</span></div>
+            <div class="flowchart__col"><span class="flowchart__node">Login</span><span class="flowchart__leaf"><span class="pt">Entrar · Cadastre-se</span><span class="en">Sign in · Sign up</span></span></div>
+            <div class="flowchart__col"><span class="flowchart__node"><span class="pt">Carrinho</span><span class="en">Cart</span></span><span class="flowchart__leaf">Checkout</span></div>
+          </div>
+        </div>
+        <p class="case-intro reveal-up flowchart__note"><span class="pt">Antes de desenhar, organizei a estrutura num fluxograma: com um catálogo tão grande, nenhum produto podia ficar escondido e o checkout precisava estar sempre a poucos cliques.</span><span class="en">Before designing, I mapped the structure in a flowchart: with such a large catalogue, no product could stay hidden and checkout always had to be a few clicks away.</span></p>
+
+        <div class="ux-block ux-block--phone">
+          <figure class="shot filter-shot media-reveal"><img src="../assets/img/loja-de-acessorios/filtro.jpg" alt="Painel de filtros por gênero, marca, cor, estilo, coleção e preço" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Filtros para um catálogo grande</span><span class="en">Filters for a large catalogue</span></strong><span class="pt">Gênero, marca, cor, estilo, coleção e preço, com contagem de produtos, "Filtros selecionados" e "Aplicar filtro". Centenas de produtos viram uma lista curta.</span><span class="en">Gender, brand, colour, style, collection and price, with product counts, "Selected filters" and "Apply filter". Hundreds of products become a short list.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Barra de frete grátis no carrinho</span><span class="en">Free-shipping bar in the cart</span></strong><span class="pt">O carrinho lateral mostra quanto falta para o frete grátis. Em vez de surpresa no checkout, o frete vira incentivo para levar mais um item.</span><span class="en">The side cart shows how much is left for free shipping. Instead of a checkout surprise, shipping becomes an incentive to add one more item.</span>
+              <figure class="shot cart-mini media-reveal"><img src="../assets/img/loja-de-acessorios/carrinho.jpg" alt="Carrinho lateral com barra de progresso para o frete grátis" loading="lazy"></figure></li>
+          </ul>
+        </div>
+
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/loja-de-acessorios/produto.jpg" alt="Página de produto com galeria, tamanhos, cores, Comprar, frete e abas de informação" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Produto detalhado</span><span class="en">Detailed product page</span></strong><span class="pt">Fotos grandes do mostrador e da pulseira, variações em miniatura e abas de descrição, características, garantia e formas de pagamento, sem rolar uma página enorme.</span><span class="en">Large photos of the dial and strap, thumbnail variations and tabs for description, specs, warranty and payment, without scrolling a huge page.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Marcas em destaque</span><span class="en">Featured brands</span></strong><span class="pt">Na home, banners por marca e Compre por Marca, porque a marca é um dos principais motivos de compra.</span><span class="en">On the home page, brand banners and Shop by Brand, because the brand is a key reason to buy.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 VISUAL E MOBILE ============ -->
+    <section class="case-section case-section--tint" id="visual">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>03</span> <span class="pt">Visual e mobile</span><span class="en">Visuals and mobile</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Energia esportiva e <em>sofisticação</em></span><span class="en">Sporty energy and <em>sophistication</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Coral e azul-marinho da marca, com muito branco e fotos grandes em alto contraste para os relógios serem os protagonistas. Tipografia Titillium Web, técnica e moderna. No celular, os filtros abrem em um painel próprio e os cards ficam dois por linha.</span>
+            <span class="en">The brand's coral and navy, with plenty of white and large, high-contrast photos so the watches take centre stage. Titillium Web typography, technical and modern. On mobile, filters open in their own panel and cards sit two per row.</span></p>
+        </header>
+
+        <div class="mini-palette mini-palette--4 reveal-up" aria-label="Paleta">
+          <span style="--sw:#e55843"><b>#E55843</b><i class="pt">Coral · Comprar e filtros</i><i class="en">Coral · Buy and filters</i></span>
+          <span style="--sw:#0e1136"><b>#0E1136</b><i class="pt">Azul-marinho · menu e Finalizar</i><i class="en">Navy · menu and Checkout</i></span>
+          <span style="--sw:#02041b"><b>#02041B</b><i class="pt">Grafite · textos</i><i class="en">Graphite · text</i></span>
+          <span style="--sw:#777777"><b>#777777</b><i class="pt">Cinza · apoio e bordas</i><i class="en">Grey · support and borders</i></span>
+        </div>
+
+        <div class="phone-solo">
+          <div class="device device--lg phone-scroll media-reveal">
+            <div class="phone-scroll__screen" data-scroll-shot><img src="../assets/img/loja-de-acessorios/mobile-pagina.jpg" alt="Home completa da loja no celular" loading="lazy"></div>
+          </div>
+          <p class="strip-hint phone-solo__hint"><span class="pt">Role para ver a home mobile inteira passando na tela</span><span class="en">Scroll to watch the full mobile home move across the screen</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 RESULTADO ============ -->
+    <section class="case-section" id="resultados">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>04</span> <span class="pt">Resultado</span><span class="en">Result</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Dos marketplaces para <em>uma loja própria</em></span><span class="en">From marketplaces to <em>its own store</em></span></h2>
+        </header>
+
+        <div class="case-grid">
+          <div class="big-stats">
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="5">0</span><p><span class="pt">dias de design, publicado na Tray</span><span class="en">days of design, launched on Tray</span></p></div>
+          </div>
+          <div class="case-body">
+            <p class="lead-text reveal-up"><span class="pt">A loja ganhou uma plataforma própria, com identidade, filtros completos e um carrinho pensado para incentivar compras maiores.</span>
+              <span class="en">The retailer got its own platform, with identity, complete filters and a cart designed to encourage bigger purchases.</span></p>
+            <p class="insight reveal-up"><span class="pt">Frete pode ser incentivo, não surpresa.</span><span class="en">Shipping can be an incentive, not a surprise.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMO PROJETO + CONTATO ============ -->
+    <a href="sex-shop.html" class="next-project" data-cursor>
+      <div class="container">
+        <p class="eyebrow"><span class="pt">Próximo projeto</span><span class="en">Next project</span></p>
+        <p class="next-project__title">Sex Shop
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+      </div>
+    </a>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="contact.eyebrow">Contato</p>
+        <h2 class="contact__title">
+          <span class="line"><span class="split" data-i18n="contact.t1">Vamos criar</span></span>
+          <span class="line"><em class="split" data-i18n="contact.t2">algo juntos?</em></span>
+        </h2>
+        <div class="contact__links">
+          <a href="mailto:antunessbrunaa@gmail.com" class="contact__mail magnetic">antunessbrunaa@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span class="year">2026</span> Bruna Antunes</p>
+      <p data-i18n="footer.made">Desenhado com cuidado no Brasil</p>
+      <a href="#" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../js/brand.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

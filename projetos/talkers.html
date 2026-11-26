@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Talkers | Bruna Antunes</title>
+  <meta name="description" content="Projeto: Talkers, plataforma de dois lados que conecta representantes farmacêuticos e secretárias de consultório, com entrevistas, personas, jornada, fluxos, teste de usabilidade e UI desktop e mobile, por Bruna Antunes.">
+  <meta property="og:title" content="Talkers | Bruna Antunes">
+  <meta property="og:description" content="Um sistema que conecta representantes farmacêuticos e secretárias de consultório para trocar horas de espera por visitas agendadas.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') d.setAttribute('lang', 'en');
+      d.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Open+Sans:wght@400;600;700&family=Jost:wght@200&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/case.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name">Talkers</span>
+    <span class="loader__count">0</span>
+  </div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-i18n="cursor.view">Ver projeto</span></div>
+
+  <header class="header">
+    <a href="../index.html" class="logo" aria-label="Bruna Antunes — início">
+      <span class="brand-sign" data-brand-sign="header"></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html" class="nav__link" data-i18n="nav.home">Home</a>
+      <a href="../projetos.html" class="nav__link" data-i18n="nav.work">Projetos</a>
+      <a href="../index.html#sobre" class="nav__link" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" class="nav__link" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro" data-i18n-aria="theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="../index.html" data-i18n="nav.home">Home</a>
+    <a href="../projetos.html" data-i18n="nav.work">Projetos</a>
+    <a href="../index.html#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#contato" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main id="conteudo">
+    <!-- ============ CAPA ============ -->
+    <section class="hero hero--case">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <a href="../projetos.html#produtos" class="back reveal-up">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span class="pt">Todos os projetos</span><span class="en">All projects</span>
+        </a>
+        <p class="eyebrow reveal-up"><span class="pt">Produtos Digitais · Saúde · Plataforma de dois lados</span><span class="en">Digital Products · Healthcare · Two-sided platform</span></p>
+        <h1 class="hero__title case__title" aria-label="Talkers">
+          <span class="line"><span class="split">Talkers</span></span>
+        </h1>
+        <p class="case__subtitle reveal-up">
+          <span class="pt">Um sistema que conecta representantes farmacêuticos e secretárias de consultório para trocar horas de espera por visitas agendadas.</span>
+          <span class="en">A system that connects pharmaceutical sales reps and medical office secretaries, turning hours of waiting into scheduled visits.</span>
+        </p>
+        <div class="result-badge reveal-up">
+          <span class="result-badge__num" data-count="3">0</span>
+          <span class="result-badge__label"><span class="pt">perfis em uma só plataforma: representante, secretária e gestor</span><span class="en">profiles on one platform: rep, secretary and manager</span></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="case__cover media-reveal">
+        <img src="../assets/img/talkers/capa.jpg" alt="Painel da secretária no desktop com a lista de médicos e a mesma tela no celular">
+      </figure>
+    </div>
+
+    <!-- ============ VISÃO GERAL ============ -->
+    <section class="case-section" id="visao-geral">
+      <div class="container case-grid">
+        <dl class="meta">
+          <div class="meta__item reveal-up"><dt><span class="pt">Cliente</span><span class="en">Client</span></dt>
+            <dd><span class="pt">Indústria farmacêutica multinacional</span><span class="en">Multinational pharmaceutical company</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Empresa</span><span class="en">Company</span></dt><dd><span class="pt">Empresa de tecnologia</span><span class="en">Technology company</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Prazo</span><span class="en">Timeline</span></dt><dd><span class="pt">3 meses, do discovery à implementação · 2023</span><span class="en">3 months, from discovery to implementation · 2023</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Plataformas</span><span class="en">Platforms</span></dt>
+            <dd><span class="pt">Desktop e mobile, para representantes, secretárias e gestores</span><span class="en">Desktop and mobile, for reps, secretaries and managers</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Ferramentas</span><span class="en">Tools</span></dt><dd>Figma</dd></div>
+          <div class="meta__item reveal-up"><dt>Status</dt><dd><span class="pt">Em implementação quando saí da empresa</span><span class="en">In implementation when I left the company</span></dd></div>
+        </dl>
+
+        <div class="case-body">
+          <p class="lead-text reveal-up">
+            <span class="pt">Representantes farmacêuticos perdiam horas, às vezes períodos inteiros do dia, esperando nos consultórios por alguns minutos com o médico, e não conseguiam bater as metas de visitas. Criamos o Talkers, um produto de dois lados: a secretária compartilha a agenda do médico e avisa sobre horários vagos, e o representante agenda a visita certa, no horário certo, com a rota otimizada. Para a secretária aderir, ela acumula pontos e troca por brindes.</span>
+            <span class="en">Pharmaceutical reps lost hours, sometimes whole parts of the day, waiting in medical offices for a few minutes with the doctor, and couldn't hit their visit targets. We created Talkers, a two-sided product: the secretary shares the doctor's schedule and flags open slots, and the rep books the right visit at the right time, with an optimised route. To get secretaries on board, they earn points and trade them for gifts.</span>
+          </p>
+          <div class="role reveal-up">
+            <h2 class="role__label"><span class="pt">Meu papel</span><span class="en">My role</span></h2>
+            <p><span class="pt">Designer UX/UI em todo o processo, do discovery à entrega para implementação, junto com o PO e o analista de requisitos.</span>
+              <span class="en">UX/UI Designer throughout the process, from discovery to handoff for implementation, together with the PO and the requirements analyst.</span></p>
+            <ul class="chips"><li>Discovery</li><li><span class="pt">Entrevistas</span><span class="en">Interviews</span></li><li>Benchmark</li><li>Personas</li><li><span class="pt">Jornada</span><span class="en">Journey</span></li><li><span class="pt">Fluxos</span><span class="en">Flows</span></li><li><span class="pt">Testes</span><span class="en">Testing</span></li><li>UI</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 PROBLEMA ============ -->
+    <section class="case-section" id="problema">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>01</span> <span class="pt">O problema</span><span class="en">The problem</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Horas de espera por <em>alguns minutos</em></span><span class="en">Hours of waiting for <em>a few minutes</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">O trabalho do representante depende de visitas: apresentar produtos e novidades aos médicos. Sem horário marcado, ele chegava ao consultório e esperava, muitas vezes por horas, até conseguir alguns minutos entre um paciente e outro.</span>
+            <span class="en">A rep's job depends on visits: presenting products and news to doctors. With no appointment, they arrived at the office and waited, often for hours, to get a few minutes between patients.</span></p>
+        </header>
+
+        <blockquote class="testimonial testimonial--sm reveal-up">
+          <p class="testimonial__text"><span class="pt">"Perco muito tempo esperando para ser atendido pelo médico."</span>
+            <span class="en">"I waste a lot of time waiting to be seen by the doctor."</span></p>
+          <footer class="testimonial__who">Marcelo Faria · <span class="pt">representante farmacêutico entrevistado</span><span class="en">interviewed pharmaceutical rep</span></footer>
+        </blockquote>
+
+        <div class="learnings learnings--4">
+          <article class="learning reveal-up"><span class="learning__n">01</span><h3><span class="pt">Dias perdidos</span><span class="en">Lost days</span></h3>
+            <p><span class="pt">Alguns representantes perdiam períodos inteiros do dia em uma única espera.</span><span class="en">Some reps lost whole parts of the day to a single wait.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">02</span><h3><span class="pt">Metas não batidas</span><span class="en">Missed targets</span></h3>
+            <p><span class="pt">Com menos visitas por dia, as metas de visitas não eram atingidas.</span><span class="en">With fewer visits a day, visit targets weren't met.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">03</span><h3><span class="pt">Sem informação</span><span class="en">No information</span></h3>
+            <p><span class="pt">O representante não sabia quando o médico teria um intervalo, nem se um paciente tinha faltado.</span><span class="en">Reps didn't know when the doctor would have a break, or if a patient had missed an appointment.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">04</span><h3><span class="pt">Visitas pouco úteis</span><span class="en">Unproductive visits</span></h3>
+            <p><span class="pt">Nem todo médico tinha interesse nos medicamentos que cada representante apresentava.</span><span class="en">Not every doctor was interested in the medicines each rep presented.</span></p></article>
+        </div>
+
+        <blockquote class="challenge reveal-up">
+          <p class="challenge__label"><span class="pt">Desafio de design</span><span class="en">Design challenge</span></p>
+          <p class="challenge__text"><span class="pt">Como transformar a espera no consultório em uma visita agendada, útil para o representante e vantajosa para quem controla a agenda do médico?</span>
+            <span class="en">How might we turn waiting at the office into a scheduled visit, useful for the rep and worthwhile for whoever controls the doctor's schedule?</span></p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ 02 A IDEIA ============ -->
+    <section class="case-section" id="ideia">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>02</span> <span class="pt">A ideia</span><span class="en">The idea</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Um produto de <em>dois lados</em></span><span class="en">A <em>two-sided</em> product</span></h2>
+          <p class="case-intro reveal-up"><span class="pt">A chave do problema não estava com o representante, e sim com quem controla a agenda do médico: a secretária. Em vez de um app só para o representante, desenhamos uma plataforma em que os dois lados se cadastram e trocam informação.</span>
+            <span class="en">The key wasn't the rep, but whoever controls the doctor's schedule: the secretary. Instead of an app just for reps, we designed a platform where both sides sign up and exchange information.</span></p>
+        </header>
+
+        <div class="exchange">
+          <article class="exchange__card exchange__card--hl reveal-up">
+            <h3><span class="pt">Secretária</span><span class="en">Secretary</span></h3>
+            <p class="exchange__k"><span class="pt">Oferece</span><span class="en">Gives</span></p>
+            <p><span class="pt">Agenda do médico, melhores dias e horários para visitas, interesses do médico e avisos de horário vago</span><span class="en">The doctor's schedule, best days and times for visits, the doctor's interests and open-slot alerts</span></p>
+            <p class="exchange__k"><span class="pt">Recebe</span><span class="en">Gets</span></p>
+            <p class="exchange__a"><span class="pt">Pontos que viram brindes na loja do app, e menos interrupções no consultório</span><span class="en">Points that become gifts in the app's store, and fewer interruptions at the office</span></p>
+          </article>
+          <article class="exchange__card reveal-up">
+            <h3><span class="pt">Representante</span><span class="en">Sales rep</span></h3>
+            <p class="exchange__k"><span class="pt">Oferece</span><span class="en">Gives</span></p>
+            <p><span class="pt">Visitas organizadas e no horário combinado</span><span class="en">Organised visits at the agreed time</span></p>
+            <p class="exchange__k"><span class="pt">Recebe</span><span class="en">Gets</span></p>
+            <p class="exchange__a"><span class="pt">Agenda dos médicos, avisos de desistência, rota otimizada e acompanhamento das metas</span><span class="en">Doctors' schedules, cancellation alerts, an optimised route and target tracking</span></p>
+          </article>
+          <article class="exchange__card reveal-up">
+            <h3><span class="pt">Gestor</span><span class="en">Manager</span></h3>
+            <p class="exchange__k"><span class="pt">Oferece</span><span class="en">Gives</span></p>
+            <p><span class="pt">Metas para a equipe</span><span class="en">Targets for the team</span></p>
+            <p class="exchange__k"><span class="pt">Recebe</span><span class="en">Gets</span></p>
+            <p class="exchange__a"><span class="pt">Acompanhamento das metas e confirmação das visitas por geolocalização</span><span class="en">Target tracking and visit confirmation by geolocation</span></p>
+          </article>
+        </div>
+
+        <p class="insight reveal-up"><span class="pt">O nome Talkers foi escolhido para ser neutro: o cliente não quis vincular a própria marca ao sistema, para que no futuro representantes de outras empresas também pudessem usar a plataforma.</span>
+          <span class="en">The name Talkers was chosen to be neutral: the client didn't want to tie its own brand to the system, so reps from other companies could use the platform in the future.</span></p>
+      </div>
+    </section>
+
+    <!-- ============ 03 PESQUISA ============ -->
+    <section class="case-section" id="pesquisa">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>03</span> <span class="pt">Processo · Entrevistas e benchmark</span><span class="en">Process · Interviews and benchmark</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Ouvir os <em>dois lados</em></span><span class="en">Listening to <em>both sides</em></span></h2>
+        </header>
+
+        <div class="case-grid">
+          <div class="big-stats">
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="5">0</span><p><span class="pt">representantes entrevistados</span><span class="en">reps interviewed</span></p></div>
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="2">0</span><p><span class="pt">secretárias entrevistadas</span><span class="en">secretaries interviewed</span></p></div>
+          </div>
+          <div class="case-body">
+            <p class="reveal-up"><span class="pt">Ouvir os dois lados foi o que definiu o produto. Cada grupo trouxe uma descoberta que virou uma parte do Talkers.</span>
+              <span class="en">Hearing both sides is what defined the product. Each group brought a finding that became part of Talkers.</span></p>
+            <div class="kv">
+              <div class="kv__row reveal-up">
+                <p class="kv__k"><span class="pt">Representantes</span><span class="en">Reps</span></p>
+                <p><strong><span class="pt">A principal dor era o tempo de espera para falar com o médico.</span><span class="en">The main pain was the wait to talk to the doctor.</span></strong>
+                  <span class="pt">O produto precisava dar acesso à agenda e a horários reais de visita.</span><span class="en">The product had to give access to the schedule and real visit times.</span></p>
+              </div>
+              <div class="kv__row reveal-up">
+                <p class="kv__k"><span class="pt">Secretárias</span><span class="en">Secretaries</span></p>
+                <p><strong><span class="pt">Para aderir a um novo sistema, a secretária precisaria ser recompensada.</span><span class="en">To adopt a new system, secretaries would need to be rewarded.</span></strong>
+                  <span class="pt">Daí nasceu o sistema de pontos com loja de brindes.</span><span class="en">That's where the points system with a gift store came from.</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="statements">
+          <div class="statement reveal-up">
+            <p class="statement__label">Benchmark</p>
+            <p class="statement__text"><span class="pt">Não encontrei, na época, nenhum aplicativo que fizesse algo parecido. Isso confirmou a oportunidade, mas aumentou a responsabilidade: sem um padrão de mercado, cada fluxo precisava ser validado com quem iria usá-lo.</span>
+              <span class="en">At the time, I found no app doing anything similar. That confirmed the opportunity but raised the stakes: with no market standard, every flow had to be validated with its users.</span></p>
+          </div>
+          <div class="statement statement--accent reveal-up">
+            <p class="statement__label"><span class="pt">Principal descoberta</span><span class="en">Key finding</span></p>
+            <p class="statement__text"><span class="pt">Um produto de dois lados só funciona se os dois lados ganharem. Para o representante, o valor era óbvio. Para a secretária, ele precisava ser criado.</span>
+              <span class="en">A two-sided product only works if both sides win. For the rep, the value was obvious. For the secretary, it had to be created.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 PERSONAS E JORNADA ============ -->
+    <section class="case-section" id="personas">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>04</span> <span class="pt">Processo · Personas e jornada</span><span class="en">Process · Personas and journey</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Quem está <em>na rua</em> e quem está <em>na mesa</em></span><span class="en">Those <em>on the road</em> and those <em>at the desk</em></span></h2>
+        </header>
+
+        <div class="personas3 personas3--2">
+          <article class="persona3 reveal-up">
+            <span class="persona3__icon" aria-hidden="true">💼</span>
+            <h3><span class="pt">Representante</span><span class="en">Sales rep</span></h3>
+            <p class="persona3__k"><span class="pt">Quem é</span><span class="en">Who they are</span></p>
+            <p><span class="pt">Passa o dia na rua, visitando consultórios, e é avaliado por metas de visitas.</span><span class="en">Spends the day on the road visiting offices and is measured by visit targets.</span></p>
+            <p class="persona3__k"><span class="pt">Objetivo</span><span class="en">Goal</span></p>
+            <p><span class="pt">Fazer mais visitas por dia, com médicos interessados nos seus produtos.</span><span class="en">Make more visits a day, with doctors interested in their products.</span></p>
+            <p class="persona3__k"><span class="pt">Dor</span><span class="en">Pain point</span></p>
+            <p><span class="pt">Horas de espera sem garantia de ser atendido.</span><span class="en">Hours of waiting with no guarantee of being seen.</span></p>
+            <p class="persona3__k"><span class="pt">O que o faria usar</span><span class="en">What would make them use it</span></p>
+            <p class="persona3__a"><span class="pt">Tempo economizado e metas atingidas</span><span class="en">Time saved and targets met</span></p>
+          </article>
+          <article class="persona3 reveal-up">
+            <span class="persona3__icon" aria-hidden="true">🗓️</span>
+            <h3><span class="pt">Secretária</span><span class="en">Secretary</span></h3>
+            <p class="persona3__k"><span class="pt">Quem é</span><span class="en">Who she is</span></p>
+            <p><span class="pt">Controla a agenda do médico e recebe representantes de várias empresas.</span><span class="en">Controls the doctor's schedule and receives reps from many companies.</span></p>
+            <p class="persona3__k"><span class="pt">Objetivo</span><span class="en">Goal</span></p>
+            <p><span class="pt">Organizar a agenda e as visitas sem atrapalhar o atendimento aos pacientes.</span><span class="en">Organise the schedule and visits without disrupting patient care.</span></p>
+            <p class="persona3__k"><span class="pt">Dor</span><span class="en">Pain point</span></p>
+            <p><span class="pt">Representantes chegando sem aviso, em horários ruins.</span><span class="en">Reps turning up unannounced at bad times.</span></p>
+            <p class="persona3__k"><span class="pt">O que a faria usar</span><span class="en">What would make her use it</span></p>
+            <p class="persona3__a"><span class="pt">Uma recompensa clara pelo esforço de manter o sistema atualizado</span><span class="en">A clear reward for the effort of keeping the system up to date</span></p>
+          </article>
+        </div>
+
+        <div class="statements">
+          <div class="statement reveal-up">
+            <p class="statement__label">Needs statement</p>
+            <p class="statement__text"><span class="pt">O representante precisa saber quando e onde o médico pode recebê-lo, porque hoje perde horas esperando sem garantia de atendimento. A secretária precisa de um motivo para compartilhar essa informação.</span>
+              <span class="en">The rep needs to know when and where the doctor can see them, because today they lose hours waiting with no guarantee. The secretary needs a reason to share that information.</span></p>
+          </div>
+          <div class="statement statement--accent reveal-up">
+            <p class="statement__label"><span class="pt">Como poderíamos…</span><span class="en">How might we…</span></p>
+            <p class="statement__text"><span class="pt">fazer a informação da agenda chegar ao representante certo, sem dar trabalho extra para a secretária?</span>
+              <span class="en">get schedule information to the right rep, without extra work for the secretary?</span></p>
+          </div>
+        </div>
+
+        <h3 class="case-h3 reveal-up journey-title"><span class="pt">Jornada do representante: antes e depois</span><span class="en">Rep journey: before and after</span></h3>
+        <div class="bt">
+          <div class="bt__row bt__row--head" aria-hidden="true"><span><span class="pt">Etapa</span><span class="en">Stage</span></span><span><span class="pt">Antes do Talkers</span><span class="en">Before Talkers</span></span><span><span class="pt">Com o Talkers</span><span class="en">With Talkers</span></span></div>
+          <div class="bt__row reveal-up"><strong><span class="pt">Planejar o dia</span><span class="en">Planning the day</span></strong><p class="bt__old"><span class="pt">Escolhe consultórios sem saber se será recebido</span><span class="en">Picks offices not knowing if they'll be seen</span></p><p class="bt__new"><span class="pt">Vê a agenda dos médicos e os melhores dias e horários</span><span class="en">Sees doctors' schedules and the best days and times</span></p></div>
+          <div class="bt__row reveal-up"><strong><span class="pt">Escolher médicos</span><span class="en">Choosing doctors</span></strong><p class="bt__old"><span class="pt">Visita médicos que nem sempre têm interesse no produto</span><span class="en">Visits doctors not always interested in the product</span></p><p class="bt__new"><span class="pt">Recebe os médicos que combinam com o que apresenta</span><span class="en">Gets matched with doctors who fit what they present</span></p></div>
+          <div class="bt__row reveal-up"><strong><span class="pt">Deslocar-se</span><span class="en">Getting around</span></strong><p class="bt__old"><span class="pt">Monta a rota sozinho</span><span class="en">Plans the route alone</span></p><p class="bt__new"><span class="pt">Segue uma rota otimizada entre os consultórios</span><span class="en">Follows an optimised route between offices</span></p></div>
+          <div class="bt__row reveal-up"><strong><span class="pt">Chegar ao consultório</span><span class="en">Arriving</span></strong><p class="bt__old"><span class="pt">Espera por horas</span><span class="en">Waits for hours</span></p><p class="bt__new"><span class="pt">Chega no horário e faz check-in por geolocalização</span><span class="en">Arrives on time and checks in by geolocation</span></p></div>
+          <div class="bt__row reveal-up"><strong><span class="pt">Imprevistos</span><span class="en">The unexpected</span></strong><p class="bt__old"><span class="pt">Perde a chance quando um paciente falta</span><span class="en">Misses the chance when a patient doesn't show</span></p><p class="bt__new"><span class="pt">Recebe aviso de horário vago e encaixa a visita</span><span class="en">Gets an open-slot alert and fits the visit in</span></p></div>
+          <div class="bt__row reveal-up"><strong><span class="pt">Fim do dia</span><span class="en">End of day</span></strong><p class="bt__old"><span class="pt">Não sabe quanto falta para a meta</span><span class="en">Doesn't know how far off the target is</span></p><p class="bt__new"><span class="pt">Acompanha a evolução das metas no app</span><span class="en">Tracks target progress in the app</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 ECOSSISTEMA E FLUXO ============ -->
+    <section class="case-section" id="ecossistema">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>05</span> <span class="pt">Processo · Ecossistema e fluxo</span><span class="en">Process · Ecosystem and flow</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">O Talkers como <em>ponte</em></span><span class="en">Talkers as a <em>bridge</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Cada perfil entrega uma informação e recebe um benefício em troca.</span>
+            <span class="en">Each profile gives a piece of information and gets a benefit in return.</span></p>
+        </header>
+
+        <div class="eco reveal-up" aria-label="Ecossistema do Talkers">
+          <div class="eco__side">
+            <p class="eco__who"><span class="pt">Secretária</span><span class="en">Secretary</span></p>
+            <p class="eco__out">→ <span class="pt">cadastro e interesses do médico, dias e horários, avisos de vaga</span><span class="en">doctor profile and interests, days and times, open-slot alerts</span></p>
+            <p class="eco__in">← <span class="pt">pontos e brindes</span><span class="en">points and gifts</span></p>
+          </div>
+          <div class="eco__hub">
+            <p class="eco__name">Talkers</p>
+            <ul><li><span class="pt">Match por interesse</span><span class="en">Interest matching</span></li><li><span class="pt">Agenda otimizada</span><span class="en">Optimised schedule</span></li><li><span class="pt">Avisos de vaga</span><span class="en">Open-slot alerts</span></li><li><span class="pt">Loja de pontos</span><span class="en">Points store</span></li></ul>
+          </div>
+          <div class="eco__side">
+            <p class="eco__who"><span class="pt">Representante</span><span class="en">Sales rep</span></p>
+            <p class="eco__in">← <span class="pt">as visitas certas e a rota do dia</span><span class="en">the right visits and the day's route</span></p>
+            <p class="eco__out">→ <span class="pt">check-in por geolocalização</span><span class="en">geolocation check-in</span></p>
+          </div>
+          <div class="eco__manager">
+            <p class="eco__who"><span class="pt">Gestor</span><span class="en">Manager</span></p>
+            <p class="eco__in">← <span class="pt">acompanha as metas e confirma as visitas</span><span class="en">tracks targets and confirms visits</span></p>
+          </div>
+        </div>
+
+        <div class="flow">
+          <h3 class="case-h3 reveal-up"><span class="pt">Fluxo principal: encaixar uma visita em um horário vago</span><span class="en">Main flow: fitting a visit into an open slot</span></h3>
+          <ol class="flow__steps flow__steps--6">
+            <li class="flow__step"><span>1</span><p><span class="pt">Um paciente desmarca a consulta</span><span class="en">A patient cancels</span></p></li>
+            <li class="flow__step"><span>2</span><p><span class="pt">A secretária marca o horário como vago e ganha pontos</span><span class="en">The secretary flags the slot and earns points</span></p></li>
+            <li class="flow__step"><span>3</span><p><span class="pt">O sistema avisa os representantes compatíveis</span><span class="en">The system alerts matching reps</span></p></li>
+            <li class="flow__step"><span>4</span><p><span class="pt">Um representante aceita, e a rota é recalculada</span><span class="en">A rep accepts and the route is recalculated</span></p></li>
+            <li class="flow__step"><span>5</span><p><span class="pt">No consultório, faz o check-in por geolocalização</span><span class="en">At the office, checks in by geolocation</span></p></li>
+            <li class="flow__step"><span>6</span><p><span class="pt">A visita conta para a meta, e o gestor vê a evolução</span><span class="en">The visit counts toward the target and the manager sees progress</span></p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 FUNCIONALIDADES ============ -->
+    <section class="case-section" id="decisoes">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>06</span> <span class="pt">Solução · Funcionalidades e decisões</span><span class="en">Solution · Features and decisions</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Oito funcionalidades, <em>um objetivo</em></span><span class="en">Eight features, <em>one goal</em></span></h2>
+        </header>
+
+        <div class="decisions">
+          <ul>
+            <li class="reveal-up"><strong><span class="pt">01 · Match entre médico e representante</span><span class="en">01 · Doctor–rep matching</span></strong><span class="pt">A secretária informa os medicamentos de interesse do médico, e o sistema direciona as visitas aos representantes certos.</span><span class="en">The secretary lists the medicines the doctor cares about, and the system routes visits to the right reps.</span></li>
+            <li class="reveal-up"><strong><span class="pt">02 · Agenda com avisos de vaga</span><span class="en">02 · Schedule with open-slot alerts</span></strong><span class="pt">Notificação push quando há desistência ou falta. A janela que antes se perdia vira uma visita.</span><span class="en">A push notification when there's a cancellation or no-show. The window that used to be lost becomes a visit.</span></li>
+            <li class="reveal-up"><strong><span class="pt">03 · Melhores dias e horários</span><span class="en">03 · Best days and times</span></strong><span class="pt">A secretária define quando prefere receber representantes, respeitando a rotina do consultório.</span><span class="en">The secretary sets when she prefers to receive reps, respecting the office routine.</span></li>
+            <li class="reveal-up"><strong><span class="pt">04 · Rota otimizada</span><span class="en">04 · Optimised route</span></strong><span class="pt">Com as visitas do dia definidas, a rota mais rápida entre os consultórios aumenta as visitas possíveis.</span><span class="en">With the day's visits set, the fastest route between offices increases the number of possible visits.</span></li>
+            <li class="reveal-up"><strong><span class="pt">05 · Check-in por geolocalização</span><span class="en">05 · Geolocation check-in</span></strong><span class="pt">O representante "bate o ponto" ao chegar, o que dá confiança aos dados de metas sem relatórios manuais.</span><span class="en">The rep "clocks in" on arrival, giving trust to target data without manual reports.</span></li>
+            <li class="reveal-up"><strong><span class="pt">06 · Metas e acompanhamento</span><span class="en">06 · Targets and tracking</span></strong><span class="pt">O representante vê a evolução das próprias metas, e o gestor tem uma visão da equipe.</span><span class="en">Reps see their own progress, and managers get a view of the team.</span></li>
+            <li class="reveal-up"><strong><span class="pt">07 · Pontos e loja de brindes</span><span class="en">07 · Points and gift store</span></strong><span class="pt">A secretária ganha pontos por usar o sistema e por enviar avisos, e troca por brindes. Resposta direta à pesquisa.</span><span class="en">The secretary earns points for using the system and sending alerts, and trades them for gifts. A direct answer to the research.</span></li>
+            <li class="reveal-up"><strong><span class="pt">08 · Comunicação direta</span><span class="en">08 · Direct messaging</span></strong><span class="pt">Representante e secretária conversam na plataforma para combinar o melhor horário, sem ligações.</span><span class="en">Reps and secretaries talk on the platform to agree on the best time, with no phone calls.</span></li>
+          </ul>
+        </div>
+
+        <h3 class="case-h3 reveal-up qa-title"><span class="pt">Princípios que guiaram o design</span><span class="en">Principles that guided the design</span></h3>
+        <div class="learnings">
+          <article class="learning reveal-up"><span class="learning__n">01</span><h3><span class="pt">Valor para os dois lados</span><span class="en">Value for both sides</span></h3>
+            <p><span class="pt">Toda ação da secretária gera um benefício visível para ela (pontos) e para o representante (informação).</span><span class="en">Every secretary action creates a visible benefit for her (points) and for the rep (information).</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">02</span><h3><span class="pt">Esforço mínimo</span><span class="en">Minimal effort</span></h3>
+            <p><span class="pt">Marcar um horário vago precisa levar segundos, porque a secretária faz isso no meio do atendimento.</span><span class="en">Flagging an open slot must take seconds, because the secretary does it mid-shift.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">03</span><h3><span class="pt">Rua e mesa</span><span class="en">Road and desk</span></h3>
+            <p><span class="pt">Mobile para quem está na rua, desktop para quem está na mesa. Os dois perfis usam as duas versões, mas cada fluxo pensa no contexto mais comum.</span><span class="en">Mobile for those on the road, desktop for those at the desk. Both profiles use both, but each flow is built for its most common context.</span></p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 07 TESTE ============ -->
+    <section class="case-section" id="testes">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>07</span> <span class="pt">Processo · Teste de usabilidade</span><span class="en">Process · Usability testing</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Validado <em>sem mudar o fluxo</em></span><span class="en">Validated <em>with no flow changes</em></span></h2>
+        </header>
+
+        <div class="test">
+          <p class="reveal-up"><span class="pt">Testei o protótipo com representantes e secretárias, pedindo que realizassem as tarefas principais de cada perfil sem ajuda.</span>
+            <span class="en">I tested the prototype with reps and secretaries, asking them to complete each profile's main tasks without help.</span></p>
+          <div class="test__row reveal-up">
+            <div><p class="test__k"><span class="pt">Perfil</span><span class="en">Profile</span></p><p><span class="pt">Representante</span><span class="en">Sales rep</span></p></div>
+            <div><p class="test__k"><span class="pt">Tarefas</span><span class="en">Tasks</span></p><p><span class="pt">Encontrar um médico compatível, aceitar um horário vago, seguir a rota e fazer o check-in</span><span class="en">Find a matching doctor, accept an open slot, follow the route and check in</span></p></div>
+            <div><p class="test__k"><span class="pt">Resultado</span><span class="en">Result</span></p><p><span class="pt">Tarefas concluídas sem dificuldades relevantes</span><span class="en">Tasks completed with no significant difficulty</span></p></div>
+          </div>
+          <div class="test__row reveal-up">
+            <div><p class="test__k"><span class="pt">Perfil</span><span class="en">Profile</span></p><p><span class="pt">Secretária</span><span class="en">Secretary</span></p></div>
+            <div><p class="test__k"><span class="pt">Tarefas</span><span class="en">Tasks</span></p><p><span class="pt">Cadastrar um médico com seus interesses, definir dias e horários e enviar um aviso de horário vago</span><span class="en">Register a doctor with their interests, set days and times and send an open-slot alert</span></p></div>
+            <div><p class="test__k"><span class="pt">Resultado</span><span class="en">Result</span></p><p><span class="pt">Tarefas concluídas sem dificuldades relevantes</span><span class="en">Tasks completed with no significant difficulty</span></p></div>
+          </div>
+          <p class="insight reveal-up"><span class="pt">Nesse primeiro momento, não foi necessário mudar o fluxo. Isso validou as decisões tomadas a partir da pesquisa, especialmente a de manter as ações da secretária curtas e diretas.</span>
+            <span class="en">At this first stage, no flow changes were needed. That validated the research-based decisions, especially keeping the secretary's actions short and direct.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 STYLE GUIDE ============ -->
+    <section class="case-section case-section--tint" id="ui">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>08</span> <span class="pt">Solução · Style guide</span><span class="en">Solution · Style guide</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Uma identidade <em>própria e neutra</em></span><span class="en">An identity of <em>its own</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Como o sistema não deveria carregar a marca do cliente, o Talkers ganhou um visual independente, limpo e profissional, que funciona no desktop e no celular. As ações rápidas da secretária ganharam cores próprias, para serem reconhecidas num relance.</span>
+            <span class="en">Since the system shouldn't carry the client's brand, Talkers got an independent, clean, professional look that works on desktop and mobile. The secretary's quick actions got their own colours, so they're recognised at a glance.</span></p>
+        </header>
+
+        <div class="mini-palette reveal-up" aria-label="Paleta">
+          <span class="mini-palette__light" style="--sw:#86d96a"><b>#86D96A</b><i class="pt">Verde-claro · cabeçalho e menu</i><i class="en">Light green · header and menu</i></span>
+          <span style="--sw:#3bad13"><b>#3BAD13</b><i class="pt">Verde · botões e "Folga na agenda"</i><i class="en">Green · buttons and "Open slot"</i></span>
+          <span style="--sw:#eb7f00"><b>#EB7F00</b><i class="pt">Laranja · "Último paciente" e alertas</i><i class="en">Orange · "Last patient" and alerts</i></span>
+          <span style="--sw:#b00000"><b>#B00000</b><i class="pt">Vermelho · "Sem atendimentos"</i><i class="en">Red · "No appointments"</i></span>
+          <span class="mini-palette__light" style="--sw:#e9e9e9"><b>#E9E9E9</b><i class="pt">Cinza-claro · fundos e cards</i><i class="en">Light grey · backgrounds and cards</i></span>
+        </div>
+        <div class="ds">
+          <div class="ds__item reveal-up"><h3><span class="pt">Tipografia</span><span class="en">Typography</span></h3><p><span class="pt">Open Sans: neutra, legível e consistente entre desktop e mobile.</span><span class="en">Open Sans: neutral, readable and consistent across desktop and mobile.</span></p>
+            <div class="type-demo" aria-hidden="true"><span class="type-demo__aa">Aa</span><span class="type-demo__info">Open Sans<br><small>Regular · Semi Bold · Bold</small></span></div></div>
+          <div class="ds__item reveal-up"><h3><span class="pt">Avisos em um toque</span><span class="en">One-tap alerts</span></h3><p><span class="pt">Folga na agenda, Último paciente e Sem atendimentos: três botões grandes, com ícone, cor e texto, em cada card de médico.</span><span class="en">Open slot, Last patient and No appointments: three large buttons with icon, colour and text on every doctor card.</span></p>
+            <div class="ds__demo" aria-hidden="true"><span class="tk-btn" style="--b:#3bad13">Folga na Agenda</span><span class="tk-btn" style="--b:#eb7f00">Último Paciente</span><span class="tk-btn" style="--b:#b00000">Sem Atendimentos</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 09 UI FINAL ============ -->
+    <section class="case-section" id="telas">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>09</span> <span class="pt">Solução · UI final</span><span class="en">Solution · Final UI</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">O lado da <em>secretária</em></span><span class="en">The <em>secretary's</em> side</span></h2>
+          <p class="case-intro reveal-up"><span class="pt">O perfil que precisava ser conquistado ganhou as telas mais simples: tudo o que ela faz cabe em poucos toques, no computador da recepção ou no celular.</span>
+            <span class="en">The profile that had to be won over got the simplest screens: everything she does takes a few taps, on the front-desk computer or on her phone.</span></p>
+        </header>
+
+        <h3 class="screen-group reveal-up"><span>A</span> Desktop</h3>
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/talkers/secretaria-medicos.jpg" alt="Painel da secretária com os médicos cadastrados e os avisos rápidos" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Meus médicos</span><span class="en">My doctors</span></strong><span class="pt">Cada médico em um card, com CRM, especialidade, se o check-in é necessário e quantas visitas aceita por dia.</span><span class="en">Each doctor on a card, with licence number, specialty, whether check-in is required and how many visits they accept a day.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Avisos a um toque</span><span class="en">One-tap alerts</span></strong><span class="pt">Folga na agenda, Último paciente e Sem atendimentos ficam direto no card. Avisar o representante leva segundos.</span><span class="en">Open slot, Last patient and No appointments sit right on the card. Letting reps know takes seconds.</span></li>
+          </ul>
+        </div>
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/talkers/secretaria-representantes.jpg" alt="Lista de representantes com nova solicitação de conexão e mensagens" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Representantes</span><span class="en">Reps</span></strong><span class="pt">Busca por nome, medicamento ou laboratório, e novas solicitações de conexão em destaque, em laranja.</span><span class="en">Search by name, medicine or lab, with new connection requests highlighted in orange.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Mensagens sem sair da tela</span><span class="en">Messages without leaving the screen</span></strong><span class="pt">As conversas abrem num painel lateral, com "Marcar como lidas", para a secretária responder entre um paciente e outro.</span><span class="en">Conversations open in a side panel with "Mark as read", so the secretary can reply between patients.</span></li>
+          </ul>
+        </div>
+
+        <h3 class="screen-group reveal-up"><span>B</span> Mobile</h3>
+        <div class="screens">
+          <figure class="screen">
+            <div class="device device--lg phone-scroll media-reveal"><div class="phone-scroll__screen" data-scroll-shot><img src="../assets/img/talkers/m-medicos.jpg" alt="Lista de médicos no celular com edição e avisos rápidos" loading="lazy"></div></div>
+            <figcaption><span class="screen__n">01</span><strong><span class="pt">Meus médicos</span><span class="en">My doctors</span></strong><span class="pt">O mesmo card do desktop, com editar informações e horários a um toque.</span><span class="en">The same card as on desktop, with edit details and hours one tap away.</span></figcaption>
+          </figure>
+          <figure class="screen">
+            <div class="device device--lg media-reveal"><img src="../assets/img/talkers/m-folga.jpg" alt="Janela para informar o horário da folga na agenda" loading="lazy"></div>
+            <figcaption><span class="screen__n">02</span><strong><span class="pt">Folga na agenda</span><span class="en">Open slot</span></strong><span class="pt">Um campo, dois botões. Avisar um horário vago leva segundos, no meio do atendimento.</span><span class="en">One field, two buttons. Flagging an open slot takes seconds, mid-shift.</span></figcaption>
+          </figure>
+          <figure class="screen">
+            <div class="device device--lg media-reveal"><img src="../assets/img/talkers/m-cadastro.jpg" alt="Cadastro de novo médico com foto, CRM, data e especialidade" loading="lazy"></div>
+            <figcaption><span class="screen__n">03</span><strong><span class="pt">Cadastro do médico</span><span class="en">Doctor sign-up</span></strong><span class="pt">Foto, nome, CRM, nascimento e especialidade, com ícone em cada campo.</span><span class="en">Photo, name, licence number, birth date and specialty, with an icon on every field.</span></figcaption>
+          </figure>
+          <figure class="screen">
+            <div class="device device--lg media-reveal"><img src="../assets/img/talkers/m-horarios.jpg" alt="Resumo dos horários de atendimento do médico por dia da semana" loading="lazy"></div>
+            <figcaption><span class="screen__n">04</span><strong><span class="pt">Horários de atendimento</span><span class="en">Office hours</span></strong><span class="pt">Um resumo por dia da semana antes de confirmar, para evitar erros na agenda.</span><span class="en">A summary by weekday before confirming, to avoid schedule mistakes.</span></figcaption>
+          </figure>
+          <figure class="screen">
+            <div class="device device--lg phone-scroll media-reveal"><div class="phone-scroll__screen" data-scroll-shot><img src="../assets/img/talkers/m-representantes.jpg" alt="Lista de representantes no celular" loading="lazy"></div></div>
+            <figcaption><span class="screen__n">05</span><strong><span class="pt">Representantes</span><span class="en">Reps</span></strong><span class="pt">Solicitação de conexão no topo, e cada representante com atalhos para medicamentos e mensagem.</span><span class="en">Connection request at the top, and each rep with shortcuts to medicines and messages.</span></figcaption>
+          </figure>
+          <figure class="screen">
+            <div class="device device--lg media-reveal"><img src="../assets/img/talkers/m-mensagem.jpg" alt="Mensagem para o representante e pedido de check-in para aceitar ou recusar" loading="lazy"></div>
+            <figcaption><span class="screen__n">06</span><strong><span class="pt">Mensagem e check-in</span><span class="en">Message and check-in</span></strong><span class="pt">A secretária conversa com o representante e aceita ou recusa o pedido de visita, com data e hora claras.</span><span class="en">The secretary chats with the rep and accepts or declines the visit request, with a clear date and time.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 10 STATUS, MÉTRICAS E APRENDIZADOS ============ -->
+    <section class="case-section" id="resultados">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>10</span> <span class="pt">Status, métricas e aprendizados</span><span class="en">Status, metrics and learnings</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Do discovery à entrega em <em>3 meses</em></span><span class="en">From discovery to handoff in <em>3 months</em></span></h2>
+        </header>
+
+        <div class="case-grid">
+          <div class="big-stats">
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="3">0</span><p><span class="pt">meses, do discovery à implementação</span><span class="en">months, from discovery to implementation</span></p></div>
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="7">0</span><p><span class="pt">entrevistas que definiram o conceito</span><span class="en">interviews that defined the concept</span></p></div>
+          </div>
+          <div class="case-body">
+            <p class="lead-text reveal-up"><span class="pt">O projeto passou do discovery à entrega para implementação, com fluxos validados para representantes, secretárias e gestores, no desktop e no mobile. Saí da empresa antes de a implementação terminar, por isso não acompanhei os resultados.</span>
+              <span class="en">The project went from discovery to handoff for implementation, with validated flows for reps, secretaries and managers, on desktop and mobile. I left the company before implementation finished, so I didn't follow the results.</span></p>
+          </div>
+        </div>
+
+        <h3 class="case-h3 reveal-up qa-title"><span class="pt">Métricas definidas para medir o sucesso</span><span class="en">Metrics defined to measure success</span></h3>
+        <div class="kv kv--wide">
+          <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Menos tempo perdido</span><span class="en">Less time lost</span></p><p><span class="pt">Tempo médio de espera do representante no consultório</span><span class="en">Average rep waiting time at the office</span></p></div>
+          <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Mais visitas</span><span class="en">More visits</span></p><p><span class="pt">Número de visitas realizadas por dia e por semana</span><span class="en">Number of visits per day and per week</span></p></div>
+          <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Metas atingidas</span><span class="en">Targets met</span></p><p><span class="pt">Percentual de representantes que batem a meta de visitas</span><span class="en">Share of reps who hit their visit target</span></p></div>
+          <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Adesão das secretárias</span><span class="en">Secretary adoption</span></p><p><span class="pt">Secretárias ativas e avisos de horário vago enviados</span><span class="en">Active secretaries and open-slot alerts sent</span></p></div>
+          <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Visitas confirmadas</span><span class="en">Confirmed visits</span></p><p><span class="pt">Percentual de visitas com check-in por geolocalização</span><span class="en">Share of visits with geolocation check-in</span></p></div>
+        </div>
+
+        <h3 class="case-h3 reveal-up qa-title"><span class="pt">O que aprendi</span><span class="en">What I learned</span></h3>
+        <div class="learnings learnings--4">
+          <article class="learning reveal-up"><span class="learning__n">01</span><h3><span class="pt">O problema pode estar em outro usuário</span><span class="en">The problem may lie with another user</span></h3>
+            <p><span class="pt">A dor era do representante, mas a solução dependia da secretária.</span><span class="en">The pain was the rep's, but the solution depended on the secretary.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">02</span><h3><span class="pt">Os dois lados precisam ganhar</span><span class="en">Both sides must win</span></h3>
+            <p><span class="pt">O sistema de pontos nasceu de duas entrevistas, e sem ele a plataforma não teria um dos lados.</span><span class="en">The points system came from two interviews, and without it the platform would have lost a side.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">03</span><h3><span class="pt">Pesquisa pequena muda produto</span><span class="en">Small research changes products</span></h3>
+            <p><span class="pt">Sete conversas foram suficientes para definir o conceito central do Talkers.</span><span class="en">Seven conversations were enough to define the core concept of Talkers.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">04</span><h3><span class="pt">Sem referência, valide cedo</span><span class="en">No reference? Validate early</span></h3>
+            <p><span class="pt">Sem um app parecido para seguir, ouvir os usuários e testar o protótipo deu segurança às decisões.</span><span class="en">With no similar app to follow, listening to users and testing the prototype gave confidence to the decisions.</span></p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMO PROJETO + CONTATO ============ -->
+    <a href="pesquisa-de-mercado.html" class="next-project" data-cursor>
+      <div class="container">
+        <p class="eyebrow"><span class="pt">Próximo projeto</span><span class="en">Next project</span></p>
+        <p class="next-project__title">Pesquisa de Mercado
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+      </div>
+    </a>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="contact.eyebrow">Contato</p>
+        <h2 class="contact__title">
+          <span class="line"><span class="split" data-i18n="contact.t1">Vamos criar</span></span>
+          <span class="line"><em class="split" data-i18n="contact.t2">algo juntos?</em></span>
+        </h2>
+        <div class="contact__links">
+          <a href="mailto:antunessbrunaa@gmail.com" class="contact__mail magnetic">antunessbrunaa@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span class="year">2026</span> Bruna Antunes</p>
+      <p data-i18n="footer.made">Desenhado com cuidado no Brasil</p>
+      <a href="#" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../js/brand.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

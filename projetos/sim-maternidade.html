@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIM Maternidade | Bruna Antunes</title>
+  <meta name="description" content="Projeto: aplicativo para gestantes da rede pública de Campina Grande (PB). Pesquisa, UX, UI e Design System por Bruna Antunes, Product Designer.">
+  <meta property="og:title" content="SIM Maternidade | Bruna Antunes">
+  <meta property="og:description" content="Pré-natal mais perto de cada gestante: agendamentos, exames e equipe de saúde em um só app.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') d.setAttribute('lang', 'en');
+      d.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Open+Sans:wght@400;600;700&family=Jost:wght@200&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/case.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name">SIM Maternidade</span>
+    <span class="loader__count">0</span>
+  </div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-i18n="cursor.view">Ver projeto</span></div>
+
+  <header class="header">
+    <a href="../index.html" class="logo" aria-label="Bruna Antunes — início">
+      <span class="brand-sign" data-brand-sign="header"></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html" class="nav__link" data-i18n="nav.home">Home</a>
+      <a href="../projetos.html" class="nav__link" data-i18n="nav.work">Projetos</a>
+      <a href="../index.html#sobre" class="nav__link" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" class="nav__link" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro" data-i18n-aria="theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="../index.html" data-i18n="nav.home">Home</a>
+    <a href="../projetos.html" data-i18n="nav.work">Projetos</a>
+    <a href="../index.html#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#contato" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main id="conteudo">
+    <!-- ============ CAPA ============ -->
+    <section class="hero hero--case">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <a href="../projetos.html" class="back reveal-up">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span class="pt">Todos os projetos</span><span class="en">All projects</span>
+        </a>
+        <p class="eyebrow reveal-up"><span class="pt">Produtos Digitais · Saúde pública</span><span class="en">Digital Products · Public health</span></p>
+        <h1 class="hero__title case__title" aria-label="SIM Maternidade">
+          <span class="line"><span class="split">SIM</span></span>
+          <span class="line"><span class="split">Maternidade</span></span>
+        </h1>
+        <p class="case__subtitle reveal-up">
+          <span class="pt">Pré-natal mais perto de cada gestante: agendamentos, exames e equipe de saúde em um só app.</span>
+          <span class="en">Prenatal care closer to every expectant mother: appointments, test results and the care team in a single app.</span>
+        </p>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="case__cover media-reveal">
+        <img src="../assets/img/sim-maternidade/capa.svg" alt="Telas do aplicativo SIM Maternidade">
+      </figure>
+    </div>
+
+    <!-- ============ VISÃO GERAL ============ -->
+    <section class="case-section" id="visao-geral">
+      <div class="container case-grid">
+        <dl class="meta">
+          <div class="meta__item reveal-up"><dt><span class="pt">Cliente</span><span class="en">Client</span></dt>
+            <dd><span class="pt">Secretaria Municipal de Saúde de Campina Grande (PB)</span><span class="en">Municipal Health Department of Campina Grande, Brazil</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Empresa</span><span class="en">Company</span></dt><dd><span class="pt">Empresa de tecnologia</span><span class="en">Technology company</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Prazo</span><span class="en">Timeline</span></dt><dd><span class="pt">4 meses · 2024</span><span class="en">4 months · 2024</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Plataformas</span><span class="en">Platforms</span></dt>
+            <dd><span class="pt">App mobile para gestantes + painel para médicos</span><span class="en">Mobile app for expectant mothers + dashboard for doctors</span></dd></div>
+          <!-- Ferramentas: confirme as que usou (FigJam/Miro, Google Forms…) e acrescente aqui -->
+          <div class="meta__item reveal-up"><dt><span class="pt">Ferramentas</span><span class="en">Tools</span></dt><dd>Figma</dd></div>
+          <div class="meta__item reveal-up"><dt>Status</dt>
+            <dd><span class="status-dot"></span><span class="pt">Em uso pela rede municipal de saúde</span><span class="en">Live across the municipal health network</span></dd></div>
+        </dl>
+
+        <div class="case-body">
+          <p class="lead-text reveal-up">
+            <span class="pt">Gestantes da rede pública dependiam de ligações e idas ao posto para marcar exames e saber resultados. Desenhei um app simples, pensado para quem tem pouca familiaridade com tecnologia, que reúne agendamento, resultados de exames e conteúdo para gestações de risco, conectando a gestante à equipe que cuida dela.</span>
+            <span class="en">Expectant mothers in the public health system relied on phone calls and trips to the clinic to book tests and get results. I designed a simple app for people with little experience with technology. It brings together appointment booking, test results and content for high-risk pregnancies, connecting each mother to the team that cares for her.</span>
+          </p>
+          <div class="role reveal-up">
+            <h2 class="role__label"><span class="pt">Meu papel</span><span class="en">My role</span></h2>
+            <p><span class="pt">Product Designer única do projeto, de ponta a ponta: pesquisa, estratégia, UX, UI e acompanhamento da entrega.</span>
+              <span class="en">Sole Product Designer on the project, end to end: research, strategy, UX, UI and delivery follow-up.</span></p>
+            <ul class="chips"><li>UX Research</li><li><span class="pt">Estratégia</span><span class="en">Strategy</span></li><li>UX</li><li>UI</li><li>Design System</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 CONTEXTO E PROBLEMA ============ -->
+    <section class="case-section" id="problema">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>01</span> <span class="pt">Contexto e problema</span><span class="en">Context and problem</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">O pré-natal travava no <em>telefone</em> e na fila</span><span class="en">Prenatal care was stuck on the <em>phone</em> and in line</span></h2>
+        </header>
+        <div class="case-grid">
+          <div></div>
+          <div class="case-body">
+            <p class="reveal-up"><span class="pt">Para marcar exames do pré-natal ou saber um resultado, a gestante precisava ligar ou ir até o posto de saúde. Isso gerava espera, deslocamento e distância da equipe que acompanha a gestação. Para quem mora longe ou tem uma gestação de risco, cada atraso pesa ainda mais.</span>
+              <span class="en">To book prenatal tests or find out a result, mothers had to call or go to the health clinic. That meant waiting, travelling and feeling distant from the team following their pregnancy. For those who live far away or have a high-risk pregnancy, every delay weighs even more.</span></p>
+          </div>
+        </div>
+
+        <blockquote class="challenge reveal-up">
+          <p class="challenge__label"><span class="pt">Desafio de design</span><span class="en">Design challenge</span></p>
+          <p class="challenge__text"><span class="pt">Como levar o pré-natal até a gestante de forma rápida e prática, num público com pouca familiaridade com tecnologia?</span>
+            <span class="en">How might we bring prenatal care to mothers quickly and practically, for an audience with little familiarity with technology?</span></p>
+        </blockquote>
+
+        <div class="goals">
+          <div class="goals__col reveal-up">
+            <h3><span class="pt">Objetivos da Secretaria de Saúde</span><span class="en">Health Department goals</span></h3>
+            <ul>
+              <li><span class="pt">Garantir que o pré-natal chegue a todas as gestantes</span><span class="en">Make sure prenatal care reaches every expectant mother</span></li>
+              <li><span class="pt">Agilizar agendamentos e entrega de resultados</span><span class="en">Speed up bookings and delivery of results</span></li>
+              <li><span class="pt">Aproximar médicos e agentes das gestantes</span><span class="en">Bring doctors and health agents closer to mothers</span></li>
+              <li><span class="pt">Acompanhar de perto as gestações de risco</span><span class="en">Closely monitor high-risk pregnancies</span></li>
+            </ul>
+          </div>
+          <div class="goals__col reveal-up">
+            <h3><span class="pt">Objetivos das gestantes</span><span class="en">Mothers' goals</span></h3>
+            <ul>
+              <li><span class="pt">Agendar exames sem ligar nem ir ao posto</span><span class="en">Book tests without calling or going to the clinic</span></li>
+              <li><span class="pt">Ver resultados assim que saírem</span><span class="en">See results as soon as they are ready</span></li>
+              <li><span class="pt">Falar com a equipe de saúde com mais facilidade</span><span class="en">Reach the care team more easily</span></li>
+              <li><span class="pt">Ter informação confiável sobre a própria gestação</span><span class="en">Have reliable information about their pregnancy</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 PESQUISA ============ -->
+    <section class="case-section" id="pesquisa">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>02</span> <span class="pt">Processo · Pesquisa e benchmark</span><span class="en">Process · Research and benchmark</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Ouvir quem vive o <em>pré-natal</em> todos os dias</span><span class="en">Listening to the people who live <em>prenatal care</em> every day</span></h2>
+        </header>
+
+        <div class="case-grid">
+          <div class="big-stats">
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="15">0</span><p><span class="pt">gestantes entrevistadas</span><span class="en">mothers interviewed</span></p></div>
+            <div class="big-stat reveal-up"><span class="big-stat__num">1</span><p><span class="pt">visita ao posto para observar a rotina</span><span class="en">clinic visit to observe the routine</span></p></div>
+          </div>
+          <div class="case-body">
+            <p class="reveal-up"><span class="pt">Fiz entrevistas com 15 gestantes de uma unidade de saúde e visitei o posto para observar a rotina de atendimento. Também ouvi os agentes de saúde, que conhecem de perto as dificuldades das gestantes e da equipe.</span>
+              <span class="en">I interviewed 15 expectant mothers from a health unit and visited the clinic to observe the care routine. I also listened to community health agents, who know first-hand the struggles of both mothers and staff.</span></p>
+            <ol class="topics">
+              <li class="reveal-up"><strong><span class="pt">Perfil da gestante</span><span class="en">Mother's profile</span></strong><span class="pt">Idade, rotina, número de gestações e como chega ao posto.</span><span class="en">Age, routine, number of pregnancies and how she gets to the clinic.</span></li>
+              <li class="reveal-up"><strong><span class="pt">Acesso à tecnologia</span><span class="en">Access to technology</span></strong><span class="pt">Tipo de celular, internet e familiaridade com apps.</span><span class="en">Type of phone, internet access and familiarity with apps.</span></li>
+              <li class="reveal-up"><strong><span class="pt">Necessidades</span><span class="en">Needs</span></strong><span class="pt">O que mais faz falta no acompanhamento do pré-natal.</span><span class="en">What is most missing in prenatal follow-up.</span></li>
+              <li class="reveal-up"><strong><span class="pt">Confiança</span><span class="en">Trust</span></strong><span class="pt">Como se sentem ao compartilhar dados de saúde.</span><span class="en">How they feel about sharing health data.</span></li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="findings">
+          <h3 class="case-h3 reveal-up"><span class="pt">Principais descobertas</span><span class="en">Key findings</span></h3>
+          <p class="findings__note reveal-up"><span class="pt">Número de gestantes, entre as 15 entrevistadas</span><span class="en">Number of mothers, out of the 15 interviewed</span></p>
+          <!-- data-count = gestantes; data-value = largura da barra em % (gestantes ÷ 15 × 100) -->
+          <ul class="bars">
+            <li class="bar"><span class="bar__label"><span class="pt">Querem lembretes de consultas e exames</span><span class="en">Want reminders for appointments and tests</span></span><span class="bar__value"><span data-count="11">0</span><small><span class="pt"> de 15</span><span class="en"> of 15</span></small></span><span class="bar__track"><span class="bar__fill" data-value="73.3"></span></span></li>
+            <li class="bar"><span class="bar__label"><span class="pt">Usariam um app para acompanhar a gestação</span><span class="en">Would use an app to follow their pregnancy</span></span><span class="bar__value"><span data-count="10">0</span><small><span class="pt"> de 15</span><span class="en"> of 15</span></small></span><span class="bar__track"><span class="bar__fill" data-value="66.7"></span></span></li>
+            <li class="bar"><span class="bar__label"><span class="pt">Valorizam conteúdos educativos</span><span class="en">Value educational content</span></span><span class="bar__value"><span data-count="9">0</span><small><span class="pt"> de 15</span><span class="en"> of 15</span></small></span><span class="bar__track"><span class="bar__fill" data-value="60"></span></span></li>
+            <li class="bar"><span class="bar__label"><span class="pt">Querem registrar e acompanhar sintomas</span><span class="en">Want to log and track symptoms</span></span><span class="bar__value"><span data-count="9">0</span><small><span class="pt"> de 15</span><span class="en"> of 15</span></small></span><span class="bar__track"><span class="bar__fill" data-value="60"></span></span></li>
+            <li class="bar"><span class="bar__label"><span class="pt">Se preocupam com privacidade dos dados</span><span class="en">Worry about data privacy</span></span><span class="bar__value"><span data-count="6">0</span><small><span class="pt"> de 15</span><span class="en"> of 15</span></small></span><span class="bar__track"><span class="bar__fill" data-value="40"></span></span></li>
+            <li class="bar"><span class="bar__label"><span class="pt">Têm dificuldade com apps complexos</span><span class="en">Struggle with complex apps</span></span><span class="bar__value"><span data-count="5">0</span><small><span class="pt"> de 15</span><span class="en"> of 15</span></small></span><span class="bar__track"><span class="bar__fill" data-value="33.3"></span></span></li>
+          </ul>
+        </div>
+
+        <div class="two-cards">
+          <article class="info-card reveal-up">
+            <p class="info-card__label"><span class="pt">O que os agentes de saúde contaram</span><span class="en">What health agents told me</span></p>
+            <p><span class="pt">Muitas gestantes faltam ou atrasam exames por não conseguirem agendar, e os resultados demoram a chegar às mãos delas e dos médicos.</span>
+              <span class="en">Many mothers miss or delay tests because they can't book them, and results take a long time to reach them and their doctors.</span></p>
+          </article>
+          <article class="info-card reveal-up">
+            <p class="info-card__label">Benchmark · Meu SUS Digital</p>
+            <p><span class="pt">Principal referência pública no tema. A interface era genérica e cheia de informações que não importavam para a gestante, o que confunde quem tem pouca prática com tecnologia.</span>
+              <span class="en">The main public reference in this space. Its interface was generic and full of information that didn't matter to mothers, confusing for anyone with little tech experience.</span></p>
+            <p class="info-card__lesson"><span class="pt">Lição: focar só no que a gestante precisa, com poucas opções por tela.</span><span class="en">Lesson: focus only on what the mother needs, with few options per screen.</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 PERSONA ============ -->
+    <section class="case-section" id="persona">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>03</span> <span class="pt">Processo · Persona e mapa de empatia</span><span class="en">Process · Persona and empathy map</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Conheça a <em>Maria Clara</em></span><span class="en">Meet <em>Maria Clara</em></span></h2>
+        </header>
+
+        <div class="persona reveal-up">
+          <div class="persona__id">
+            <div class="persona__avatar" aria-hidden="true">MC</div>
+            <div>
+              <p class="persona__name">Maria Clara, 27</p>
+              <p class="persona__meta"><span class="pt">Primeiro filho · 22 semanas de gestação</span><span class="en">First child · 22 weeks pregnant</span></p>
+            </div>
+          </div>
+          <p class="persona__bio"><span class="pt">Usa o celular principalmente para WhatsApp e redes sociais e se perde em apps com muitas opções. Faz o pré-natal no posto do bairro e quer viver a gestação com tranquilidade e informação confiável.</span>
+            <span class="en">She uses her phone mostly for WhatsApp and social media and gets lost in apps with too many options. She does her prenatal care at the neighbourhood clinic and wants to go through pregnancy calmly and with reliable information.</span></p>
+          <div class="persona__cols">
+            <div><h3><span class="pt">Objetivos</span><span class="en">Goals</span></h3><p><span class="pt">Não perder nenhum exame, entender os resultados, sentir que a equipe está por perto.</span><span class="en">Never miss a test, understand her results, feel the care team is close by.</span></p></div>
+            <div><h3><span class="pt">Dores</span><span class="en">Pain points</span></h3><p><span class="pt">Ligações que não atendem, viagens ao posto só para marcar exame, demora nos resultados.</span><span class="en">Unanswered calls, trips to the clinic just to book a test, slow results.</span></p></div>
+            <div><h3><span class="pt">Medos</span><span class="en">Fears</span></h3><p><span class="pt">Que algo dê errado na gestação e ninguém perceba a tempo.</span><span class="en">That something goes wrong and nobody notices in time.</span></p></div>
+          </div>
+        </div>
+
+        <div class="empathy">
+          <div class="empathy__cell reveal-up"><h3><span class="pt">Pensa e sente</span><span class="en">Thinks and feels</span></h3><p><span class="pt">"Será que meu exame já saiu?" Ansiedade com a saúde do bebê.</span><span class="en">"Is my test result out yet?" Anxiety about the baby's health.</span></p></div>
+          <div class="empathy__cell reveal-up"><h3><span class="pt">Ouve</span><span class="en">Hears</span></h3><p><span class="pt">Orientações da agente de saúde e conselhos de família.</span><span class="en">Guidance from the health agent and advice from family.</span></p></div>
+          <div class="empathy__cell reveal-up"><h3><span class="pt">Vê</span><span class="en">Sees</span></h3><p><span class="pt">Fila no posto e telefone ocupado.</span><span class="en">Lines at the clinic and a busy phone line.</span></p></div>
+          <div class="empathy__cell reveal-up"><h3><span class="pt">Fala e faz</span><span class="en">Says and does</span></h3><p><span class="pt">Liga várias vezes, vai ao posto, pergunta em grupos de WhatsApp.</span><span class="en">Calls several times, goes to the clinic, asks in WhatsApp groups.</span></p></div>
+          <div class="empathy__cell empathy__cell--pain reveal-up"><h3><span class="pt">Dores</span><span class="en">Pains</span></h3><p><span class="pt">Espera, deslocamento, informação espalhada.</span><span class="en">Waiting, travelling, scattered information.</span></p></div>
+          <div class="empathy__cell empathy__cell--gain reveal-up"><h3><span class="pt">Ganhos</span><span class="en">Gains</span></h3><p><span class="pt">Tudo em um só lugar, resposta rápida, mais segurança.</span><span class="en">Everything in one place, quick answers, more peace of mind.</span></p></div>
+        </div>
+
+        <div class="statements">
+          <div class="statement reveal-up">
+            <p class="statement__label">Needs statement</p>
+            <p class="statement__text"><span class="pt">Maria Clara precisa de uma forma simples de agendar exames e acompanhar os resultados do pré-natal, porque hoje depende de ligações e idas ao posto que atrasam o cuidado com ela e com o bebê.</span>
+              <span class="en">Maria Clara needs a simple way to book tests and follow her prenatal results, because today she depends on phone calls and clinic visits that delay care for her and her baby.</span></p>
+          </div>
+          <div class="statement statement--accent reveal-up">
+            <p class="statement__label"><span class="pt">Como poderíamos…</span><span class="en">How might we…</span></p>
+            <p class="statement__text"><span class="pt">levar o pré-natal até a palma da mão da gestante, mesmo para quem quase não usa apps?</span>
+              <span class="en">put prenatal care in the palm of every mother's hand, even for those who barely use apps?</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 JORNADA ============ -->
+    <section class="case-section" id="jornada">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>04</span> <span class="pt">Processo · Jornada da gestante (antes do app)</span><span class="en">Process · Mother's journey (before the app)</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Onde o pré-natal <em>travava</em></span><span class="en">Where prenatal care <em>got stuck</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">A jornada mostrou onde o pré-natal travava: nos passos de agendar e de receber resultados. Foi ali que o app concentrou esforço.</span>
+            <span class="en">The journey showed where prenatal care got stuck: booking tests and getting results. That is where the app focused its effort.</span></p>
+        </header>
+
+        <div class="journey" tabindex="0" aria-label="Jornada da gestante">
+          <ol class="journey__track">
+            <li class="step"><span class="step__n">01</span><h3><span class="pt">Descobre a gravidez</span><span class="en">Finds out she's pregnant</span></h3>
+              <p class="step__do"><span class="pt">Vai ao posto para iniciar o pré-natal</span><span class="en">Goes to the clinic to start prenatal care</span></p>
+              <p class="step__think"><span class="pt">"Por onde começo?"</span><span class="en">"Where do I start?"</span></p>
+              <p class="step__feel">🙂 <span class="pt">Feliz e insegura</span><span class="en">Happy and unsure</span></p>
+              <p class="step__opp"><span class="pt">Cadastro simples e guia inicial</span><span class="en">Simple sign-up and starter guide</span></p></li>
+            <li class="step step--pain"><span class="step__n">02</span><h3><span class="pt">Agenda exames</span><span class="en">Books tests</span></h3>
+              <p class="step__do"><span class="pt">Liga para o posto ou vai pessoalmente</span><span class="en">Calls the clinic or goes in person</span></p>
+              <p class="step__think"><span class="pt">"Ninguém atende"</span><span class="en">"Nobody picks up"</span></p>
+              <p class="step__feel">😣 <span class="pt">Frustrada</span><span class="en">Frustrated</span></p>
+              <p class="step__opp"><span class="pt">Agendamento pelo app</span><span class="en">In-app booking</span></p></li>
+            <li class="step"><span class="step__n">03</span><h3><span class="pt">Faz os exames</span><span class="en">Takes the tests</span></h3>
+              <p class="step__do"><span class="pt">Vai ao laboratório na data marcada</span><span class="en">Goes to the lab on the scheduled date</span></p>
+              <p class="step__think"><span class="pt">"Quando sai o resultado?"</span><span class="en">"When will results come out?"</span></p>
+              <p class="step__feel">😟 <span class="pt">Ansiosa</span><span class="en">Anxious</span></p>
+              <p class="step__opp"><span class="pt">Lembretes e status do exame</span><span class="en">Reminders and test status</span></p></li>
+            <li class="step step--pain"><span class="step__n">04</span><h3><span class="pt">Espera resultados</span><span class="en">Waits for results</span></h3>
+              <p class="step__do"><span class="pt">Volta ao posto ou liga para saber</span><span class="en">Goes back to the clinic or calls to ask</span></p>
+              <p class="step__think"><span class="pt">"Está tudo bem com o bebê?"</span><span class="en">"Is the baby okay?"</span></p>
+              <p class="step__feel">😰 <span class="pt">Preocupada</span><span class="en">Worried</span></p>
+              <p class="step__opp"><span class="pt">Resultados direto no app</span><span class="en">Results straight in the app</span></p></li>
+            <li class="step"><span class="step__n">05</span><h3><span class="pt">Consulta com o médico</span><span class="en">Sees the doctor</span></h3>
+              <p class="step__do"><span class="pt">Leva papel dos exames</span><span class="en">Brings paper test results</span></p>
+              <p class="step__think"><span class="pt">"Esqueci um exame em casa"</span><span class="en">"I left a test at home"</span></p>
+              <p class="step__feel">😕 <span class="pt">Desorganizada</span><span class="en">Disorganized</span></p>
+              <p class="step__opp"><span class="pt">Exames compartilhados com o médico</span><span class="en">Tests shared with the doctor</span></p></li>
+            <li class="step"><span class="step__n">06</span><h3><span class="pt">Gestação de risco</span><span class="en">High-risk pregnancy</span></h3>
+              <p class="step__do"><span class="pt">Procura informação na internet</span><span class="en">Searches the internet for answers</span></p>
+              <p class="step__think"><span class="pt">"Isso é normal?"</span><span class="en">"Is this normal?"</span></p>
+              <p class="step__feel">😨 <span class="pt">Com medo</span><span class="en">Scared</span></p>
+              <p class="step__opp"><span class="pt">Guia confiável para gestação de risco</span><span class="en">Reliable guide for high-risk pregnancy</span></p></li>
+          </ol>
+        </div>
+        <p class="journey__legend"><span class="legend-dot"></span><span class="pt">Etapas mais críticas · Oportunidade em destaque no rodapé de cada etapa</span><span class="en">Most critical stages · Opportunity highlighted at the bottom of each stage</span></p>
+      </div>
+    </section>
+
+    <!-- ============ 05 ARQUITETURA E FLUXOS ============ -->
+    <section class="case-section" id="arquitetura">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>05</span> <span class="pt">Processo · Arquitetura da informação e fluxos</span><span class="en">Process · Information architecture and flows</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Quatro necessidades, <em>quatro áreas</em></span><span class="en">Four needs, <em>four areas</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">A pesquisa apontou quatro necessidades centrais. Elas viraram as quatro áreas do app, e tudo que não servia a elas ficou de fora.</span>
+            <span class="en">Research pointed to four core needs. They became the app's four areas, and everything that didn't serve them was left out.</span></p>
+        </header>
+
+        <div class="areas">
+          <article class="area reveal-up"><span class="area__n">A</span><h3><span class="pt">Agendamento de exames</span><span class="en">Test booking</span></h3>
+            <p><span class="pt">Marcar exames do pré-natal sem ligar nem ir ao posto.</span><span class="en">Book prenatal tests without calling or going to the clinic.</span></p>
+            <p class="area__base"><span class="pt">Principal dor relatada por gestantes e agentes</span><span class="en">Main pain point reported by mothers and agents</span></p></article>
+          <article class="area reveal-up"><span class="area__n">B</span><h3><span class="pt">Resultados de exames</span><span class="en">Test results</span></h3>
+            <p><span class="pt">Ver resultados assim que liberados.</span><span class="en">See results as soon as they are released.</span></p>
+            <p class="area__base"><span class="pt">11 de 15 gestantes querem lembretes e acompanhamento</span><span class="en">11 of 15 mothers want reminders and follow-up</span></p></article>
+          <article class="area reveal-up"><span class="area__n">C</span><h3><span class="pt">Compartilhamento com o médico</span><span class="en">Sharing with the doctor</span></h3>
+            <p><span class="pt">Médico acessa a gestante e seus exames.</span><span class="en">Doctors access each mother and her tests.</span></p>
+            <p class="area__base"><span class="pt">Fim do papel esquecido na consulta</span><span class="en">No more forgotten paperwork</span></p></article>
+          <article class="area reveal-up"><span class="area__n">D</span><h3><span class="pt">Guia de gestação de risco</span><span class="en">High-risk pregnancy guide</span></h3>
+            <p><span class="pt">Informação confiável em linguagem simples.</span><span class="en">Reliable information in plain language.</span></p>
+            <p class="area__base"><span class="pt">9 de 15 gestantes valorizam conteúdos educativos</span><span class="en">9 of 15 mothers value educational content</span></p></article>
+        </div>
+
+        <div class="case-grid sides">
+          <h3 class="case-h3 reveal-up"><span class="pt">Dois lados do produto</span><span class="en">Two sides of the product</span></h3>
+          <p class="reveal-up"><span class="pt">O app da gestante e o acesso do médico, que vê suas gestantes e os exames de cada uma. Assim a informação circula sem depender da gestante levar papel.</span>
+            <span class="en">The mother's app and the doctor's access, where they see their patients and each one's tests. Information flows without depending on mothers carrying paper.</span></p>
+        </div>
+
+        <div class="flow">
+          <h3 class="case-h3 reveal-up"><span class="pt">Fluxo principal: agendar um exame</span><span class="en">Main flow: booking a test</span></h3>
+          <ol class="flow__steps">
+            <li class="flow__step"><span>1</span><p><span class="pt">Entrar com e-mail e senha</span><span class="en">Log in with email and password</span></p></li>
+            <li class="flow__step"><span>2</span><p><span class="pt">Tocar em "Agendar exame" na tela inicial</span><span class="en">Tap "Book a test" on the home screen</span></p></li>
+            <li class="flow__step"><span>3</span><p><span class="pt">Escolher o exame</span><span class="en">Choose the test</span></p></li>
+            <li class="flow__step"><span>4</span><p><span class="pt">Escolher data e horário disponíveis</span><span class="en">Pick an available date and time</span></p></li>
+            <li class="flow__step"><span>5</span><p><span class="pt">Confirmar e receber lembrete</span><span class="en">Confirm and get a reminder</span></p></li>
+          </ol>
+
+          <!-- O fluxo nas telas reais do app -->
+          <div class="flow-screens" tabindex="0" aria-label="Fluxo nas telas do app">
+            <figure class="device media-reveal"><img src="../assets/img/sim-maternidade/tela-login.png" alt="Login" loading="lazy"><figcaption>Login</figcaption></figure>
+            <figure class="device media-reveal"><img src="../assets/img/sim-maternidade/tela-home.png" alt="Tela inicial" loading="lazy"><figcaption>Home</figcaption></figure>
+            <figure class="device media-reveal"><img src="../assets/img/sim-maternidade/tela-registros.png" alt="Exames, consultas e vacinas" loading="lazy"><figcaption><span class="pt">Exames, consultas e vacinas</span><span class="en">Tests, appointments and vaccines</span></figcaption></figure>
+            <figure class="device media-reveal"><img src="../assets/img/sim-maternidade/tela-consultas.png" alt="Minhas consultas" loading="lazy"><figcaption><span class="pt">Minhas consultas</span><span class="en">My appointments</span></figcaption></figure>
+            <figure class="device media-reveal"><img src="../assets/img/sim-maternidade/tela-registro-consulta.png" alt="Registro de consulta" loading="lazy"><figcaption><span class="pt">Registro de consulta</span><span class="en">Appointment form</span></figcaption></figure>
+          </div>
+        </div>
+
+        <div class="decisions">
+          <h3 class="case-h3 reveal-up"><span class="pt">Decisões de design guiadas pela pesquisa</span><span class="en">Research-driven design decisions</span></h3>
+          <ul>
+            <li class="reveal-up"><strong><span class="pt">Poucas opções por tela</span><span class="en">Few options per screen</span></strong><span class="pt">Como 5 das 15 gestantes tinham dificuldade com apps complexos, cada tela tem uma ação principal clara.</span><span class="en">Since 5 of the 15 mothers struggled with complex apps, each screen has one clear primary action.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Atalhos na tela inicial</span><span class="en">Shortcuts on the home screen</span></strong><span class="pt">As quatro áreas ficam a um toque, sem menus escondidos.</span><span class="en">All four areas are one tap away, with no hidden menus.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Linguagem do dia a dia</span><span class="en">Everyday language</span></strong><span class="pt">Termos médicos traduzidos para palavras que a gestante usa.</span><span class="en">Medical terms translated into words mothers actually use.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Leve e simples</span><span class="en">Light and simple</span></strong><span class="pt">Pensado para celulares básicos e internet instável.</span><span class="en">Built for basic phones and unstable internet.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Acesso protegido</span><span class="en">Protected access</span></strong><span class="pt">Login com e-mail e senha, e os exames só ficam visíveis para a gestante e seus médicos, respondendo à preocupação de 6 das 15 gestantes com privacidade.</span><span class="en">Email and password login, with tests visible only to the mother and her doctors, addressing the privacy concerns of 6 of the 15 mothers.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 WIREFRAMES E TESTE ============ -->
+    <section class="case-section" id="wireframes">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>06</span> <span class="pt">Processo · Wireframes e teste de usabilidade</span><span class="en">Process · Wireframes and usability testing</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Do esboço ao <em>protótipo testado</em></span><span class="en">From sketch to <em>tested prototype</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Comecei com esboços de baixa fidelidade para definir a hierarquia da tela inicial e o fluxo de agendamento. Depois evoluí para média fidelidade no Figma, já com o conteúdo real.</span>
+            <span class="en">I started with low-fidelity sketches to define the home screen hierarchy and booking flow, then moved to mid-fidelity in Figma with real content.</span></p>
+        </header>
+
+        <!-- Quando tiver uma imagem do wireframe, salve como assets/img/sim-maternidade/wireframe-home.png e descomente:
+        <div class="compare">
+          <figure class="shot media-reveal"><img src="../assets/img/sim-maternidade/wireframe-home.png" alt="Wireframe da tela inicial" loading="lazy">
+            <figcaption>Wireframe</figcaption></figure>
+          <div class="compare__arrow" aria-hidden="true">→</div>
+          <figure class="shot media-reveal"><img src="../assets/img/sim-maternidade/tela-home.png" alt="Tela inicial final" loading="lazy">
+            <figcaption><span class="pt">Tela final</span><span class="en">Final screen</span></figcaption></figure>
+        </div>
+        -->
+
+        <div class="test">
+          <!-- Acrescente o número de gestantes no teste quando tiver o dado -->
+          <p class="reveal-up"><span class="pt">Testei o protótipo navegável com gestantes da unidade de saúde, pedindo que realizassem tarefas reais sem ajuda.</span>
+            <span class="en">I tested the clickable prototype with mothers from the health unit, asking them to complete real tasks without help.</span></p>
+          <div class="test__row reveal-up">
+            <div><p class="test__k"><span class="pt">Tarefa</span><span class="en">Task</span></p><p><span class="pt">Agendar um exame</span><span class="en">Book a test</span></p></div>
+            <div><p class="test__k"><span class="pt">O que observei</span><span class="en">What I observed</span></p><p><span class="pt">Algumas hesitaram ao procurar o botão de confirmar</span><span class="en">Some hesitated while looking for the confirm button</span></p></div>
+            <div><p class="test__k"><span class="pt">Ajuste feito</span><span class="en">Change made</span></p><p><span class="pt">Reorganizei a ordem dos botões, com a ação principal em destaque e no fim do fluxo</span><span class="en">Reordered the buttons, with the primary action highlighted and at the end of the flow</span></p></div>
+          </div>
+          <!-- Acrescente aqui as tarefas "Ver o resultado de um exame" e "Encontrar o guia de gestação de risco" -->
+          <p class="insight reveal-up"><span class="pt">Para esse público, a posição e a ordem dos botões pesam mais que qualquer detalhe visual. Pequenos ajustes na hierarquia deixaram o fluxo mais direto.</span>
+            <span class="en">For this audience, button position and order matter more than any visual detail. Small hierarchy tweaks made the flow far more direct.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 07 SOLUÇÃO: STYLE GUIDE + UI ============ -->
+    <section class="case-section case-section--tint" id="solucao">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>07</span> <span class="pt">Solução · Style guide e Design System</span><span class="en">Solution · Style guide and Design System</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Acolhimento e <em>confiança</em></span><span class="en">Warmth and <em>trust</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">O lilás traz leveza e cuidado; o roxo escuro passa segurança e marca as ações principais. Muito espaço em branco para a gestante não se sentir sobrecarregada.</span>
+            <span class="en">Lilac brings lightness and care; deep purple conveys security and marks primary actions. Plenty of white space so mothers never feel overwhelmed.</span></p>
+        </header>
+
+        <!-- Cores conferidas no Style Guide do Figma -->
+        <div class="palette">
+          <div class="swatch reveal-up" style="--sw:#2f2a64"><span class="swatch__chip"></span><p class="swatch__name"><span class="pt">Roxo escuro · Primária</span><span class="en">Deep purple · Primary</span></p><p class="swatch__hex">#2F2A64</p><p class="swatch__use"><span class="pt">Botões, títulos e ações principais</span><span class="en">Buttons, headings and primary actions</span></p></div>
+          <div class="swatch reveal-up" style="--sw:#98afff"><span class="swatch__chip"></span><p class="swatch__name"><span class="pt">Lilás · Secundária</span><span class="en">Lilac · Secondary</span></p><p class="swatch__hex">#98AFFF</p><p class="swatch__use"><span class="pt">Selo Maternidade e destaques</span><span class="en">Maternity badge and highlights</span></p></div>
+          <div class="swatch reveal-up" style="--sw:#d9e1ff"><span class="swatch__chip"></span><p class="swatch__name"><span class="pt">Lilás claro</span><span class="en">Light lilac</span></p><p class="swatch__hex">#D9E1FF</p><p class="swatch__use"><span class="pt">Headers, cards de serviço e botões secundários</span><span class="en">Headers, service cards and secondary buttons</span></p></div>
+          <div class="swatch reveal-up" style="--sw:#f2f2f2"><span class="swatch__chip"></span><p class="swatch__name"><span class="pt">Neutros</span><span class="en">Neutrals</span></p><p class="swatch__hex">#FFFFFF · #F2F2F2 · #1D1D1B</p><p class="swatch__use"><span class="pt">Fundos, cards e textos</span><span class="en">Backgrounds, cards and text</span></p></div>
+        </div>
+        <div class="alerts reveal-up">
+          <p class="alerts__label"><span class="pt">Cores de feedback</span><span class="en">Feedback colors</span></p>
+          <span class="alert-chip" style="--sw:#61e16e"><i></i>Success #61E16E</span>
+          <span class="alert-chip" style="--sw:#17a2b8"><i></i>Info #17A2B8</span>
+          <span class="alert-chip" style="--sw:#ed932a"><i></i>Warning #ED932A</span>
+          <span class="alert-chip" style="--sw:#ff8989"><i></i>Danger #FF8989</span>
+        </div>
+
+        <div class="ds">
+          <div class="ds__item reveal-up"><h3><span class="pt">Tipografia</span><span class="en">Typography</span></h3><p><span class="pt">Open Sans, com títulos em peso forte e textos em tamanho confortável para leitura.</span><span class="en">Open Sans, with bold headings and body text at a comfortable reading size.</span></p>
+            <div class="type-demo" aria-hidden="true"><span class="type-demo__aa">Aa</span><span class="type-demo__info">Open Sans<br><small>Regular · Bold</small></span></div></div>
+          <div class="ds__item reveal-up"><h3><span class="pt">Componentes</span><span class="en">Components</span></h3><p><span class="pt">Botões grandes e arredondados, campos com rótulo sempre visível, cards de atalho na Home.</span><span class="en">Large rounded buttons, always-visible field labels, shortcut cards on Home.</span></p>
+            <div class="ds__demo" aria-hidden="true"><span class="demo-btn"><span class="pt">Agendar exame</span><span class="en">Book a test</span></span><span class="demo-chip">Maternidade</span></div></div>
+          <div class="ds__item reveal-up"><h3><span class="pt">Acessibilidade</span><span class="en">Accessibility</span></h3><p><span class="pt">Contraste alto nas ações, áreas de toque generosas, textos curtos.</span><span class="en">High-contrast actions, generous touch targets, short copy.</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section" id="telas">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>08</span> <span class="pt">Solução · Telas em alta fidelidade</span><span class="en">Solution · High-fidelity screens</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Cada tela, <em>uma decisão</em></span><span class="en">Every screen, <em>a decision</em></span></h2>
+        </header>
+
+        <div class="screens">
+          <figure class="screen">
+            <div class="device device--lg media-reveal"><img src="../assets/img/sim-maternidade/tela-login.png" alt="Tela de login do SIM Maternidade" loading="lazy"></div>
+            <figcaption><span class="screen__n">01</span><strong>Login</strong><span class="pt">Só e-mail e senha, sem distrações. Acesso protegido aos dados de saúde.</span><span class="en">Just email and password, no distractions. Protected access to health data.</span></figcaption>
+          </figure>
+          <figure class="screen">
+            <div class="device device--lg media-reveal"><img src="../assets/img/sim-maternidade/tela-home.png" alt="Tela inicial com atalhos para as áreas do app" loading="lazy"></div>
+            <figcaption><span class="screen__n">02</span><strong>Home</strong><span class="pt">As áreas principais a um toque, em cards grandes com título e uma linha de explicação.</span><span class="en">The main areas one tap away, in large cards with a title and a one-line explanation.</span></figcaption>
+          </figure>
+          <figure class="screen">
+            <div class="device device--lg media-reveal"><img src="../assets/img/sim-maternidade/tela-registro-consulta.png" alt="Formulário de registro de consulta" loading="lazy"></div>
+            <figcaption><span class="screen__n">03</span><strong><span class="pt">Agendamento</span><span class="en">Booking</span></strong><span class="pt">Rótulos sempre visíveis, ação principal no fim do fluxo e a gestante escolhe quem pode ver suas informações.</span><span class="en">Always-visible labels, the primary action at the end of the flow, and the mother chooses who can see her information.</span></figcaption>
+          </figure>
+          <figure class="screen">
+            <div class="device device--lg media-reveal"><img src="../assets/img/sim-maternidade/tela-consultas.png" alt="Lista de consultas com status" loading="lazy"></div>
+            <figcaption><span class="screen__n">04</span><strong><span class="pt">Consultas e resultados</span><span class="en">Appointments and results</span></strong><span class="pt">Lista clara por data, com o status de cada item: agendado ou realizado.</span><span class="en">A clear list by date, with each item's status: scheduled or done.</span></figcaption>
+          </figure>
+          <figure class="screen">
+            <div class="device device--lg media-reveal"><img src="../assets/img/sim-maternidade/tela-guia.png" alt="Guia da gestante" loading="lazy"></div>
+            <figcaption><span class="screen__n">05</span><strong><span class="pt">Guia da gestante</span><span class="en">Pregnancy guide</span></strong><span class="pt">Busca e temas em blocos curtos e linguagem simples, até os sinais de alerta.</span><span class="en">Search and topics in short blocks and plain language, down to warning signs.</span></figcaption>
+          </figure>
+          <div class="screen-note reveal-up">
+            <p class="screen-note__label"><span class="pt">Princípio que guiou todas as telas</span><span class="en">The principle behind every screen</span></p>
+            <p class="screen-note__text"><span class="pt">Uma ação principal por tela, em linguagem do dia a dia.</span><span class="en">One primary action per screen, in everyday language.</span></p>
+          </div>
+          <figure class="screen screen--wide">
+            <div class="shot media-reveal parallax"><img src="../assets/img/sim-maternidade/tela-portal-web.png" alt="Portal web do SIM Maternidade" loading="lazy"></div>
+            <figcaption><span class="screen__n">06</span><strong><span class="pt">Portal web</span><span class="en">Web portal</span></strong><span class="pt">A mesma estrutura do app no navegador, com recursos de acessibilidade: Libras, leitura em voz, contraste e ajuste do tamanho da fonte.</span><span class="en">The same structure as the app in the browser, with accessibility features: sign language, read-aloud, contrast and font size controls.</span></figcaption>
+          </figure>
+          <!-- Visão do médico: quando tiver a tela do painel médico, acrescente aqui uma figura como a de cima -->
+        </div>
+
+        <div class="proto reveal-up">
+          <a href="https://www.figma.com/design/k2PAGJ8dPTUp1iDkpv3zRj/SIM-Maternidade---GESTANTE--c%C3%B3pia-?node-id=3-14" target="_blank" rel="noopener" class="btn btn--primary magnetic">
+            <span class="pt">Ver protótipo navegável</span><span class="en">View clickable prototype</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 09 RESULTADOS ============ -->
+    <section class="case-section" id="resultados">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>09</span> <span class="pt">Resultados e aprendizados</span><span class="en">Results and learnings</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Da necessidade a um produto <em>em uso</em></span><span class="en">From a need to a product <em>in use</em></span></h2>
+        </header>
+
+        <div class="case-grid">
+          <div class="big-stats">
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="4">0</span><p><span class="pt">meses da pesquisa ao produto</span><span class="en">months from research to product</span></p></div>
+          </div>
+          <div class="case-body">
+            <p class="lead-text reveal-up"><span class="pt">Em 4 meses, o SIM Maternidade saiu da necessidade para um produto em uso na rede municipal de saúde. Gestantes agendam exames e acompanham resultados pelo celular, e os médicos têm os exames de cada gestante em mãos.</span>
+              <span class="en">In 4 months, SIM Maternidade went from a need to a product live across the municipal health network. Mothers book tests and follow results on their phones, and doctors have every patient's tests at hand.</span></p>
+          </div>
+        </div>
+
+        <blockquote class="testimonial reveal-up">
+          <p class="testimonial__text"><span class="pt">"O app facilitou meus agendamentos e concentrou meus exames e resultados tudo em um só lugar, isso ajuda muito no dia a dia."</span>
+            <span class="en">"The app made my bookings easier and put all my tests and results in one place. It really helps day to day."</span></p>
+          <footer class="testimonial__who">Roberta · <span class="pt">gestante usuária do SIM Maternidade</span><span class="en">expectant mother using SIM Maternidade</span></footer>
+        </blockquote>
+
+        <div class="learnings">
+          <article class="learning reveal-up"><span class="learning__n">01</span><h3><span class="pt">Simplicidade é acessibilidade</span><span class="en">Simplicity is accessibility</span></h3>
+            <p><span class="pt">Para um público com pouca familiaridade com tecnologia, cortar opções foi a decisão de design mais importante.</span><span class="en">For an audience with little tech familiarity, cutting options was the most important design decision.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">02</span><h3><span class="pt">Ouvir quem está na ponta muda o projeto</span><span class="en">Listening to frontline staff changes the project</span></h3>
+            <p><span class="pt">Os agentes de saúde revelaram dores que as gestantes nem sempre conseguiam nomear.</span><span class="en">Health agents revealed pain points mothers couldn't always put into words.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">03</span><h3><span class="pt">Testar cedo evita retrabalho</span><span class="en">Testing early prevents rework</span></h3>
+            <p><span class="pt">Ajustar a ordem dos botões no protótipo custou minutos; depois de desenvolvido, custaria semanas.</span><span class="en">Reordering buttons in the prototype took minutes; after development, it would have taken weeks.</span></p></article>
+        </div>
+
+        <div class="next-steps reveal-up">
+          <p class="info-card__label"><span class="pt">Próximos passos para o produto</span><span class="en">Next steps for the product</span></p>
+          <p><span class="pt">Medir a adesão ao pré-natal e o tempo entre exame e resultado depois do app, para provar o impacto com números.</span>
+            <span class="en">Measure prenatal adherence and the time between test and result after launch, to prove the impact with numbers.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMO PROJETO + CONTATO ============ -->
+    <a href="orbit-ads.html" class="next-project" data-cursor>
+      <div class="container">
+        <p class="eyebrow"><span class="pt">Próximo projeto</span><span class="en">Next project</span></p>
+        <p class="next-project__title">Orbit Ads
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+      </div>
+    </a>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="contact.eyebrow">Contato</p>
+        <h2 class="contact__title">
+          <span class="line"><span class="split" data-i18n="contact.t1">Vamos criar</span></span>
+          <span class="line"><em class="split" data-i18n="contact.t2">algo juntos?</em></span>
+        </h2>
+        <div class="contact__links">
+          <a href="mailto:antunessbrunaa@gmail.com" class="contact__mail magnetic">antunessbrunaa@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span class="year">2026</span> Bruna Antunes</p>
+      <p data-i18n="footer.made">Desenhado com cuidado no Brasil</p>
+      <a href="#" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../js/brand.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

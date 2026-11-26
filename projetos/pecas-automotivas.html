@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E-commerce de Peças Automotivas | Bruna Antunes</title>
+  <meta name="description" content="Projeto: e-commerce de autopeças na VTEX. Busca inteligente, compatibilidade, variação por lado com ícones, decisões de UX e style guide por Bruna Antunes.">
+  <meta property="og:title" content="E-commerce de Peças Automotivas | Bruna Antunes">
+  <meta property="og:description" content="Uma loja de autopeças desenhada para o cliente acertar a peça na primeira compra.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') d.setAttribute('lang', 'en');
+      d.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Exo+2:wght@400;600;700&family=Jost:wght@200&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/case.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name">Peças Automotivas</span>
+    <span class="loader__count">0</span>
+  </div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-i18n="cursor.view">Ver projeto</span></div>
+
+  <header class="header">
+    <a href="../index.html" class="logo" aria-label="Bruna Antunes — início">
+      <span class="brand-sign" data-brand-sign="header"></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html" class="nav__link" data-i18n="nav.home">Home</a>
+      <a href="../projetos.html" class="nav__link" data-i18n="nav.work">Projetos</a>
+      <a href="../index.html#sobre" class="nav__link" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" class="nav__link" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro" data-i18n-aria="theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="../index.html" data-i18n="nav.home">Home</a>
+    <a href="../projetos.html" data-i18n="nav.work">Projetos</a>
+    <a href="../index.html#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#contato" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main id="conteudo">
+    <!-- ============ CAPA ============ -->
+    <section class="hero hero--case">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <a href="../projetos.html#ecommerce" class="back reveal-up">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span class="pt">Todos os projetos</span><span class="en">All projects</span>
+        </a>
+        <p class="eyebrow reveal-up">Web &amp; E-commerce</p>
+        <h1 class="hero__title case__title" aria-label="Peças Automotivas">
+          <span class="line"><span class="split">Peças</span></span>
+          <span class="line"><span class="split">Automotivas</span></span>
+        </h1>
+        <p class="case__subtitle reveal-up">
+          <span class="pt">Uma loja de autopeças desenhada para o cliente acertar a peça na primeira compra.</span>
+          <span class="en">An auto parts store designed so customers get the right part on their first purchase.</span>
+        </p>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="case__cover media-reveal">
+        <img src="../assets/img/pecas-automotivas/capa.jpg" alt="Loja de autopeças em celular e notebook, com um carro vermelho ao fundo">
+      </figure>
+    </div>
+
+    <!-- ============ VISÃO GERAL ============ -->
+    <section class="case-section" id="visao-geral">
+      <div class="container case-grid">
+        <dl class="meta">
+          <div class="meta__item reveal-up"><dt><span class="pt">Cliente</span><span class="en">Client</span></dt>
+            <dd><span class="pt">Loja de peças automotivas com loja física e vendas no Mercado Livre</span><span class="en">Auto parts retailer with a physical store and sales on Mercado Livre</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Empresa</span><span class="en">Company</span></dt><dd><span class="pt">Agência</span><span class="en">Agency</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Prazo</span><span class="en">Timeline</span></dt><dd><span class="pt">5 dias · 2022</span><span class="en">5 days · 2022</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Plataforma</span><span class="en">Platform</span></dt>
+            <dd><span class="pt">VTEX (e-commerce responsivo, desktop e mobile)</span><span class="en">VTEX (responsive e-commerce, desktop and mobile)</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Ferramentas</span><span class="en">Tools</span></dt><dd>Figma, Photoshop, Illustrator</dd></div>
+          <div class="meta__item reveal-up"><dt>Status</dt><dd><span class="status-dot"></span><span class="pt">Publicado</span><span class="en">Live</span></dd></div>
+        </dl>
+
+        <div class="case-body">
+          <p class="lead-text reveal-up">
+            <span class="pt">A loja vendia em loja física e no Mercado Livre e queria um e-commerce próprio. O maior problema do setor era claro: muitos clientes compravam a peça errada. Em cinco dias, desenhei uma loja em que buscar, conferir a compatibilidade e escolher a variação certa é simples, inclusive no celular.</span>
+            <span class="en">The retailer sold in its physical store and on Mercado Livre and wanted its own e-commerce. The sector's biggest problem was clear: many customers bought the wrong part. In five days, I designed a store where searching, checking compatibility and choosing the right variation is simple, on mobile too.</span>
+          </p>
+          <div class="role reveal-up">
+            <h2 class="role__label"><span class="pt">Meu papel</span><span class="en">My role</span></h2>
+            <p><span class="pt">Designer UX/UI responsável pelo layout completo: navegação, busca, página de produto, style guide e componentes.</span>
+              <span class="en">UX/UI Designer responsible for the complete layout: navigation, search, product page, style guide and components.</span></p>
+            <ul class="chips"><li>UX</li><li>UI</li><li><span class="pt">Busca</span><span class="en">Search</span></li><li>Style guide</li><li>VTEX</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 DESAFIO ============ -->
+    <section class="case-section" id="desafio">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>01</span> <span class="pt">Contexto e problema</span><span class="en">Context and problem</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">A peça precisa <em>servir no carro</em></span><span class="en">The part has to <em>fit the car</em></span></h2>
+        </header>
+        <div class="case-grid">
+          <div></div>
+          <div class="case-body">
+            <p class="reveal-up"><span class="pt">Em autopeças, não basta gostar do produto: a peça precisa servir no carro. Um farol do lado errado ou de um ano diferente vira troca, frete perdido e cliente frustrado. A loja tinha muitas compras erradas, e o novo e-commerce precisava resolver isso.</span>
+              <span class="en">In auto parts, liking the product isn't enough: the part has to fit the car. A headlight for the wrong side or a different year means a return, lost shipping and a frustrated customer. The store had many wrong purchases, and the new e-commerce needed to solve that.</span></p>
+          </div>
+        </div>
+
+        <h3 class="case-h3 reveal-up needs-title"><span class="pt">O que a loja precisava fazer</span><span class="en">What the store needed to do</span></h3>
+        <ol class="needs">
+          <li class="reveal-up"><span class="needs__n">01</span><strong><span class="pt">Ajudar a achar a peça certa</span><span class="en">Help find the right part</span></strong><span class="pt">mesmo para quem não sabe o nome técnico.</span><span class="en">even for those who don't know the technical name.</span></li>
+          <li class="reveal-up"><span class="needs__n">02</span><strong><span class="pt">Deixar a compatibilidade clara</span><span class="en">Make compatibility clear</span></strong><span class="pt">para quais modelos e anos a peça serve.</span><span class="en">which models and years the part fits.</span></li>
+          <li class="reveal-up"><span class="needs__n">03</span><strong><span class="pt">Evitar erros de variação</span><span class="en">Prevent variation mistakes</span></strong><span class="pt">como o lado do farol ou do retrovisor.</span><span class="en">such as the side of the headlight or mirror.</span></li>
+          <li class="reveal-up"><span class="needs__n">04</span><strong><span class="pt">Tirar dúvidas antes da compra</span><span class="en">Answer questions before buying</span></strong><span class="pt">e não depois.</span><span class="en">not after.</span></li>
+          <li class="reveal-up"><span class="needs__n">05</span><strong><span class="pt">Ter a mesma experiência no celular</span><span class="en">Offer the same experience on mobile</span></strong><span class="pt">de onde muitos clientes acessam, inclusive dentro da oficina.</span><span class="en">where many customers browse, even inside the workshop.</span></li>
+        </ol>
+
+        <blockquote class="challenge reveal-up">
+          <p class="challenge__label"><span class="pt">Desafio de design</span><span class="en">Design challenge</span></p>
+          <p class="challenge__text"><span class="pt">Como fazer o cliente ter certeza de que a peça serve no carro dele, antes de clicar em Comprar?</span>
+            <span class="en">How might we make customers sure the part fits their car before they click Buy?</span></p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ 02 PÚBLICO E REFERÊNCIAS ============ -->
+    <section class="case-section" id="publico">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>02</span> <span class="pt">Processo · Público e referências</span><span class="en">Process · Audience and references</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Dois públicos, <em>dois jeitos de buscar</em></span><span class="en">Two audiences, <em>two ways to search</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">A loja atende dois perfis com níveis de conhecimento muito diferentes.</span><span class="en">The store serves two profiles with very different levels of knowledge.</span></p>
+        </header>
+
+        <div class="personas3 personas3--2">
+          <article class="persona3 reveal-up">
+            <span class="persona3__icon" aria-hidden="true">🚗</span>
+            <h3><span class="pt">Dono do carro</span><span class="en">Car owner</span></h3>
+            <p class="persona3__k"><span class="pt">Como busca</span><span class="en">How they search</span></p>
+            <p><span class="pt">Pelo carro e pelo problema ("farol Saveiro").</span><span class="en">By car and by problem ("Saveiro headlight").</span></p>
+            <p class="persona3__k"><span class="pt">O que precisa</span><span class="en">What they need</span></p>
+            <p><span class="pt">Ter certeza de que a peça serve.</span><span class="en">To be sure the part fits.</span></p>
+            <p class="persona3__k"><span class="pt">Como o design ajuda</span><span class="en">How design helps</span></p>
+            <p class="persona3__a"><span class="pt">Busca por carro, filtro por montadora e lista de compatibilidade</span><span class="en">Search by car, filter by carmaker and a compatibility list</span></p>
+          </article>
+          <article class="persona3 reveal-up">
+            <span class="persona3__icon" aria-hidden="true">🔧</span>
+            <h3><span class="pt">Mecânicos e oficinas</span><span class="en">Mechanics and workshops</span></h3>
+            <p class="persona3__k"><span class="pt">Como busca</span><span class="en">How they search</span></p>
+            <p><span class="pt">Pelo nome técnico ou código da peça.</span><span class="en">By technical name or part code.</span></p>
+            <p class="persona3__k"><span class="pt">O que precisa</span><span class="en">What they need</span></p>
+            <p><span class="pt">Rapidez e especificações técnicas.</span><span class="en">Speed and technical specs.</span></p>
+            <p class="persona3__k"><span class="pt">Como o design ajuda</span><span class="en">How design helps</span></p>
+            <p class="persona3__a"><span class="pt">Busca por peça e marca, código de referência e ficha técnica</span><span class="en">Search by part and brand, reference code and spec sheet</span></p>
+          </article>
+        </div>
+
+        <div class="statement statement--accent takeaway reveal-up">
+          <p class="statement__label"><span class="pt">Referências: grandes lojas de autopeças e o Mercado Livre</span><span class="en">References: leading auto parts stores and Mercado Livre</span></p>
+          <p class="statement__text"><span class="pt">Os clientes já estavam acostumados a buscar por modelo e ano do carro e a conferir a compatibilidade na descrição. Mantive esses padrões e acrescentei o que faltava: deixar a variação da peça impossível de confundir.</span>
+            <span class="en">Customers were used to searching by car model and year and checking compatibility in the description. I kept those patterns and added what was missing: making the part variation impossible to mix up.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 JORNADA ============ -->
+    <section class="case-section" id="jornada">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>03</span> <span class="pt">Processo · Jornada de compra</span><span class="en">Process · Purchase journey</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Um ponto de checagem <em>em cada etapa</em></span><span class="en">A checkpoint <em>at every step</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Cada etapa da jornada tem um ponto de checagem para o cliente confirmar que está no caminho certo.</span>
+            <span class="en">Every step of the journey has a checkpoint so customers can confirm they're on the right track.</span></p>
+        </header>
+
+        <div class="journey" tabindex="0" aria-label="Jornada de compra">
+          <ol class="journey__track">
+            <li class="step"><span class="step__n">01</span><h3><span class="pt">Busca</span><span class="en">Search</span></h3>
+              <p class="step__think"><span class="pt">"Como acho a peça do meu carro?"</span><span class="en">"How do I find the part for my car?"</span></p>
+              <p class="step__opp"><span class="pt">Busca por peça, marca ou carro, que entende erros de digitação e sinônimos</span><span class="en">Search by part, brand or car that understands typos and synonyms</span></p></li>
+            <li class="step"><span class="step__n">02</span><h3><span class="pt">Navegação</span><span class="en">Browsing</span></h3>
+              <p class="step__think"><span class="pt">"Quero ver só o que serve no meu carro"</span><span class="en">"I only want to see what fits my car"</span></p>
+              <p class="step__opp"><span class="pt">Busque por montadoras, Compre por categoria, filtros e ordenação</span><span class="en">Search by carmaker, Shop by category, filters and sorting</span></p></li>
+            <li class="step step--pain"><span class="step__n">03</span><h3><span class="pt">Produto</span><span class="en">Product</span></h3>
+              <p class="step__think"><span class="pt">"Essa peça serve mesmo?"</span><span class="en">"Does this part really fit?"</span></p>
+              <p class="step__opp"><span class="pt">Fotos em alta qualidade, lista de compatibilidade e ficha técnica</span><span class="en">High-quality photos, compatibility list and spec sheet</span></p></li>
+            <li class="step step--pain"><span class="step__n">04</span><h3><span class="pt">Variação</span><span class="en">Variation</span></h3>
+              <p class="step__think"><span class="pt">"Qual lado eu preciso?"</span><span class="en">"Which side do I need?"</span></p>
+              <p class="step__opp"><span class="pt">Opções de lado com ícones: direito + esquerdo, passageiro ou motorista</span><span class="en">Side options with icons: right + left, passenger or driver</span></p></li>
+            <li class="step"><span class="step__n">05</span><h3><span class="pt">Dúvida</span><span class="en">Doubt</span></h3>
+              <p class="step__think"><span class="pt">"E se eu ainda não tiver certeza?"</span><span class="en">"What if I'm still not sure?"</span></p>
+              <p class="step__opp"><span class="pt">Botão "Fale com nosso atendente" ao lado do Comprar</span><span class="en">"Talk to our agent" button next to Buy</span></p></li>
+            <li class="step"><span class="step__n">06</span><h3><span class="pt">Decisão</span><span class="en">Decision</span></h3>
+              <p class="step__think"><span class="pt">"Quanto fica e se der errado?"</span><span class="en">"How much, and what if it goes wrong?"</span></p>
+              <p class="step__opp"><span class="pt">10x sem juros, cálculo de frete, garantia e troca fácil</span><span class="en">10 interest-free instalments, shipping calculator, warranty and easy returns</span></p></li>
+          </ol>
+        </div>
+        <p class="journey__legend"><span class="legend-dot"></span><span class="pt">Etapas mais críticas: produto e variação, onde aconteciam as compras erradas</span><span class="en">Most critical stages: product and variation, where wrong purchases happened</span></p>
+      </div>
+    </section>
+
+    <!-- ============ 04 DESTAQUE: VARIAÇÃO POR LADO ============ -->
+    <section class="case-section case-section--tint" id="destaque">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>04</span> <span class="pt">Destaque do projeto · Variação por lado</span><span class="en">Project highlight · Variation by side</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">"Passageiro" e "motorista" <em>no lugar de direito e esquerdo</em></span><span class="en">"Passenger" and "driver" <em>instead of right and left</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">O maior motivo de compra errada era o lado da peça. Em vez de um seletor de texto, criei opções visuais com ícones que mostram o lado escolhido. Usar "passageiro" e "motorista" tira a dúvida de quem olha o carro de frente ou de dentro.</span>
+            <span class="en">The main reason for wrong purchases was the side of the part. Instead of a text selector, I created visual options with icons showing the chosen side. Using "passenger" and "driver" removes the doubt for people looking at the car from the front or from inside.</span></p>
+        </header>
+
+        <figure class="highlight-shot media-reveal"><img src="../assets/img/pecas-automotivas/variacao-lado.jpg" alt="Página de produto com o seletor de lado: direito e esquerdo, direito passageiro e esquerdo motorista" loading="lazy"></figure>
+
+        <div class="side-options">
+          <div class="side-option reveal-up"><span class="side-option__dot side-option__dot--on" aria-hidden="true"></span><div><strong><span class="pt">Lado direito + esquerdo</span><span class="en">Right + left side</span></strong><p><span class="pt">O par completo, para quem vai trocar os dois.</span><span class="en">The full pair, for those replacing both.</span></p></div></div>
+          <div class="side-option reveal-up"><span class="side-option__dot" aria-hidden="true"></span><div><strong><span class="pt">Lado direito · passageiro</span><span class="en">Right side · passenger</span></strong><p><span class="pt">O lado de quem vai sentado ao lado do motorista.</span><span class="en">The side of whoever sits next to the driver.</span></p></div></div>
+          <div class="side-option reveal-up"><span class="side-option__dot" aria-hidden="true"></span><div><strong><span class="pt">Lado esquerdo · motorista</span><span class="en">Left side · driver</span></strong><p><span class="pt">O lado de quem dirige, sem precisar pensar em direita e esquerda.</span><span class="en">The driver's side, no need to think about right and left.</span></p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 DECISÕES DE UX ============ -->
+    <section class="case-section" id="decisoes">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>05</span> <span class="pt">Solução · Decisões de UX por tela</span><span class="en">Solution · UX decisions by screen</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Em autopeças, UX é <em>evitar o erro</em></span><span class="en">In auto parts, UX means <em>preventing mistakes</em></span></h2>
+        </header>
+
+        <h3 class="screen-group reveal-up"><span>A</span> Home</h3>
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/pecas-automotivas/desktop-topo.jpg" alt="Topo da home com busca larga, menu de categorias e banner" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Busca em destaque</span><span class="en">Prominent search</span></strong><span class="pt">Campo largo no topo: "Procure aqui sua peça, marca ou carro". A busca inteligente entende erros de digitação, sinônimos e dá sugestões enquanto o cliente digita.</span><span class="en">A wide field at the top: "Search for your part, brand or car". Smart search understands typos and synonyms and suggests results as customers type.</span></li>
+          </ul>
+        </div>
+        <div class="ux-block">
+          <div class="stack-shots">
+            <figure class="shot media-reveal"><img src="../assets/img/pecas-automotivas/desktop-categorias.jpg" alt="Compre por categoria com fotos das peças" loading="lazy"></figure>
+            <figure class="shot media-reveal"><img src="../assets/img/pecas-automotivas/desktop-montadoras.jpg" alt="Busque por montadoras em ordem alfabética" loading="lazy"></figure>
+          </div>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Compre por categoria</span><span class="en">Shop by category</span></strong><span class="pt">Fotos de cada tipo de peça (faróis, para-choques, grades) para reconhecer pelo visual.</span><span class="en">Photos of each type of part (headlights, bumpers, grilles) so customers recognise it visually.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Busque por montadoras</span><span class="en">Search by carmaker</span></strong><span class="pt">Quem não sabe o nome da peça começa pela marca do carro.</span><span class="en">Those who don't know the part's name start from the car brand.</span></li>
+          </ul>
+        </div>
+        <div class="ux-block">
+          <div class="stack-shots">
+            <figure class="shot media-reveal"><img src="../assets/img/pecas-automotivas/desktop-ofertas.jpg" alt="Vitrine Melhores ofertas" loading="lazy"></figure>
+            <figure class="shot media-reveal"><img src="../assets/img/pecas-automotivas/desktop-beneficios.jpg" alt="Faixa de benefícios: entrega para todo o Brasil, 10x sem juros e troca fácil" loading="lazy"></figure>
+          </div>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Faixa de benefícios</span><span class="en">Benefits bar</span></strong><span class="pt">Entrega para todo o Brasil, parcelamento em até 10x e troca fácil.</span><span class="en">Nationwide delivery, up to 10 instalments and easy returns.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Sobre a loja</span><span class="en">About the store</span></strong><span class="pt">Mais abaixo, a história desde a loja física reforça a confiança de quem não conhecia a marca.</span><span class="en">Further down, the story since the physical store reinforces trust for those who didn't know the brand.</span></li>
+          </ul>
+        </div>
+
+        <h3 class="screen-group reveal-up"><span>B</span> <span class="pt">Categoria</span><span class="en">Category</span></h3>
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/pecas-automotivas/desktop-catalogo.jpg" alt="Página de categoria com filtros por preço, tipo, marca, montadora, modelo e ano" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Filtros que falam a língua do carro</span><span class="en">Filters in the car's language</span></strong><span class="pt">Preço, tipo, marca, montadora, modelo e ano do carro, com ordenação no topo.</span><span class="en">Price, type, brand, carmaker, model and car year, with sorting at the top.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Cards padronizados</span><span class="en">Standardised cards</span></strong><span class="pt">Foto, nome com modelo e ano, preço, parcela e botão Comprar.</span><span class="en">Photo, name with model and year, price, instalment and Buy button.</span></li>
+          </ul>
+        </div>
+
+        <h3 class="screen-group reveal-up"><span>C</span> <span class="pt">Página de produto</span><span class="en">Product page</span></h3>
+        <div class="ux-block">
+          <div class="stack-shots">
+            <figure class="shot media-reveal"><img src="../assets/img/pecas-automotivas/desktop-produto-topo.jpg" alt="Topo da página de produto com galeria, título completo, preço, seletor de lado, Comprar e frete" loading="lazy"></figure>
+            <figure class="shot media-reveal"><img src="../assets/img/pecas-automotivas/desktop-produto-info.jpg" alt="Descrição com compatibilidade e ficha técnica e vitrine Veja também" loading="lazy"></figure>
+          </div>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Fotos em alta qualidade</span><span class="en">High-quality photos</span></strong><span class="pt">Com miniaturas, para o cliente comparar com a peça do próprio carro.</span><span class="en">With thumbnails, so customers can compare with the part on their own car.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Nome completo</span><span class="en">Full name</span></strong><span class="pt">Peça, modelo e ano no título (ex.: "Farol Saveiro G7 2016 a 2019 Máscara Negra").</span><span class="en">Part, model and year in the title (e.g. "Saveiro G7 2016–2019 Black Mask Headlight").</span></li>
+            <li class="reveal-up"><strong><span class="pt">Compatibilidade e ficha técnica</span><span class="en">Compatibility and spec sheet</span></strong><span class="pt">Modelos e anos compatíveis, especificações, garantia e código de referência para os mecânicos.</span><span class="en">Compatible models and years, specs, warranty and a reference code for mechanics.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Frete e atendimento antes da compra</span><span class="en">Shipping and support before buying</span></strong><span class="pt">Cálculo de frete logo abaixo do Comprar e o botão "Fale com nosso atendente", para tirar dúvidas antes da compra, e não depois.</span><span class="en">Shipping calculator right below Buy and a "Talk to our agent" button, to answer questions before buying, not after.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Veja também</span><span class="en">See also</span></strong><span class="pt">Sugere outras peças para o mesmo carro.</span><span class="en">Suggests other parts for the same car.</span></li>
+          </ul>
+        </div>
+
+        <div class="browser reveal-up">
+          <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>Peças Automotivas</span></div>
+          <div class="browser__screen" data-scroll-shot>
+            <img src="../assets/img/pecas-automotivas/desktop-home.jpg" alt="Home completa da loja de autopeças" loading="lazy">
+          </div>
+        </div>
+        <p class="strip-hint browser__hint"><span class="pt">Role para ver a home inteira passando na tela</span><span class="en">Scroll to watch the full home page move across the screen</span></p>
+      </div>
+    </section>
+
+    <!-- ============ 06 CONCEITO VISUAL ============ -->
+    <section class="case-section case-section--tint" id="conceito">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>06</span> <span class="pt">Solução · Conceito visual e style guide</span><span class="en">Solution · Visual concept and style guide</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Velocidade e potência, <em>vermelho com economia</em></span><span class="en">Speed and power, <em>red used sparingly</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">O preto e o vermelho da marca trazem a energia do universo automotivo. Usei o preto como moldura e o vermelho com economia, só onde o cliente precisa olhar: busca, preços em destaque e chamadas.</span>
+            <span class="en">The brand's black and red bring the energy of the automotive world. I used black as a frame and red sparingly, only where customers need to look: search, highlighted prices and calls to action.</span></p>
+        </header>
+
+        <!-- Cores medidas nas telas do layout -->
+        <div class="palette">
+          <div class="swatch reveal-up" style="--sw:#2b2b2b"><span class="swatch__chip"></span><p class="swatch__name"><span class="pt">Cinza-escuro · Primária</span><span class="en">Dark grey · Primary</span></p><p class="swatch__hex">#2B2B2B</p><p class="swatch__use"><span class="pt">Cabeçalho e menu</span><span class="en">Header and menu</span></p></div>
+          <div class="swatch reveal-up" style="--sw:#f3372c"><span class="swatch__chip"></span><p class="swatch__name"><span class="pt">Vermelho · Primária</span><span class="en">Red · Primary</span></p><p class="swatch__hex">#F3372C</p><p class="swatch__use"><span class="pt">Busca, ícones, preços e destaques</span><span class="en">Search, icons, prices and highlights</span></p></div>
+          <div class="swatch reveal-up" style="--sw:#0db60a"><span class="swatch__chip"></span><p class="swatch__name"><span class="pt">Verde · Comprar</span><span class="en">Green · Buy</span></p><p class="swatch__hex">#0DB60A</p><p class="swatch__use"><span class="pt">Separado da paleta, para a compra nunca se confundir com um destaque</span><span class="en">Outside the palette, so buying is never confused with a highlight</span></p></div>
+          <div class="swatch reveal-up" style="--sw:#ececec"><span class="swatch__chip"></span><p class="swatch__name"><span class="pt">Apoio</span><span class="en">Support</span></p><p class="swatch__hex">#FFFFFF · #ECECEC</p><p class="swatch__use"><span class="pt">Fundos de vitrine, rodapé e textos</span><span class="en">Showcase backgrounds, footer and text</span></p></div>
+        </div>
+
+        <div class="ds">
+          <div class="ds__item reveal-up"><h3><span class="pt">Tipografia</span><span class="en">Typography</span></h3><p><span class="pt">Exo 2, com hierarquia de H1 a H6: geométrica e com cara de tecnologia automotiva.</span><span class="en">Exo 2, with an H1–H6 hierarchy: geometric and with an automotive-tech feel.</span></p>
+            <div class="type-demo" aria-hidden="true" style="font-family:'Exo 2',sans-serif"><span class="type-demo__aa" style="font-weight:700;font-style:italic">Aa</span><span class="type-demo__info">Exo 2<br><small>Bold · Semi Bold · Regular</small></span></div></div>
+          <div class="ds__item reveal-up"><h3><span class="pt">Secundárias</span><span class="en">Secondary</span></h3><p><span class="pt">Preto e vermelho-escuro para fundos e estados de hover.</span><span class="en">Black and dark red for backgrounds and hover states.</span></p></div>
+          <div class="ds__item reveal-up"><h3><span class="pt">Componentes</span><span class="en">Components</span></h3><p><span class="pt">Ícones de busca, carrinho, conta, filtros e frete; botões Comprar, Finalizar compra e Fale com nosso atendente.</span><span class="en">Search, cart, account, filter and shipping icons; Buy, Checkout and Talk to our agent buttons.</span></p>
+            <div class="ds__demo" aria-hidden="true"><span class="ac-btn ac-btn--green"><span class="pt">Comprar</span><span class="en">Buy</span></span><span class="ac-btn ac-btn--red"><span class="pt">Fale com nosso atendente</span><span class="en">Talk to our agent</span></span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 07 MOBILE ============ -->
+    <section class="case-section" id="mobile">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>07</span> <span class="pt">Solução · Mobile</span><span class="en">Solution · Mobile</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Da loja <em>para dentro da oficina</em></span><span class="en">From the store <em>into the workshop</em></span></h2>
+        </header>
+
+        <div class="mobile-split">
+          <div class="device device--lg phone-scroll media-reveal">
+            <div class="phone-scroll__screen" data-scroll-shot><img src="../assets/img/pecas-automotivas/mobile-produto-pagina.jpg" alt="Página de produto completa no celular" loading="lazy"></div>
+          </div>
+          <div class="case-body">
+            <p class="lead-text reveal-up"><span class="pt">Muitos clientes, incluindo mecânicos dentro da oficina, buscam peças pelo celular. Por isso a experiência é a mesma em qualquer tela.</span>
+              <span class="en">Many customers, including mechanics inside the workshop, search for parts on their phones. That's why the experience is the same on any screen.</span></p>
+            <p class="reveal-up"><span class="pt">A busca fica sempre visível no topo, as categorias e as montadoras aparecem logo na home, os cards ficam dois por linha e, na página de produto, a variação por lado, o botão Comprar e o frete seguem a mesma ordem do desktop.</span>
+              <span class="en">Search is always visible at the top, categories and carmakers appear right on the home page, cards sit two per row and, on the product page, the side variation, Buy button and shipping follow the same order as desktop.</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mobile-strip" tabindex="0" aria-label="Telas mobile">
+        <figure class="device media-reveal"><img src="../assets/img/pecas-automotivas/mobile-home.jpg" alt="Home no celular" loading="lazy"><figcaption>Home</figcaption></figure>
+        <figure class="device media-reveal"><img src="../assets/img/pecas-automotivas/mobile-catalogo.jpg" alt="Categoria com ordenação e filtro no celular" loading="lazy"><figcaption><span class="pt">Categoria</span><span class="en">Category</span></figcaption></figure>
+        <figure class="device media-reveal"><img src="../assets/img/pecas-automotivas/mobile-produto.jpg" alt="Produto no celular" loading="lazy"><figcaption><span class="pt">Produto</span><span class="en">Product</span></figcaption></figure>
+        <figure class="device media-reveal"><img src="../assets/img/pecas-automotivas/mobile-produto-compra.jpg" alt="Seletor de lado, Comprar e frete no celular" loading="lazy"><figcaption><span class="pt">Lado, Comprar e frete</span><span class="en">Side, Buy and shipping</span></figcaption></figure>
+      </div>
+
+      <div class="container">
+        <div class="proto reveal-up">
+          <a href="https://www.figma.com/proto/4GThCTwCTCT4CkHbaxJpJn?kind=proto&amp;node-id=11-286&amp;page-id=11:285&amp;scaling=scale-down&amp;starting-point-node-id=11:286&amp;t=ceXOsOAleICy4JDO-1&amp;type=design&amp;viewport=830,242,0.2" target="_blank" rel="noopener" class="btn btn--primary magnetic">
+            <span class="pt">Ver protótipo navegável</span><span class="en">View clickable prototype</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 RESULTADOS ============ -->
+    <section class="case-section" id="resultados">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>08</span> <span class="pt">Resultados e aprendizados</span><span class="en">Results and learnings</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Um e-commerce próprio <em>contra as compras erradas</em></span><span class="en">Its own e-commerce <em>against wrong purchases</em></span></h2>
+        </header>
+
+        <div class="case-grid">
+          <div class="big-stats">
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="5">0</span><p><span class="pt">dias de design, da navegação ao style guide</span><span class="en">days of design, from navigation to style guide</span></p></div>
+          </div>
+          <div class="case-body">
+            <p class="lead-text reveal-up"><span class="pt">Em cinco dias de design, a loja ganhou seu e-commerce próprio na VTEX, além da loja física e do Mercado Livre. A loja foi publicada com a busca inteligente, a variação por lado e o atendimento antes da compra, pensados para atacar a principal dor do negócio: as compras erradas.</span>
+              <span class="en">In five days of design, the retailer got its own e-commerce on VTEX, alongside its physical store and Mercado Livre. It launched with smart search, side variation and pre-purchase support, all designed to tackle the business's main pain point: wrong purchases.</span></p>
+          </div>
+        </div>
+
+        <div class="learnings">
+          <article class="learning reveal-up"><span class="learning__n">01</span><h3><span class="pt">Em autopeças, UX é evitar o erro</span><span class="en">In auto parts, UX means preventing mistakes</span></h3>
+            <p><span class="pt">Cada tela precisa ajudar o cliente a confirmar que a peça serve.</span><span class="en">Every screen must help customers confirm the part fits.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">02</span><h3><span class="pt">Linguagem do usuário vence o termo técnico</span><span class="en">User language beats technical terms</span></h3>
+            <p><span class="pt">"Lado do motorista" é mais claro que "lado esquerdo" para quem não é mecânico.</span><span class="en">"Driver's side" is clearer than "left side" for non-mechanics.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">03</span><h3><span class="pt">Uma loja, dois públicos</span><span class="en">One store, two audiences</span></h3>
+            <p><span class="pt">A mesma página serve o dono do carro e o mecânico quando oferece caminhos simples e informação técnica lado a lado.</span><span class="en">The same page serves car owners and mechanics when it offers simple paths and technical information side by side.</span></p></article>
+        </div>
+
+        <div class="next-steps reveal-up">
+          <p class="info-card__label"><span class="pt">O que eu faria hoje</span><span class="en">What I would do today</span></p>
+          <p><span class="pt">Criaria um seletor "Meu carro" (montadora, modelo e ano) que fica salvo e filtra a loja inteira, e acompanharia a taxa de trocas para medir quanto as compras erradas caíram.</span>
+            <span class="en">Create a saved "My car" selector (carmaker, model and year) that filters the whole store, and track the return rate to measure how much wrong purchases dropped.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMO PROJETO + CONTATO ============ -->
+    <a href="loja-de-moveis.html" class="next-project" data-cursor>
+      <div class="container">
+        <p class="eyebrow"><span class="pt">Próximo projeto</span><span class="en">Next project</span></p>
+        <p class="next-project__title">Loja de Móveis
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+      </div>
+    </a>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="contact.eyebrow">Contato</p>
+        <h2 class="contact__title">
+          <span class="line"><span class="split" data-i18n="contact.t1">Vamos criar</span></span>
+          <span class="line"><em class="split" data-i18n="contact.t2">algo juntos?</em></span>
+        </h2>
+        <div class="contact__links">
+          <a href="mailto:antunessbrunaa@gmail.com" class="contact__mail magnetic">antunessbrunaa@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span class="year">2026</span> Bruna Antunes</p>
+      <p data-i18n="footer.made">Desenhado com cuidado no Brasil</p>
+      <a href="#" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../js/brand.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

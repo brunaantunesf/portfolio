@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E-commerce Marca Infantil | Bruna Antunes</title>
+  <meta name="description" content="Projeto: loja oficial de uma marca infantil de personagens na Tray, com selo de loja oficial, navegação pela idade da criança e personagens na interface, por Bruna Antunes.">
+  <meta property="og:title" content="E-commerce Marca Infantil | Bruna Antunes">
+  <meta property="og:description" content="A loja oficial de uma marca infantil de personagens, desenhada para os pais comprarem com segurança e as crianças se encantarem.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') d.setAttribute('lang', 'en');
+      d.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Poppins:wght@400;600&family=Jost:wght@200&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/case.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name">Marca Infantil</span>
+    <span class="loader__count">0</span>
+  </div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-i18n="cursor.view">Ver projeto</span></div>
+
+  <header class="header">
+    <a href="../index.html" class="logo" aria-label="Bruna Antunes — início">
+      <span class="brand-sign" data-brand-sign="header"></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html" class="nav__link" data-i18n="nav.home">Home</a>
+      <a href="../projetos.html" class="nav__link" data-i18n="nav.work">Projetos</a>
+      <a href="../index.html#sobre" class="nav__link" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" class="nav__link" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro" data-i18n-aria="theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="../index.html" data-i18n="nav.home">Home</a>
+    <a href="../projetos.html" data-i18n="nav.work">Projetos</a>
+    <a href="../index.html#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#contato" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main id="conteudo">
+    <!-- ============ CAPA ============ -->
+    <section class="hero hero--case">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <a href="../projetos.html#ecommerce" class="back reveal-up">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span class="pt">Todos os projetos</span><span class="en">All projects</span>
+        </a>
+        <p class="eyebrow reveal-up">Web &amp; E-commerce</p>
+        <h1 class="hero__title case__title" aria-label="Marca Infantil">
+          <span class="line"><span class="split">Marca</span></span>
+          <span class="line"><span class="split">Infantil</span></span>
+        </h1>
+        <p class="case__subtitle reveal-up">
+          <span class="pt">A loja oficial de uma marca infantil de personagens, desenhada para os pais comprarem com segurança e as crianças se encantarem.</span>
+          <span class="en">The official store of a children's character brand, designed so parents buy with confidence and kids are delighted.</span>
+        </p>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="case__cover case__cover--4x3 media-reveal">
+        <img src="../assets/img/marca-infantil/capa.jpg" alt="Loja oficial em notebook, tablet e celular, com os personagens da marca">
+      </figure>
+    </div>
+
+    <!-- ============ VISÃO GERAL ============ -->
+    <section class="case-section" id="visao-geral">
+      <div class="container case-grid">
+        <dl class="meta">
+          <div class="meta__item reveal-up"><dt><span class="pt">Cliente</span><span class="en">Client</span></dt>
+            <dd><span class="pt">Marca infantil de personagens · Agência</span><span class="en">Children's character brand · Agency</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Prazo e plataforma</span><span class="en">Timeline and platform</span></dt><dd><span class="pt">5 dias · 2022 · Tray</span><span class="en">5 days · 2022 · Tray</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Meu papel</span><span class="en">My role</span></dt><dd><span class="pt">Designer UX/UI do layout completo</span><span class="en">UX/UI Designer for the complete layout</span></dd></div>
+        </dl>
+
+        <div class="case-body">
+          <p class="lead-text reveal-up">
+            <span class="pt">A marca vendia apenas por revendedores e marketplaces, onde os pais não tinham certeza se o produto era original. Em cinco dias, desenhei sua loja oficial: colorida, divertida, com navegação pela idade da criança e sinais claros de que tudo ali é oficial.</span>
+            <span class="en">The brand sold only through resellers and marketplaces, where parents couldn't be sure products were genuine. In five days, I designed its official store: colourful, fun, with navigation by the child's age and clear signs that everything there is official.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 PROBLEMA ============ -->
+    <section class="case-section" id="problema">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>01</span> <span class="pt">O problema</span><span class="en">The problem</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">"Esse produto é <em>original</em>?"</span><span class="en">"Is this product <em>genuine</em>?"</span></h2>
+        </header>
+        <div class="case-grid">
+          <div></div>
+          <div class="case-body">
+            <p class="reveal-up"><span class="pt">Quando uma marca infantil fica famosa, aparecem produtos falsificados e revendedores de todo tipo. Para os pais, essa era a maior dúvida. E o catálogo tinha brinquedos para todas as idades, de recém-nascidos a adolescentes.</span>
+              <span class="en">When a children's brand becomes famous, counterfeits and all kinds of resellers appear. For parents, this was the biggest doubt. And the catalogue had toys for every age, from newborns to teenagers.</span></p>
+          </div>
+        </div>
+
+        <blockquote class="challenge reveal-up">
+          <p class="challenge__label"><span class="pt">Desafio de design</span><span class="en">Design challenge</span></p>
+          <p class="challenge__text"><span class="pt">Como criar um ambiente online confiável para os pais e, ao mesmo tempo, divertido e fiel ao universo da marca?</span>
+            <span class="en">How might we create an online space that parents trust and that is also fun and true to the brand's universe?</span></p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ 02 SOLUÇÃO ============ -->
+    <section class="case-section" id="solucao">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>02</span> <span class="pt">A solução</span><span class="en">The solution</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Confiança primeiro, <em>encanto</em> sempre</span><span class="en">Trust first, <em>delight</em> always</span></h2>
+        </header>
+
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/marca-infantil/desktop-18.jpg" alt="Topo da loja com selo Loja oficial certificada, banner e blocos de brinquedos por idade" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Selo de loja oficial</span><span class="en">Official store badge</span></strong><span class="pt">"Loja oficial certificada" fica no topo, ao lado do logo, em todas as páginas, inclusive no celular.</span><span class="en">"Certified official store" sits at the top, next to the logo, on every page, mobile included.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Navegação pela idade</span><span class="en">Navigation by age</span></strong><span class="pt">Os pais pensam "meu filho tem 3 anos". Blocos de 0 a 1 ano, 2 a 4 anos e 5 anos+ levam direto aos brinquedos certos.</span><span class="en">Parents think "my child is 3". Blocks for 0–1, 2–4 and 5+ years lead straight to the right toys.</span></li>
+          </ul>
+        </div>
+
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/marca-infantil/desktop-19.jpg" alt="Vitrines Promoções e Mais vendidos apresentadas pelos personagens" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Personagens como guias</span><span class="en">Characters as guides</span></strong><span class="pt">Cada vitrine é apresentada por um personagem da marca, o que deixa a navegação divertida para a criança que olha a tela junto com os pais. Nenhuma concorrente pode copiar isso.</span><span class="en">Each showcase is introduced by one of the brand's characters, making browsing fun for kids looking at the screen with their parents. No competitor can copy that.</span></li>
+          </ul>
+        </div>
+
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/marca-infantil/desktop-20.jpg" alt="Página de produto com galeria, variações, Adicionar ao carrinho e Compre junto" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Página de produto</span><span class="en">Product page</span></strong><span class="pt">Galeria com miniaturas, etiqueta de desconto, variações de cor e tamanho, "Adicionar ao carrinho" em destaque e Compre junto.</span><span class="en">Thumbnail gallery, discount tag, colour and size variations, a prominent "Add to cart" and Buy together.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 VISUAL E MOBILE ============ -->
+    <section class="case-section case-section--tint" id="visual">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>03</span> <span class="pt">Visual e mobile</span><span class="en">Visuals and mobile</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Uma extensão do <em>universo da marca</em></span><span class="en">An extension of <em>the brand's universe</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Cores vibrantes e cenários ilustrados da marca, com tipografia Poppins. No celular, o selo continua no topo, os blocos por idade ficam empilhados logo após o banner e as vitrines deslizam para o lado.</span>
+            <span class="en">The brand's vibrant colours and illustrated scenery, with Poppins typography. On mobile, the badge stays at the top, age blocks stack right after the banner and showcases swipe sideways.</span></p>
+        </header>
+
+        <!-- Cores medidas nas telas do layout -->
+        <div class="mini-palette mini-palette--4 reveal-up" aria-label="Paleta">
+          <span style="--sw:#0091ca"><b>#0091CA</b><i class="pt">Azul · cabeçalho</i><i class="en">Blue · header</i></span>
+          <span style="--sw:#ffc900" class="mini-palette__light"><b>#FFC900</b><i class="pt">Amarelo · menu</i><i class="en">Yellow · menu</i></span>
+          <span style="--sw:#9cb100"><b>#9CB100</b><i class="pt">Verde · carrinho</i><i class="en">Green · cart</i></span>
+          <span style="--sw:#e85080"><b>#E85080</b><i class="pt">Magenta · destaques</i><i class="en">Magenta · highlights</i></span>
+        </div>
+
+        <div class="phone-solo">
+          <div class="device device--lg phone-scroll media-reveal">
+            <div class="phone-scroll__screen" data-scroll-shot><img src="../assets/img/marca-infantil/mobile-pagina.jpg" alt="Home completa da loja no celular" loading="lazy"></div>
+          </div>
+          <p class="strip-hint phone-solo__hint"><span class="pt">Role para ver a home mobile inteira passando na tela</span><span class="en">Scroll to watch the full mobile home move across the screen</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 RESULTADO ============ -->
+    <section class="case-section" id="resultados">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>04</span> <span class="pt">Resultado</span><span class="en">Result</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">A primeira <em>loja oficial</em></span><span class="en">The first <em>official store</em></span></h2>
+        </header>
+
+        <div class="case-grid">
+          <div class="big-stats">
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="5">0</span><p><span class="pt">dias de design, publicado na Tray</span><span class="en">days of design, launched on Tray</span></p></div>
+          </div>
+          <div class="case-body">
+            <p class="lead-text reveal-up"><span class="pt">A marca, que antes vendia só por revendedores, ganhou sua loja oficial com os dois pilares que a pesquisa apontou: garantia de produto original e navegação pela idade da criança.</span>
+              <span class="en">The brand, which used to sell only through resellers, got its official store built on the two pillars research revealed: guaranteed genuine products and navigation by the child's age.</span></p>
+            <p class="insight reveal-up"><span class="pt">A identidade da marca é um ativo de UX.</span><span class="en">Brand identity is a UX asset.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMO PROJETO + CONTATO ============ -->
+    <a href="loja-de-acessorios.html" class="next-project" data-cursor>
+      <div class="container">
+        <p class="eyebrow"><span class="pt">Próximo projeto</span><span class="en">Next project</span></p>
+        <p class="next-project__title">Loja de Acessórios
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+      </div>
+    </a>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="contact.eyebrow">Contato</p>
+        <h2 class="contact__title">
+          <span class="line"><span class="split" data-i18n="contact.t1">Vamos criar</span></span>
+          <span class="line"><em class="split" data-i18n="contact.t2">algo juntos?</em></span>
+        </h2>
+        <div class="contact__links">
+          <a href="mailto:antunessbrunaa@gmail.com" class="contact__mail magnetic">antunessbrunaa@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span class="year">2026</span> Bruna Antunes</p>
+      <p data-i18n="footer.made">Desenhado com cuidado no Brasil</p>
+      <a href="#" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../js/brand.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

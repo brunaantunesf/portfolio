@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prefeitura Digital | Bruna Antunes</title>
+  <meta name="description" content="Projeto: app e portal de uma prefeitura que reúnem todos os serviços da cidade em um só lugar, com arquitetura da informação, busca e acessibilidade, por Bruna Antunes.">
+  <meta property="og:title" content="Prefeitura Digital | Bruna Antunes">
+  <meta property="og:description" content="Todos os serviços da cidade em uma única porta de entrada, no celular e no computador.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') d.setAttribute('lang', 'en');
+      d.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Open+Sans:wght@400;600;700&family=Jost:wght@200&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/case.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name">Prefeitura Digital</span>
+    <span class="loader__count">0</span>
+  </div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-i18n="cursor.view">Ver projeto</span></div>
+
+  <header class="header">
+    <a href="../index.html" class="logo" aria-label="Bruna Antunes — início">
+      <span class="brand-sign" data-brand-sign="header"></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html" class="nav__link" data-i18n="nav.home">Home</a>
+      <a href="../projetos.html" class="nav__link" data-i18n="nav.work">Projetos</a>
+      <a href="../index.html#sobre" class="nav__link" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" class="nav__link" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro" data-i18n-aria="theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="../index.html" data-i18n="nav.home">Home</a>
+    <a href="../projetos.html" data-i18n="nav.work">Projetos</a>
+    <a href="../index.html#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#contato" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main id="conteudo">
+    <!-- ============ CAPA ============ -->
+    <section class="hero hero--case">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <a href="../projetos.html#produtos" class="back reveal-up">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span class="pt">Todos os projetos</span><span class="en">All projects</span>
+        </a>
+        <p class="eyebrow reveal-up"><span class="pt">Produtos Digitais · Governo</span><span class="en">Digital Products · Government</span></p>
+        <h1 class="hero__title case__title" aria-label="Prefeitura Digital">
+          <span class="line"><span class="split">Prefeitura</span></span>
+          <span class="line"><span class="split">Digital</span></span>
+        </h1>
+        <p class="case__subtitle reveal-up">
+          <span class="pt">O aplicativo oficial de uma prefeitura, com todos os serviços da cidade em uma única porta de entrada, no celular e no computador.</span>
+          <span class="en">A city hall's official app, with every city service behind a single front door, on mobile and desktop.</span>
+        </p>
+        <div class="result-badge reveal-up">
+          <span class="result-badge__num" data-count="1">0</span>
+          <span class="result-badge__label"><span class="pt">mês, do briefing ao lançamento</span><span class="en">month, from brief to launch</span></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="case__cover media-reveal">
+        <img src="../assets/img/prefeitura-digital/capa.jpg" alt="Portal da prefeitura no computador e no celular, com banner de destaque e a grade de serviços">
+      </figure>
+    </div>
+
+    <!-- ============ VISÃO GERAL ============ -->
+    <section class="case-section" id="visao-geral">
+      <div class="container case-grid">
+        <dl class="meta">
+          <div class="meta__item reveal-up"><dt><span class="pt">Cliente</span><span class="en">Client</span></dt>
+            <dd><span class="pt">Prefeitura municipal · RJ</span><span class="en">City hall · Rio de Janeiro state</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Empresa</span><span class="en">Company</span></dt><dd><span class="pt">Empresa de tecnologia</span><span class="en">Technology company</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Prazo</span><span class="en">Timeline</span></dt><dd><span class="pt">1 mês · 2022</span><span class="en">1 month · 2022</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Plataforma</span><span class="en">Platform</span></dt>
+            <dd><span class="pt">Aplicativo e versão desktop, em low-code</span><span class="en">App and desktop version, built in low-code</span></dd></div>
+          <div class="meta__item reveal-up"><dt>Status</dt><dd><span class="status-dot"></span><span class="pt">Lançado e em uso</span><span class="en">Live and in use</span></dd></div>
+        </dl>
+
+        <div class="case-body">
+          <p class="lead-text reveal-up">
+            <span class="pt">Os serviços da prefeitura estavam espalhados por portais, sistemas, redes sociais e atendimento presencial. Desenhei um portal que reúne tudo em um só lugar: o morador abre o app e encontra o que precisa a partir de uma única porta de entrada.</span>
+            <span class="en">The city's services were scattered across portals, systems, social media and in-person desks. I designed a portal that brings it all together: residents open the app and find what they need from a single front door.</span>
+          </p>
+          <div class="role reveal-up">
+            <h2 class="role__label"><span class="pt">Meu papel</span><span class="en">My role</span></h2>
+            <p><span class="pt">UX/UI Designer, em parceria com o Product Owner.</span>
+              <span class="en">UX/UI Designer, in partnership with the Product Owner.</span></p>
+            <ul class="chips"><li>Benchmark</li><li><span class="pt">Arquitetura da informação</span><span class="en">Information architecture</span></li><li>UI</li><li><span class="pt">Acessibilidade</span><span class="en">Accessibility</span></li><li>Low-code</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 PROBLEMA ============ -->
+    <section class="case-section" id="problema">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>01</span> <span class="pt">O problema e os objetivos</span><span class="en">The problem and goals</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">O morador <em>nunca sabia</em> onde procurar</span><span class="en">Residents <em>never knew</em> where to look</span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Cada área tinha a sua ferramenta. Emitir um documento ou fazer um pedido de informação exigia saber de antemão qual canal usar. Quem não sabia desistia ou ia até um balcão, o que aumentava a demanda presencial.</span>
+            <span class="en">Each department had its own tool. Getting a document or requesting information meant knowing in advance which channel to use. Those who didn't gave up or went to a desk, increasing in-person demand.</span></p>
+        </header>
+
+        <div class="learnings learnings--4">
+          <article class="learning reveal-up"><span class="learning__n">01</span><h3><span class="pt">Centralizar</span><span class="en">Centralise</span></h3>
+            <p><span class="pt">Uma única porta de entrada para todos os serviços.</span><span class="en">A single front door for every service.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">02</span><h3><span class="pt">Facilitar a busca</span><span class="en">Make search easy</span></h3>
+            <p><span class="pt">Achar o serviço em poucos toques, sem saber em qual sistema ele está.</span><span class="en">Find a service in a few taps, without knowing which system it lives in.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">03</span><h3><span class="pt">Incluir</span><span class="en">Include</span></h3>
+            <p><span class="pt">Atender um público de todas as idades e níveis de familiaridade com tecnologia.</span><span class="en">Serve people of every age and level of tech familiarity.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">04</span><h3><span class="pt">Aproximar</span><span class="en">Connect</span></h3>
+            <p><span class="pt">Um canal direto para sugestões e notícias da cidade.</span><span class="en">A direct channel for suggestions and city news.</span></p></article>
+        </div>
+
+        <blockquote class="challenge reveal-up">
+          <p class="challenge__label"><span class="pt">Desafio de design</span><span class="en">Design challenge</span></p>
+          <p class="challenge__text"><span class="pt">Como transformar muitos sistemas independentes, cada um com seu nome e sua lógica, em uma experiência única e fácil para qualquer morador, em 1 mês e com low-code?</span>
+            <span class="en">How might we turn many independent systems, each with its own name and logic, into one easy experience for any resident, in 1 month and with low-code?</span></p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ 02 PESQUISA E ARQUITETURA ============ -->
+    <section class="case-section" id="arquitetura">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>02</span> <span class="pt">Pesquisa e arquitetura da informação</span><span class="en">Research and information architecture</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">A home como <em>hub</em> da cidade</span><span class="en">The home screen as the city's <em>hub</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Sem entrevistas com moradores, o ponto de partida foi mapear com o PO todos os sistemas da prefeitura, analisar portais de outros governos e validar as decisões com a equipe que atende o público todos os dias.</span>
+            <span class="en">With no resident interviews, the starting point was mapping every city system with the PO, analysing other government portals and validating decisions with the team that serves the public every day.</span></p>
+        </header>
+
+        <p class="insight reveal-up"><span class="pt">O cidadão raramente sabe o nome do sistema que precisa. Ele sabe o que quer resolver.</span><span class="en">Citizens rarely know the name of the system they need. They know what they want to get done.</span></p>
+
+        <div class="tree reveal-up" aria-label="Estrutura da home">
+          <div class="tree__node tree__node--root"><span class="pt">Login opcional</span><span class="en">Optional sign-in</span> <small><span class="pt">área pessoal e serviços personalizados</span><span class="en">personal area and tailored services</span></small></div>
+          <div class="tree__stem"></div>
+          <div class="tree__node tree__node--home"><span class="pt">Home: hub da prefeitura</span><span class="en">Home: city hall hub</span></div>
+          <div class="tree__branches">
+            <div class="tree__col"><span class="tree__node"><span class="pt">1 · Destaques</span><span class="en">1 · Highlights</span></span><span class="tree__leaf"><span class="pt">Banners de campanhas e projetos</span><span class="en">Campaign and project banners</span></span></div>
+            <div class="tree__col tree__col--hl"><span class="tree__node"><span class="pt">2 · Serviços</span><span class="en">2 · Services</span></span><span class="tree__leaf"><span class="pt">Grade de atalhos para os sistemas</span><span class="en">Shortcut grid to the systems</span></span></div>
+            <div class="tree__col"><span class="tree__node"><span class="pt">3 · Sugestões</span><span class="en">3 · Suggestions</span></span><span class="tree__leaf"><span class="pt">"Deixe sua sugestão aqui"</span><span class="en">"Leave your suggestion here"</span></span></div>
+            <div class="tree__col"><span class="tree__node"><span class="pt">4 · Notícias</span><span class="en">4 · News</span></span><span class="tree__leaf"><span class="pt">Site oficial e redes sociais</span><span class="en">Official site and social media</span></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 DECISÕES ============ -->
+    <section class="case-section" id="decisoes">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>03</span> <span class="pt">Decisões de design e acessibilidade</span><span class="en">Design and accessibility decisions</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Feito para <em>a cidade inteira</em></span><span class="en">Built for <em>the whole city</em></span></h2>
+        </header>
+
+        <div class="decisions">
+          <ul>
+            <li class="reveal-up"><strong><span class="pt">Busca como caminho principal</span><span class="en">Search as the main path</span></strong><span class="pt">Com dezenas de serviços, o morador escreve o que quer resolver, com as palavras dele, e chega direto ao serviço.</span><span class="en">With dozens of services, residents type what they need, in their own words, and go straight to it.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Login só quando faz sentido</span><span class="en">Sign-in only when it makes sense</span></strong><span class="pt">Serviços informativos abertos a todos; o login libera a área pessoal. Nenhuma barreira para quem só quer uma informação.</span><span class="en">Informational services are open to all; sign-in unlocks the personal area. No barrier for a quick lookup.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Mesma estrutura no app e no desktop</span><span class="en">Same structure on app and desktop</span></strong><span class="pt">Quem começa num canal encontra a mesma organização no outro.</span><span class="en">Whoever starts on one channel finds the same organisation on the other.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Cards grandes, ícone sempre com texto</span><span class="en">Large cards, icons always with text</span></strong><span class="pt">Mesmo tamanho e peso visual, área de toque ampla. Nenhum serviço depende só do ícone para ser entendido.</span><span class="en">Same size and visual weight, large touch areas. No service relies on an icon alone.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Fonte e contraste ajustáveis</span><span class="en">Adjustable text and contrast</span></strong><span class="pt">No portal, A- / A+ e o botão de contraste ficam no topo, sempre à mão.</span><span class="en">On the portal, A- / A+ and the contrast toggle sit at the top, always at hand.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Linguagem direta</span><span class="en">Plain language</span></strong><span class="pt">Textos curtos e chamadas no imperativo, como "Deixe sua sugestão aqui" e "Acesse o site aqui!".</span><span class="en">Short copy and direct calls to action, like "Leave your suggestion here" and "Visit the site here!".</span></li>
+          </ul>
+        </div>
+
+        <div class="mini-palette mini-palette--4 reveal-up" aria-label="Paleta">
+          <span style="--sw:#61ae30"><b>#61AE30</b><i class="pt">Verde institucional · ícones e ações</i><i class="en">Institutional green · icons and actions</i></span>
+          <span style="--sw:#ff7234"><b>#FF7234</b><i class="pt">Laranja · destaques das campanhas</i><i class="en">Orange · campaign highlights</i></span>
+          <span class="mini-palette__light" style="--sw:#f0f0f0"><b>#F0F0F0</b><i class="pt">Cinza-claro · fundo</i><i class="en">Light grey · background</i></span>
+          <span class="mini-palette__light" style="--sw:#ffffff"><b>#FFFFFF</b><i class="pt">Branco · cards de serviço</i><i class="en">White · service cards</i></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 UI FINAL ============ -->
+    <section class="case-section" id="telas">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>04</span> <span class="pt">UI final</span><span class="en">Final UI</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Um canal <em>oficial e confiável</em></span><span class="en">An <em>official, trusted</em> channel</span></h2>
+          <p class="case-intro reveal-up"><span class="pt">A interface segue a identidade visual da prefeitura, com o brasão no ícone e no cabeçalho, para o morador reconhecer o app como canal oficial.</span>
+            <span class="en">The interface follows the city hall's visual identity, with the coat of arms on the icon and header, so residents recognise the app as an official channel.</span></p>
+        </header>
+
+        <div class="ux-block ux-block--phone">
+          <div class="device device--lg phone-scroll media-reveal"><div class="phone-scroll__screen" data-scroll-shot><img src="../assets/img/prefeitura-digital/m-home.jpg" alt="Home do app com banner, grade de serviços, faixa de sugestões e redes sociais" loading="lazy"></div></div>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Home de cima para baixo</span><span class="en">Home, top to bottom</span></strong><span class="pt">Destaques, serviços, sugestões e notícias, na ordem de importância para o morador.</span><span class="en">Highlights, services, suggestions and news, in order of importance to residents.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Grade fácil de escanear</span><span class="en">An easy-to-scan grid</span></strong><span class="pt">Cards iguais em duas colunas, com ícones lineares no verde principal.</span><span class="en">Equal cards in two columns, with line icons in the main green.</span></li>
+            <li class="reveal-up"><strong><span class="pt">O verde aponta a ação</span><span class="en">Green points to action</span></strong><span class="pt">A cor concentra a atenção nos ícones e na faixa de sugestões; o fundo neutro deixa a grade limpa.</span><span class="en">The colour draws attention to icons and the suggestions bar; the neutral background keeps the grid clean.</span></li>
+          </ul>
+        </div>
+
+        <div class="screens">
+          <figure class="screen">
+            <div class="device device--lg media-reveal"><img src="../assets/img/prefeitura-digital/splash.jpg" alt="Tela de abertura com o ícone do app sobre a paisagem da cidade" loading="lazy"></div>
+            <figcaption><span class="screen__n">01</span><strong><span class="pt">Abertura</span><span class="en">Splash</span></strong><span class="pt">A paisagem da cidade e o ícone oficial: o morador sabe onde está desde o primeiro segundo.</span><span class="en">The city landscape and the official icon: residents know where they are from the first second.</span></figcaption>
+          </figure>
+          <figure class="screen">
+            <div class="device device--lg media-reveal"><img src="../assets/img/prefeitura-digital/login.jpg" alt="Login com e-mail e senha, recuperar senha e criar conta" loading="lazy"></div>
+            <figcaption><span class="screen__n">02</span><strong>Login</strong><span class="pt">Entrar, recuperar a senha ou criar conta, com o botão principal em destaque.</span><span class="en">Sign in, recover a password or create an account, with the main button highlighted.</span></figcaption>
+          </figure>
+        </div>
+
+        <h3 class="screen-group reveal-up"><span>Web</span> <span class="pt">Portal no computador</span><span class="en">Desktop portal</span></h3>
+        <div class="browser reveal-up">
+          <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>Prefeitura Digital</span></div>
+          <div class="browser__screen" data-scroll-shot>
+            <img src="../assets/img/prefeitura-digital/web-home.jpg" alt="Portal no computador com a mesma estrutura do app e controles de fonte e contraste no topo" loading="lazy">
+          </div>
+        </div>
+        <p class="strip-hint browser__hint"><span class="pt">Role para ver o portal passando na tela</span><span class="en">Scroll to watch the portal move across the screen</span></p>
+      </div>
+    </section>
+
+    <!-- ============ 05 RESULTADO ============ -->
+    <section class="case-section" id="resultados">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>05</span> <span class="pt">Resultado e aprendizados</span><span class="en">Result and learnings</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Um único lugar para <em>a cidade toda</em></span><span class="en">One place for <em>the whole city</em></span></h2>
+        </header>
+
+        <div class="case-grid">
+          <div></div>
+          <div class="case-body">
+            <p class="lead-text reveal-up"><span class="pt">O app e a versão desktop foram lançados e tiveram boa adesão da população. Pela primeira vez, o morador passou a ter um único lugar para encontrar os serviços da prefeitura, em vez de depender de vários canais.</span>
+              <span class="en">The app and desktop version launched with good uptake. For the first time, residents had a single place to find city services, instead of relying on many channels.</span></p>
+          </div>
+        </div>
+
+        <div class="learnings">
+          <article class="learning reveal-up"><span class="learning__n">01</span><h3><span class="pt">Quem atende também é pesquisa</span><span class="en">Front-line staff are research too</span></h3>
+            <p><span class="pt">Sem entrevistas, o benchmark e a equipe da prefeitura mostraram onde estavam as dúvidas.</span><span class="en">With no interviews, the benchmark and city staff showed where the questions were.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">02</span><h3><span class="pt">Tarefas, não sistemas</span><span class="en">Tasks, not systems</span></h3>
+            <p><span class="pt">O cidadão pensa no que quer resolver. Por isso a busca foi o centro da experiência.</span><span class="en">Citizens think about what they want to get done. That's why search was at the centre.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">03</span><h3><span class="pt">Prazo curto pede foco</span><span class="en">Short deadlines need focus</span></h3>
+            <p><span class="pt">Em 1 mês e com low-code, priorizar a home e a busca garantiu um produto útil desde o primeiro dia.</span><span class="en">In 1 month with low-code, prioritising the home and search delivered a useful product from day one.</span></p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMO PROJETO + CONTATO ============ -->
+    <a href="transformacao-digital.html" class="next-project" data-cursor>
+      <div class="container">
+        <p class="eyebrow"><span class="pt">Próximo projeto</span><span class="en">Next project</span></p>
+        <p class="next-project__title">Transformação Digital
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+      </div>
+    </a>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="contact.eyebrow">Contato</p>
+        <h2 class="contact__title">
+          <span class="line"><span class="split" data-i18n="contact.t1">Vamos criar</span></span>
+          <span class="line"><em class="split" data-i18n="contact.t2">algo juntos?</em></span>
+        </h2>
+        <div class="contact__links">
+          <a href="mailto:antunessbrunaa@gmail.com" class="contact__mail magnetic">antunessbrunaa@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span class="year">2026</span> Bruna Antunes</p>
+      <p data-i18n="footer.made">Desenhado com cuidado no Brasil</p>
+      <a href="#" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../js/brand.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

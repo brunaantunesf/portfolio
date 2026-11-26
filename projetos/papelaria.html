@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Papelaria &amp; Afins | Bruna Antunes</title>
+  <meta name="description" content="Projeto: e-commerce de papelaria na Tray. Catálogo organizado por categorias e marcas, jornada de compra, decisões de UX e conceito visual lúdico por Bruna Antunes.">
+  <meta property="og:title" content="Papelaria &amp; Afins | Bruna Antunes">
+  <meta property="og:description" content="Uma papelaria física chegando à internet com uma loja alegre, organizada e fácil de navegar.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') d.setAttribute('lang', 'en');
+      d.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Poppins:wght@400;500;600;700&family=Jost:wght@200&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/case.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name">Papelaria &amp; Afins</span>
+    <span class="loader__count">0</span>
+  </div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-i18n="cursor.view">Ver projeto</span></div>
+
+  <header class="header">
+    <a href="../index.html" class="logo" aria-label="Bruna Antunes — início">
+      <span class="brand-sign" data-brand-sign="header"></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html" class="nav__link" data-i18n="nav.home">Home</a>
+      <a href="../projetos.html" class="nav__link" data-i18n="nav.work">Projetos</a>
+      <a href="../index.html#sobre" class="nav__link" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" class="nav__link" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro" data-i18n-aria="theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="../index.html" data-i18n="nav.home">Home</a>
+    <a href="../projetos.html" data-i18n="nav.work">Projetos</a>
+    <a href="../index.html#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#contato" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main id="conteudo">
+    <!-- ============ CAPA ============ -->
+    <section class="hero hero--case">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <a href="../projetos.html#ecommerce" class="back reveal-up">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span class="pt">Todos os projetos</span><span class="en">All projects</span>
+        </a>
+        <p class="eyebrow reveal-up">Web &amp; E-commerce</p>
+        <h1 class="hero__title case__title" aria-label="Papelaria &amp; Afins">
+          <span class="line"><span class="split">Papelaria</span></span>
+          <span class="line"><span class="split">&amp; Afins</span></span>
+        </h1>
+        <p class="case__subtitle reveal-up">
+          <span class="pt">Uma papelaria física chegando à internet com uma loja alegre, organizada e fácil de navegar.</span>
+          <span class="en">A brick-and-mortar stationery store arriving online with a cheerful, organised and easy-to-browse shop.</span>
+        </p>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="case__cover media-reveal">
+        <img src="../assets/img/papelaria/capa.jpg" alt="Loja virtual de papelaria em notebook, com a página de produto ao lado">
+      </figure>
+    </div>
+
+    <!-- ============ VISÃO GERAL ============ -->
+    <section class="case-section" id="visao-geral">
+      <div class="container case-grid">
+        <dl class="meta">
+          <div class="meta__item reveal-up"><dt><span class="pt">Cliente</span><span class="en">Client</span></dt>
+            <dd><span class="pt">Papelaria (nome preservado)</span><span class="en">Stationery store (name withheld)</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Empresa</span><span class="en">Company</span></dt><dd><span class="pt">Agência</span><span class="en">Agency</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Prazo</span><span class="en">Timeline</span></dt><dd><span class="pt">3 dias · 2022</span><span class="en">3 days · 2022</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Plataforma</span><span class="en">Platform</span></dt>
+            <dd><span class="pt">Tray (e-commerce responsivo, desktop e mobile)</span><span class="en">Tray (responsive e-commerce, desktop and mobile)</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Ferramentas</span><span class="en">Tools</span></dt><dd>Adobe XD, Photoshop, Illustrator</dd></div>
+          <div class="meta__item reveal-up"><dt>Status</dt><dd><span class="status-dot"></span><span class="pt">No ar</span><span class="en">Live</span></dd></div>
+        </dl>
+
+        <div class="case-body">
+          <p class="lead-text reveal-up">
+            <span class="pt">A papelaria era uma loja física com centenas de itens, de canetas a linhas de tricô. Em três dias, desenhei sua primeira loja online, com uma navegação por categorias e marcas que organiza esse catálogo e um visual lúdico que traz para a tela a experiência de passear pela papelaria.</span>
+            <span class="en">The stationery store was a physical shop with hundreds of items, from pens to knitting yarn. In three days, I designed its first online store, with category and brand navigation that organises the catalogue and a playful look that brings the experience of browsing the shop onto the screen.</span>
+          </p>
+          <div class="role reveal-up">
+            <h2 class="role__label"><span class="pt">Meu papel</span><span class="en">My role</span></h2>
+            <p><span class="pt">Designer UX/UI responsável pelo layout completo: estrutura, navegação, interface e conceito visual.</span>
+              <span class="en">UX/UI Designer responsible for the complete layout: structure, navigation, interface and visual concept.</span></p>
+            <ul class="chips"><li>UX</li><li>UI</li><li><span class="pt">Navegação</span><span class="en">Navigation</span></li><li><span class="pt">Conceito visual</span><span class="en">Visual concept</span></li><li>Tray</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 DESAFIO ============ -->
+    <section class="case-section" id="desafio">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>01</span> <span class="pt">Contexto e problema</span><span class="en">Context and problem</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Levar os <em>corredores</em> da papelaria para a tela</span><span class="en">Bringing the shop's <em>aisles</em> onto the screen</span></h2>
+        </header>
+        <div class="case-grid">
+          <div></div>
+          <div class="case-body">
+            <p class="reveal-up"><span class="pt">Na loja física, a cliente passeia pelos corredores e encontra o que precisa (e o que nem sabia que queria). Na internet, um catálogo grande e variado pode virar uma lista confusa. O desafio era levar essa variedade para a tela sem perder a organização nem o charme da papelaria.</span>
+              <span class="en">In the physical store, customers wander the aisles and find what they need (and things they didn't know they wanted). Online, a large and varied catalogue can turn into a confusing list. The challenge was to bring that variety onto the screen without losing the shop's organisation or charm.</span></p>
+          </div>
+        </div>
+
+        <h3 class="case-h3 reveal-up needs-title"><span class="pt">O que a loja precisava fazer</span><span class="en">What the store needed to do</span></h3>
+        <ol class="needs">
+          <li class="reveal-up"><span class="needs__n">01</span><strong><span class="pt">Organizar um catálogo grande</span><span class="en">Organise a large catalogue</span></strong><span class="pt">de categorias muito diferentes: escolar, escritório, artesanato, eletrônicos e acessórios.</span><span class="en">across very different categories: school, office, crafts, electronics and accessories.</span></li>
+          <li class="reveal-up"><span class="needs__n">02</span><strong><span class="pt">Ajudar a cliente a achar rápido</span><span class="en">Help customers find things fast</span></strong><span class="pt">o que procura, por tipo de produto ou por marca.</span><span class="en">by product type or by brand.</span></li>
+          <li class="reveal-up"><span class="needs__n">03</span><strong><span class="pt">Estimular a descoberta</span><span class="en">Encourage discovery</span></strong><span class="pt">com promoções, novidades e mais vendidos.</span><span class="en">with deals, new arrivals and best sellers.</span></li>
+          <li class="reveal-up"><span class="needs__n">04</span><strong><span class="pt">Transmitir a personalidade da loja</span><span class="en">Convey the store's personality</span></strong><span class="pt">alegre e criativa, para se diferenciar das grandes redes.</span><span class="en">cheerful and creative, to stand out from the big chains.</span></li>
+          <li class="reveal-up"><span class="needs__n">05</span><strong><span class="pt">Funcionar bem no celular</span><span class="en">Work well on mobile</span></strong><span class="pt">onde muita gente pesquisa e compra.</span><span class="en">where many people browse and buy.</span></li>
+        </ol>
+
+        <blockquote class="challenge reveal-up">
+          <p class="challenge__label"><span class="pt">Desafio de design</span><span class="en">Design challenge</span></p>
+          <p class="challenge__text"><span class="pt">Como organizar centenas de produtos diferentes e, ao mesmo tempo, manter a loja divertida de navegar?</span>
+            <span class="en">How might we organise hundreds of different products and still keep the store fun to browse?</span></p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ 02 PÚBLICO E REFERÊNCIAS ============ -->
+    <section class="case-section" id="publico">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>02</span> <span class="pt">Processo · Público e referências</span><span class="en">Process · Audience and references</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Três perfis, <em>três necessidades</em></span><span class="en">Three profiles, <em>three needs</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">A loja atende três perfis diferentes, e cada um chega com uma necessidade.</span><span class="en">The store serves three different profiles, each arriving with its own need.</span></p>
+        </header>
+
+        <div class="personas3">
+          <article class="persona3 reveal-up">
+            <span class="persona3__icon" aria-hidden="true">✏️</span>
+            <h3><span class="pt">Estudantes</span><span class="en">Students</span></h3>
+            <p class="persona3__k"><span class="pt">O que busca</span><span class="en">Looking for</span></p>
+            <p><span class="pt">Material escolar, cadernos e itens bonitos e criativos.</span><span class="en">School supplies, notebooks and pretty, creative items.</span></p>
+            <p class="persona3__k"><span class="pt">Como o design ajuda</span><span class="en">How design helps</span></p>
+            <p class="persona3__a"><span class="pt">Visual lúdico e vitrine de novidades</span><span class="en">Playful look and a new-arrivals showcase</span></p>
+          </article>
+          <article class="persona3 reveal-up">
+            <span class="persona3__icon" aria-hidden="true">🎒</span>
+            <h3><span class="pt">Mães comprando material escolar</span><span class="en">Parents buying school supplies</span></h3>
+            <p class="persona3__k"><span class="pt">O que busca</span><span class="en">Looking for</span></p>
+            <p><span class="pt">Encontrar a lista inteira rápido e com bom preço.</span><span class="en">Finding the whole list quickly and at a good price.</span></p>
+            <p class="persona3__k"><span class="pt">Como o design ajuda</span><span class="en">How design helps</span></p>
+            <p class="persona3__a"><span class="pt">Categorias claras e Super Promoções em destaque</span><span class="en">Clear categories and featured Super Deals</span></p>
+          </article>
+          <article class="persona3 reveal-up">
+            <span class="persona3__icon" aria-hidden="true">🧶</span>
+            <h3><span class="pt">Quem faz artesanato</span><span class="en">Crafters</span></h3>
+            <p class="persona3__k"><span class="pt">O que busca</span><span class="en">Looking for</span></p>
+            <p><span class="pt">Linhas de tricô e materiais específicos.</span><span class="en">Knitting yarn and specific materials.</span></p>
+            <p class="persona3__k"><span class="pt">Como o design ajuda</span><span class="en">How design helps</span></p>
+            <p class="persona3__a"><span class="pt">Mini banners por linha de produto e busca por marca</span><span class="en">Mini banners by product line and shopping by brand</span></p>
+          </article>
+        </div>
+
+        <div class="statement statement--accent takeaway reveal-up">
+          <p class="statement__label"><span class="pt">Referências: Kalunga, Papelaria Universitária e papelarias criativas</span><span class="en">References: Kalunga, Papelaria Universitária and creative stationery shops</span></p>
+          <p class="statement__text"><span class="pt">Das grandes papelarias online, trouxe a organização por categorias e marcas. Das lojas de planners e papelaria criativa, a ideia de que comprar papelaria também é um prazer, não só uma tarefa.</span>
+            <span class="en">From the big online stationery stores, I took organisation by category and brand. From planner and creative stationery shops, the idea that buying stationery is a pleasure, not just a chore.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 JORNADA ============ -->
+    <section class="case-section" id="jornada">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>03</span> <span class="pt">Processo · Jornada de compra</span><span class="en">Process · Purchase journey</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Dois caminhos: <em>buscar ou descobrir</em></span><span class="en">Two paths: <em>search or discover</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">A home oferece dois caminhos: quem já sabe o que quer encontra rápido, e quem está só olhando é levado a descobrir.</span>
+            <span class="en">The home page offers two paths: those who know what they want find it fast, and those just browsing are led to discover.</span></p>
+        </header>
+
+        <div class="journey" tabindex="0" aria-label="Jornada de compra">
+          <ol class="journey__track">
+            <li class="step"><span class="step__n">01</span><h3><span class="pt">Chegada</span><span class="en">Arrival</span></h3>
+              <p class="step__think"><span class="pt">"O que essa loja vende?"</span><span class="en">"What does this store sell?"</span></p>
+              <p class="step__opp"><span class="pt">Banner principal e "Compre por categorias" logo abaixo</span><span class="en">Main banner and "Shop by category" right below</span></p></li>
+            <li class="step"><span class="step__n">02</span><h3><span class="pt">Busca direta</span><span class="en">Direct search</span></h3>
+              <p class="step__think"><span class="pt">"Quero um item ou uma marca específica"</span><span class="en">"I want a specific item or brand"</span></p>
+              <p class="step__opp"><span class="pt">Busca no topo e "Compre por marca"</span><span class="en">Search at the top and "Shop by brand"</span></p></li>
+            <li class="step"><span class="step__n">03</span><h3><span class="pt">Descoberta</span><span class="en">Discovery</span></h3>
+              <p class="step__think"><span class="pt">"O que está em promoção ou é novidade?"</span><span class="en">"What's on sale or new?"</span></p>
+              <p class="step__opp"><span class="pt">Vitrines de Super Promoções, Mais Vendidos e Novidades</span><span class="en">Super Deals, Best Sellers and New Arrivals showcases</span></p></li>
+            <li class="step"><span class="step__n">04</span><h3><span class="pt">Produto</span><span class="en">Product</span></h3>
+              <p class="step__think"><span class="pt">"Quero ver detalhes e escolher a cor"</span><span class="en">"I want details and to pick a colour"</span></p>
+              <p class="step__opp"><span class="pt">Galeria, variações e preço claro</span><span class="en">Gallery, variations and clear pricing</span></p></li>
+            <li class="step"><span class="step__n">05</span><h3><span class="pt">Decisão</span><span class="en">Decision</span></h3>
+              <p class="step__think"><span class="pt">"Vou completar a compra"</span><span class="en">"I'll complete my order"</span></p>
+              <p class="step__opp"><span class="pt">"Compre junto" e produtos relacionados</span><span class="en">"Buy together" and related products</span></p></li>
+            <li class="step"><span class="step__n">06</span><h3><span class="pt">Volta</span><span class="en">Return</span></h3>
+              <p class="step__think"><span class="pt">"Vou lembrar da loja depois"</span><span class="en">"I'll remember the store later"</span></p>
+              <p class="step__opp"><span class="pt">Blog e newsletter</span><span class="en">Blog and newsletter</span></p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 DECISÕES DE UX ============ -->
+    <section class="case-section" id="decisoes">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>04</span> <span class="pt">Solução · Decisões de UX por tela</span><span class="en">Solution · UX decisions by screen</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Catálogo grande pede <em>vários caminhos</em></span><span class="en">A large catalogue needs <em>many paths</em></span></h2>
+        </header>
+
+        <h3 class="screen-group reveal-up"><span>A</span> Home</h3>
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/papelaria/desktop-categorias.jpg" alt="Compre por categorias e mini banners por linha de produto" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Compre por categorias</span><span class="en">Shop by category</span></strong><span class="pt">Ícones redondos com fotos logo abaixo do banner. Com um catálogo tão variado, a cliente escolhe o caminho em um toque, sem abrir menus.</span><span class="en">Round photo icons right below the banner. With such a varied catalogue, customers choose their path in one tap, without opening menus.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Mini banners por linha de produto</span><span class="en">Mini banners by product line</span></strong><span class="pt">Linha de tricô, agendas, fones de ouvido e mochilas ganham espaço próprio, falando com cada perfil de cliente.</span><span class="en">Knitting yarn, planners, headphones and backpacks get their own space, speaking to each customer profile.</span></li>
+          </ul>
+        </div>
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/papelaria/desktop-promocoes.jpg" alt="Vitrine Super Promoções com cards padronizados" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Vitrines com objetivos diferentes</span><span class="en">Showcases with different goals</span></strong><span class="pt">Super Promoções para quem busca preço, Mais Vendidos para quem quer segurança na escolha e Novidades para quem gosta de descobrir.</span><span class="en">Super Deals for price hunters, Best Sellers for those who want a safe choice and New Arrivals for those who love to discover.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Cards padronizados</span><span class="en">Standardised cards</span></strong><span class="pt">Foto, nome, preço e botão Comprar sempre no mesmo lugar, para comparar rápido.</span><span class="en">Photo, name, price and Buy button always in the same place, for quick comparison.</span></li>
+          </ul>
+        </div>
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/papelaria/desktop-marcas.jpg" alt="Faixa Compre por marca com logos" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Compre por marca</span><span class="en">Shop by brand</span></strong><span class="pt">Logos das marcas em faixa, porque muita gente procura papelaria pela marca que já confia.</span><span class="en">A strip of brand logos, because many people shop for stationery by the brand they already trust.</span></li>
+          </ul>
+        </div>
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/papelaria/desktop-blog.jpg" alt="Seção Nosso Blog" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Blog e newsletter</span><span class="en">Blog and newsletter</span></strong><span class="pt">Pedidos do cliente, que viram motivos para a cliente voltar à loja.</span><span class="en">Requested by the client, they become reasons for customers to come back.</span></li>
+          </ul>
+        </div>
+
+        <h3 class="screen-group reveal-up"><span>B</span> <span class="pt">Página de produto</span><span class="en">Product page</span></h3>
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/papelaria/desktop-produto-topo.jpg" alt="Topo da página de produto com galeria, variações, preço e botão Comprar" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Galeria com miniaturas</span><span class="en">Gallery with thumbnails</span></strong><span class="pt">Para ver o item de perto.</span><span class="en">To see the item up close.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Variações de cor</span><span class="en">Colour variations</span></strong><span class="pt">Escolhidas na própria página.</span><span class="en">Chosen right on the page.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Preço e botão Comprar em destaque</span><span class="en">Highlighted price and Buy button</span></strong><span class="pt">Com o botão em verde para contrastar com a paleta quente.</span><span class="en">With a green button to contrast with the warm palette.</span></li>
+          </ul>
+        </div>
+        <div class="ux-block">
+          <div class="stack-shots">
+            <figure class="shot media-reveal"><img src="../assets/img/papelaria/desktop-compre-junto.jpg" alt="Bloco Compre junto" loading="lazy"></figure>
+            <figure class="shot media-reveal"><img src="../assets/img/papelaria/desktop-relacionados.jpg" alt="Produtos relacionados" loading="lazy"></figure>
+          </div>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Compre junto e produtos relacionados</span><span class="en">Buy together and related products</span></strong><span class="pt">Sugerem itens que combinam, aumentando o ticket médio.</span><span class="en">They suggest matching items, increasing the average order value.</span></li>
+          </ul>
+        </div>
+
+        <div class="browser reveal-up">
+          <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>Papelaria &amp; Afins</span></div>
+          <div class="browser__screen" data-scroll-shot>
+            <img src="../assets/img/papelaria/desktop-home.jpg" alt="Home completa da loja de papelaria" loading="lazy">
+          </div>
+        </div>
+        <p class="strip-hint browser__hint"><span class="pt">Role para ver a home inteira passando na tela</span><span class="en">Scroll to watch the full home page move across the screen</span></p>
+      </div>
+    </section>
+
+    <!-- ============ 05 CONCEITO VISUAL ============ -->
+    <section class="case-section case-section--tint" id="conceito">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>05</span> <span class="pt">Solução · Conceito visual e guia de estilos</span><span class="en">Solution · Visual concept and style guide</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Uma papelaria que dá <em>vontade de visitar</em></span><span class="en">A stationery shop you <em>want to visit</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Propus um visual lúdico, inspirado no universo da papelaria criativa: adesivos ilustrados com frases positivas, carinhas sorridentes e bordas de papel rasgado. A loja deixa de ser só um catálogo e ganha personalidade.</span>
+            <span class="en">I proposed a playful look inspired by the world of creative stationery: illustrated stickers with positive phrases, smiley faces and torn-paper edges. The store stops being just a catalogue and gains personality.</span></p>
+        </header>
+
+        <div class="stickers reveal-up" aria-hidden="true">
+          <span class="sticker sticker--1">Never stop believing</span>
+          <span class="sticker sticker--2">Stay humble</span>
+          <span class="sticker sticker--3">Be the sun to shine</span>
+        </div>
+
+        <figure class="guide-shot media-reveal"><img src="../assets/img/papelaria/guia-de-estilos.jpg" alt="Guia de estilos com cores, tipografia Poppins e adesivos" loading="lazy"></figure>
+
+        <div class="palette">
+          <div class="swatch reveal-up" style="--sw:#ff9174"><span class="swatch__chip"></span><p class="swatch__name"><span class="pt">Coral · Primária</span><span class="en">Coral · Primary</span></p><p class="swatch__hex">#FF9174</p><p class="swatch__use"><span class="pt">Cabeçalho, títulos e destaques</span><span class="en">Header, headings and highlights</span></p></div>
+          <div class="swatch reveal-up" style="--sw:#ffc1b0"><span class="swatch__chip"></span><p class="swatch__name"><span class="pt">Pêssego · Secundária</span><span class="en">Peach · Secondary</span></p><p class="swatch__hex">#FFC1B0</p><p class="swatch__use"><span class="pt">Fundos e áreas de respiro</span><span class="en">Backgrounds and breathing room</span></p></div>
+          <div class="swatch reveal-up" style="--sw:#a3a3a3"><span class="swatch__chip"></span><p class="swatch__name"><span class="pt">Cinza claro · Apoio</span><span class="en">Light grey · Support</span></p><p class="swatch__hex">#A3A3A3</p><p class="swatch__use"><span class="pt">Textos de apoio</span><span class="en">Supporting text</span></p></div>
+          <div class="swatch reveal-up" style="--sw:#646464"><span class="swatch__chip"></span><p class="swatch__name"><span class="pt">Cinza escuro · Apoio</span><span class="en">Dark grey · Support</span></p><p class="swatch__hex">#646464</p><p class="swatch__use"><span class="pt">Textos</span><span class="en">Body text</span></p></div>
+        </div>
+
+        <div class="ds">
+          <div class="ds__item reveal-up"><h3><span class="pt">Tipografia</span><span class="en">Typography</span></h3><p><span class="pt">Poppins: arredondada e amigável, combina com o tom lúdico.</span><span class="en">Poppins: rounded and friendly, matching the playful tone.</span></p>
+            <div class="type-demo" aria-hidden="true" style="font-family:Poppins,sans-serif"><span class="type-demo__aa" style="font-weight:600">Aa</span><span class="type-demo__info">Poppins<br><small>Regular · Medium · Semi Bold · Bold</small></span></div></div>
+          <div class="ds__item reveal-up"><h3><span class="pt">Botão Comprar</span><span class="en">Buy button</span></h3><p><span class="pt">Verde, para contrastar com a paleta quente.</span><span class="en">Green, to contrast with the warm palette.</span></p>
+            <div class="ds__demo" aria-hidden="true"><span class="pa-btn pa-btn--green"><span class="pt">Comprar</span><span class="en">Buy</span></span><span class="pa-btn pa-btn--coral"><span class="pt">Calcular</span><span class="en">Calculate</span></span></div></div>
+          <div class="ds__item reveal-up"><h3><span class="pt">Elementos gráficos</span><span class="en">Graphic elements</span></h3><p><span class="pt">Adesivos ilustrados, papel rasgado e ícones redondos de categoria.</span><span class="en">Illustrated stickers, torn paper and round category icons.</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 MOBILE ============ -->
+    <section class="case-section" id="mobile">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>06</span> <span class="pt">Solução · Mobile</span><span class="en">Solution · Mobile</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">A mesma loja, <em>em rolagem contínua</em></span><span class="en">The same store, <em>in one continuous scroll</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">A mesma estrutura do desktop em rolagem contínua. O menu vira um ícone, a busca fica no topo, os ícones de categoria viram uma faixa que desliza para o lado e os cards de produto aparecem dois por linha.</span>
+            <span class="en">The same structure as desktop in one continuous scroll. The menu becomes an icon, search stays at the top, category icons become a sideways-swiping strip and product cards appear two per row.</span></p>
+        </header>
+        <figure class="mockup-shot media-reveal"><img src="../assets/img/papelaria/mobile-mockup.jpg" alt="Telas mobile da loja: home, produto e vitrines" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <!-- ============ 07 RESULTADOS ============ -->
+    <section class="case-section" id="resultados">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>07</span> <span class="pt">Resultados e aprendizados</span><span class="en">Results and learnings</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Da loja física para <em>a internet</em></span><span class="en">From the physical store <em>to the web</em></span></h2>
+        </header>
+
+        <div class="case-grid">
+          <div class="big-stats">
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="3">0</span><p><span class="pt">dias de design, da estrutura ao visual</span><span class="en">days of design, from structure to visuals</span></p></div>
+          </div>
+          <div class="case-body">
+            <p class="lead-text reveal-up"><span class="pt">Em três dias de design, a papelaria levou sua loja física para a internet. A loja foi publicada na Tray e continua no ar.</span>
+              <span class="en">In three days of design, the stationery store took its physical shop online. The store was launched on Tray and is still live.</span></p>
+          </div>
+        </div>
+
+        <div class="learnings">
+          <article class="learning reveal-up"><span class="learning__n">01</span><h3><span class="pt">Catálogo grande pede vários caminhos</span><span class="en">A large catalogue needs many paths</span></h3>
+            <p><span class="pt">Categorias, marcas e vitrines atendem quem busca e quem só está passeando.</span><span class="en">Categories, brands and showcases serve both searchers and browsers.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">02</span><h3><span class="pt">Personalidade diferencia</span><span class="en">Personality sets you apart</span></h3>
+            <p><span class="pt">Contra grandes redes, o visual lúdico dá à loja uma identidade que o preço sozinho não dá.</span><span class="en">Against big chains, the playful look gives the store an identity that price alone can't.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">03</span><h3><span class="pt">Prazo curto exige decisões claras</span><span class="en">Tight deadlines demand clear decisions</span></h3>
+            <p><span class="pt">Partir de padrões de e-commerce já conhecidos deixou tempo para cuidar do que faz a loja ser única.</span><span class="en">Starting from familiar e-commerce patterns left time to care for what makes the store unique.</span></p></article>
+        </div>
+
+        <div class="next-steps reveal-up">
+          <p class="info-card__label"><span class="pt">O que eu faria hoje</span><span class="en">What I would do today</span></p>
+          <p><span class="pt">Criaria uma página de "Lista de material escolar", onde a mãe monta a lista inteira de uma vez, e acompanharia quais categorias recebem mais cliques.</span>
+            <span class="en">Create a "School supply list" page where parents build the whole list at once, and track which categories get the most clicks.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMO PROJETO + CONTATO ============ -->
+    <a href="influencer-digital.html" class="next-project" data-cursor>
+      <div class="container">
+        <p class="eyebrow"><span class="pt">Próximo projeto</span><span class="en">Next project</span></p>
+        <p class="next-project__title">Influencer Digital
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+      </div>
+    </a>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="contact.eyebrow">Contato</p>
+        <h2 class="contact__title">
+          <span class="line"><span class="split" data-i18n="contact.t1">Vamos criar</span></span>
+          <span class="line"><em class="split" data-i18n="contact.t2">algo juntos?</em></span>
+        </h2>
+        <div class="contact__links">
+          <a href="mailto:antunessbrunaa@gmail.com" class="contact__mail magnetic">antunessbrunaa@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span class="year">2026</span> Bruna Antunes</p>
+      <p data-i18n="footer.made">Desenhado com cuidado no Brasil</p>
+      <a href="#" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../js/brand.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

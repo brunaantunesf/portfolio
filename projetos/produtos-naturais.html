@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E-commerce de Produtos Naturais | Bruna Antunes</title>
+  <meta name="description" content="Projeto: e-commerce de suplementos e produtos naturais na VTEX, com navegação por objetivo de saúde, informação completa e carrinho lateral, por Bruna Antunes.">
+  <meta property="og:title" content="E-commerce de Produtos Naturais | Bruna Antunes">
+  <meta property="og:description" content="Uma loja de suplementos pensada para quem busca resultado, e precisa confiar no que vai consumir.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') d.setAttribute('lang', 'en');
+      d.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Nunito:wght@400;700&family=Jost:wght@200&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/case.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name">Produtos Naturais</span>
+    <span class="loader__count">0</span>
+  </div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-i18n="cursor.view">Ver projeto</span></div>
+
+  <header class="header">
+    <a href="../index.html" class="logo" aria-label="Bruna Antunes — início">
+      <span class="brand-sign" data-brand-sign="header"></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html" class="nav__link" data-i18n="nav.home">Home</a>
+      <a href="../projetos.html" class="nav__link" data-i18n="nav.work">Projetos</a>
+      <a href="../index.html#sobre" class="nav__link" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" class="nav__link" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro" data-i18n-aria="theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="../index.html" data-i18n="nav.home">Home</a>
+    <a href="../projetos.html" data-i18n="nav.work">Projetos</a>
+    <a href="../index.html#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#contato" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main id="conteudo">
+    <!-- ============ CAPA ============ -->
+    <section class="hero hero--case">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <a href="../projetos.html#ecommerce" class="back reveal-up">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span class="pt">Todos os projetos</span><span class="en">All projects</span>
+        </a>
+        <p class="eyebrow reveal-up">Web &amp; E-commerce</p>
+        <h1 class="hero__title case__title" aria-label="Produtos Naturais">
+          <span class="line"><span class="split">Produtos</span></span>
+          <span class="line"><span class="split">Naturais</span></span>
+        </h1>
+        <p class="case__subtitle reveal-up">
+          <span class="pt">Uma loja de suplementos pensada para quem busca resultado, e precisa confiar no que vai consumir.</span>
+          <span class="en">A supplement store designed for people who want results, and need to trust what they consume.</span>
+        </p>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="case__cover media-reveal">
+        <img src="../assets/img/produtos-naturais/capa.jpg" alt="Loja de produtos naturais em notebook, carrinho lateral e card de produto">
+      </figure>
+    </div>
+
+    <!-- ============ VISÃO GERAL ============ -->
+    <section class="case-section" id="visao-geral">
+      <div class="container case-grid">
+        <dl class="meta">
+          <div class="meta__item reveal-up"><dt><span class="pt">Cliente</span><span class="en">Client</span></dt>
+            <dd><span class="pt">Loja de suplementos com loja física e Mercado Livre · Agência</span><span class="en">Supplement retailer with a physical store and Mercado Livre · Agency</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Prazo e plataforma</span><span class="en">Timeline and platform</span></dt><dd><span class="pt">5 dias · 2022 · VTEX</span><span class="en">5 days · 2022 · VTEX</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Meu papel</span><span class="en">My role</span></dt><dd><span class="pt">Designer UX/UI do layout completo</span><span class="en">UX/UI Designer for the complete layout</span></dd></div>
+        </dl>
+
+        <div class="case-body">
+          <p class="lead-text reveal-up">
+            <span class="pt">A loja queria um e-commerce próprio. Em cinco dias, desenhei uma loja que organiza os produtos pelo objetivo de quem compra, como imunidade e saúde da mulher, e dá informação completa sobre cada suplemento, para o cliente comprar com segurança.</span>
+            <span class="en">The retailer wanted its own e-commerce. In five days, I designed a store that organises products by the buyer's goal, such as immunity and women's health, and gives complete information on each supplement, so customers buy with confidence.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 PROBLEMA ============ -->
+    <section class="case-section" id="problema">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>01</span> <span class="pt">O problema</span><span class="en">The problem</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Ninguém procura por <em>cloreto de magnésio</em></span><span class="en">Nobody searches for <em>magnesium chloride</em></span></h2>
+        </header>
+        <div class="case-grid">
+          <div></div>
+          <div class="case-body">
+            <p class="reveal-up"><span class="pt">Suplemento não é um produto qualquer: a pessoa vai consumir, quer resultado e precisa confiar no que compra. E muitos produtos têm nomes técnicos (cloreto de magnésio, ômega 3, própolis) que nem todo cliente sabe para que servem.</span>
+              <span class="en">Supplements aren't just any product: people consume them, want results and need to trust what they buy. And many products have technical names (magnesium chloride, omega 3, propolis) that not every customer understands.</span></p>
+          </div>
+        </div>
+
+        <blockquote class="challenge reveal-up">
+          <p class="challenge__label"><span class="pt">Desafio de design</span><span class="en">Design challenge</span></p>
+          <p class="challenge__text"><span class="pt">Como ajudar alguém a encontrar o suplemento certo para o seu objetivo, mesmo sem saber o nome dele?</span>
+            <span class="en">How might we help people find the right supplement for their goal, even without knowing its name?</span></p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ 02 SOLUÇÃO ============ -->
+    <section class="case-section" id="solucao">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>02</span> <span class="pt">A solução</span><span class="en">The solution</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Organizar pelo <em>objetivo</em>, não pelo catálogo</span><span class="en">Organise by <em>goal</em>, not by catalogue</span></h2>
+        </header>
+
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/produtos-naturais/desktop-objetivos-2.jpg" alt="Blocos por objetivo, como Melhore sua imunidade, e depoimentos de clientes" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Navegação por objetivo</span><span class="en">Goal-based navigation</span></strong><span class="pt">Blocos com fotos de pessoas reais, como Imunidade e Saúde da Mulher, levam ao produto certo sem precisar saber o nome técnico.</span><span class="en">Blocks with photos of real people, such as Immunity and Women's Health, lead to the right product without knowing its technical name.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Prova social</span><span class="en">Social proof</span></strong><span class="pt">"O que nossos clientes estão falando" traz confiança para uma loja nova no digital.</span><span class="en">"What our customers are saying" builds trust for a store new to digital.</span></li>
+          </ul>
+        </div>
+
+        <div class="ux-block ux-block--phone">
+          <div class="cards-pair">
+            <figure class="shot media-reveal"><img src="../assets/img/produtos-naturais/card-1.jpg" alt="Card de produto com etiqueta de desconto, preços e botão Comprar" loading="lazy"></figure>
+            <figure class="shot media-reveal"><img src="../assets/img/produtos-naturais/card-2.jpg" alt="Card de produto com etiqueta Novidade" loading="lazy"></figure>
+          </div>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Cards que respondem antes do clique</span><span class="en">Cards that answer before the click</span></strong><span class="pt">Etiquetas de % OFF e Novidade, preço de, preço por e parcelamento sempre no mesmo lugar, com o botão Comprar em verde-escuro.</span><span class="en">% OFF and New tags, original price, sale price and instalments always in the same place, with a dark green Buy button.</span></li>
+          </ul>
+        </div>
+
+        <div class="ux-block ux-block--phone">
+          <figure class="shot bag-shot media-reveal"><img src="../assets/img/produtos-naturais/carrinho.jpg" alt="Carrinho lateral com itens, resumo do pedido, Finalizar compra e Continuar comprando" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Carrinho lateral</span><span class="en">Side cart</span></strong><span class="pt">Abre ao lado da página, com quantidade, resumo do pedido, "Finalizar compra" e "Continuar comprando". A compra não é interrompida.</span><span class="en">Opens beside the page, with quantity, order summary, "Checkout" and "Continue shopping". The purchase isn't interrupted.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Informação antes de consumir</span><span class="en">Information before consuming</span></strong><span class="pt">Na página de produto, descrição, informação nutricional e modo de uso. O botão "Precisa de ajuda?" leva ao WhatsApp.</span><span class="en">On the product page, description, nutrition facts and directions. A "Need help?" button leads to WhatsApp.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 VISUAL E MOBILE ============ -->
+    <section class="case-section case-section--tint" id="visual">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>03</span> <span class="pt">Visual e mobile</span><span class="en">Visuals and mobile</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Natureza, saúde e <em>frescor</em></span><span class="en">Nature, health and <em>freshness</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Três tons de verde, vindos da folha da marca, com fundo branco, fotos de pessoas ativas e tipografia Nunito. No celular, os blocos de objetivo viram duas colunas e as vitrines deslizam para o lado.</span>
+            <span class="en">Three shades of green, from the brand's leaf, on a white background, with photos of active people and Nunito typography. On mobile, goal blocks become two columns and showcases swipe sideways.</span></p>
+        </header>
+
+        <!-- Cores medidas nas telas do layout -->
+        <div class="mini-palette mini-palette--4 reveal-up" aria-label="Paleta">
+          <span style="--sw:#00461b"><b>#00461B</b><i class="pt">Verde-escuro · Comprar</i><i class="en">Dark green · Buy</i></span>
+          <span style="--sw:#40ac3b"><b>#40AC3B</b><i class="pt">Verde · títulos</i><i class="en">Green · headings</i></span>
+          <span style="--sw:#95c11f"><b>#95C11F</b><i class="pt">Verde-lima · menu e carrinho</i><i class="en">Lime · menu and cart</i></span>
+          <span style="--sw:#a5a5a5"><b>#A5A5A5</b><i class="pt">Cinza · Continuar comprando</i><i class="en">Grey · Continue shopping</i></span>
+        </div>
+      </div>
+
+      <!-- Celular com a home mobile inteira rolando conforme a página rola -->
+      <div class="container">
+        <div class="phone-solo">
+          <div class="device device--lg phone-scroll media-reveal">
+            <div class="phone-scroll__screen" data-scroll-shot><img src="../assets/img/produtos-naturais/mobile-pagina.jpg" alt="Home completa da loja no celular" loading="lazy"></div>
+          </div>
+          <p class="strip-hint phone-solo__hint"><span class="pt">Role para ver a home mobile inteira passando na tela</span><span class="en">Scroll to watch the full mobile home move across the screen</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 RESULTADO ============ -->
+    <section class="case-section" id="resultados">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>04</span> <span class="pt">Resultado</span><span class="en">Result</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Uma busca <em>mais assertiva</em></span><span class="en">More <em>accurate</em> searching</span></h2>
+        </header>
+
+        <div class="case-grid">
+          <div class="big-stats">
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="5">0</span><p><span class="pt">dias de design, publicado na VTEX</span><span class="en">days of design, launched on VTEX</span></p></div>
+          </div>
+          <div class="case-body">
+            <p class="lead-text reveal-up"><span class="pt">Depois do lançamento, o cliente relatou uma busca mais assertiva: os clientes passaram a encontrar com mais facilidade os produtos que procuravam.</span>
+              <span class="en">After launch, the client reported more accurate searching: customers found the products they were looking for more easily.</span></p>
+            <p class="insight reveal-up"><span class="pt">Quem compra suplemento busca um resultado, não um nome técnico.</span><span class="en">People buying supplements look for a result, not a technical name.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMO PROJETO + CONTATO ============ -->
+    <a href="moda-feminina.html" class="next-project" data-cursor>
+      <div class="container">
+        <p class="eyebrow"><span class="pt">Próximo projeto</span><span class="en">Next project</span></p>
+        <p class="next-project__title">Moda Feminina
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+      </div>
+    </a>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="contact.eyebrow">Contato</p>
+        <h2 class="contact__title">
+          <span class="line"><span class="split" data-i18n="contact.t1">Vamos criar</span></span>
+          <span class="line"><em class="split" data-i18n="contact.t2">algo juntos?</em></span>
+        </h2>
+        <div class="contact__links">
+          <a href="mailto:antunessbrunaa@gmail.com" class="contact__mail magnetic">antunessbrunaa@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span class="year">2026</span> Bruna Antunes</p>
+      <p data-i18n="footer.made">Desenhado com cuidado no Brasil</p>
+      <a href="#" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../js/brand.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

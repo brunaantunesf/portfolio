@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E-commerce Influencer Digital | Bruna Antunes</title>
+  <meta name="description" content="Projeto: loja de moda de uma influenciadora digital na Nuvemshop. Público, jornada de compra, sacola lateral, decisões de UX e conceito visual monocromático por Bruna Antunes.">
+  <meta property="og:title" content="E-commerce Influencer Digital | Bruna Antunes">
+  <meta property="og:description" content="A loja de moda de uma influenciadora digital, desenhada para transformar seguidoras em clientes.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') d.setAttribute('lang', 'en');
+      d.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Jost:wght@200&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/case.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name">Influencer Digital</span>
+    <span class="loader__count">0</span>
+  </div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-i18n="cursor.view">Ver projeto</span></div>
+
+  <header class="header">
+    <a href="../index.html" class="logo" aria-label="Bruna Antunes — início">
+      <span class="brand-sign" data-brand-sign="header"></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html" class="nav__link" data-i18n="nav.home">Home</a>
+      <a href="../projetos.html" class="nav__link" data-i18n="nav.work">Projetos</a>
+      <a href="../index.html#sobre" class="nav__link" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" class="nav__link" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro" data-i18n-aria="theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="../index.html" data-i18n="nav.home">Home</a>
+    <a href="../projetos.html" data-i18n="nav.work">Projetos</a>
+    <a href="../index.html#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#contato" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main id="conteudo">
+    <!-- ============ CAPA ============ -->
+    <section class="hero hero--case">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <a href="../projetos.html#ecommerce" class="back reveal-up">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span class="pt">Todos os projetos</span><span class="en">All projects</span>
+        </a>
+        <p class="eyebrow reveal-up">Web &amp; E-commerce</p>
+        <h1 class="hero__title case__title" aria-label="Influencer Digital">
+          <span class="line"><span class="split">Influencer</span></span>
+          <span class="line"><span class="split">Digital</span></span>
+        </h1>
+        <p class="case__subtitle reveal-up">
+          <span class="pt">A loja de moda de uma influenciadora digital, desenhada para transformar seguidoras em clientes.</span>
+          <span class="en">The fashion store of a digital influencer, designed to turn followers into customers.</span>
+        </p>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="case__cover media-reveal">
+        <img src="../assets/img/influencer-digital/capa.jpg" alt="Loja de moda em notebook, sacola lateral e celular, em tons de preto e branco">
+      </figure>
+    </div>
+
+    <!-- ============ VISÃO GERAL ============ -->
+    <section class="case-section" id="visao-geral">
+      <div class="container case-grid">
+        <dl class="meta">
+          <div class="meta__item reveal-up"><dt><span class="pt">Cliente</span><span class="en">Client</span></dt>
+            <dd><span class="pt">Influenciadora digital com marca própria de moda feminina</span><span class="en">Digital influencer with her own women's fashion brand</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Empresa</span><span class="en">Company</span></dt><dd><span class="pt">Agência</span><span class="en">Agency</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Prazo</span><span class="en">Timeline</span></dt><dd><span class="pt">5 dias · 2022</span><span class="en">5 days · 2022</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Plataforma</span><span class="en">Platform</span></dt>
+            <dd><span class="pt">Nuvemshop (e-commerce responsivo, desktop e mobile)</span><span class="en">Nuvemshop (responsive e-commerce, desktop and mobile)</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Ferramentas</span><span class="en">Tools</span></dt><dd>Figma, Photoshop, Illustrator</dd></div>
+          <div class="meta__item reveal-up"><dt>Status</dt><dd><span class="status-dot"></span><span class="pt">Publicado</span><span class="en">Live</span></dd></div>
+        </dl>
+
+        <div class="case-body">
+          <p class="lead-text reveal-up">
+            <span class="pt">A influenciadora já vendia suas roupas pelas redes sociais, mas sem uma loja própria. Em cinco dias, desenhei um e-commerce que leva a identidade dela para a loja, conecta o Instagram às vendas e deixa a compra rápida, sem interrupções.</span>
+            <span class="en">The influencer was already selling her clothes through social media, but without her own store. In five days, I designed an e-commerce that carries her identity into the store, connects Instagram to sales and makes buying fast, with no interruptions.</span>
+          </p>
+          <div class="role reveal-up">
+            <h2 class="role__label"><span class="pt">Meu papel</span><span class="en">My role</span></h2>
+            <p><span class="pt">Designer UX/UI responsável pelo layout completo: estrutura, navegação, fluxo de compra e conceito visual.</span>
+              <span class="en">UX/UI Designer responsible for the complete layout: structure, navigation, purchase flow and visual concept.</span></p>
+            <ul class="chips"><li>UX</li><li>UI</li><li><span class="pt">Fluxo de compra</span><span class="en">Purchase flow</span></li><li><span class="pt">Conceito visual</span><span class="en">Visual concept</span></li><li>Nuvemshop</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 DESAFIO ============ -->
+    <section class="case-section" id="desafio">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>01</span> <span class="pt">Contexto e problema</span><span class="en">Context and problem</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Vender por mensagem <em>tem limite</em></span><span class="en">Selling by direct message <em>has limits</em></span></h2>
+        </header>
+        <div class="case-grid">
+          <div></div>
+          <div class="case-body">
+            <p class="reveal-up"><span class="pt">Com o avanço da influência digital, muitas personalidades têm uma audiência fiel e passam a vender os próprios produtos. Vender pelas redes sociais funciona no começo, mas tem limites: atendimento um a um, pedidos por mensagem e pouca segurança para quem compra.</span>
+              <span class="en">As digital influence grows, many personalities build a loyal audience and start selling their own products. Selling through social media works at first, but it has limits: one-to-one service, orders by message and little security for buyers.</span></p>
+          </div>
+        </div>
+
+        <h3 class="case-h3 reveal-up needs-title"><span class="pt">O que a loja precisava fazer</span><span class="en">What the store needed to do</span></h3>
+        <ol class="needs">
+          <li class="reveal-up"><span class="needs__n">01</span><strong><span class="pt">Ser a extensão da influenciadora</span><span class="en">Be an extension of the influencer</span></strong><span class="pt">com a mesma personalidade que as seguidoras já conhecem.</span><span class="en">with the same personality her followers already know.</span></li>
+          <li class="reveal-up"><span class="needs__n">02</span><strong><span class="pt">Passar confiança</span><span class="en">Build trust</span></strong><span class="pt">para quem antes comprava por mensagem se sentir segura em pagar no site.</span><span class="en">so those who used to buy by message feel safe paying on the website.</span></li>
+          <li class="reveal-up"><span class="needs__n">03</span><strong><span class="pt">Conectar o Instagram à loja</span><span class="en">Connect Instagram to the store</span></strong><span class="pt">aproveitando o conteúdo que já atrai as seguidoras.</span><span class="en">using the content that already attracts her followers.</span></li>
+          <li class="reveal-up"><span class="needs__n">04</span><strong><span class="pt">Deixar a compra rápida</span><span class="en">Make buying fast</span></strong><span class="pt">sem etapas que façam a cliente desistir.</span><span class="en">with no steps that make customers give up.</span></li>
+          <li class="reveal-up"><span class="needs__n">05</span><strong><span class="pt">Funcionar muito bem no celular</span><span class="en">Work great on mobile</span></strong><span class="pt">de onde vem a maior parte das seguidoras.</span><span class="en">where most followers come from.</span></li>
+        </ol>
+
+        <blockquote class="challenge reveal-up">
+          <p class="challenge__label"><span class="pt">Desafio de design</span><span class="en">Design challenge</span></p>
+          <p class="challenge__text"><span class="pt">Como transformar a relação de confiança das redes sociais em uma loja online que vende?</span>
+            <span class="en">How might we turn the trust built on social media into an online store that sells?</span></p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ 02 PÚBLICO E REFERÊNCIAS ============ -->
+    <section class="case-section" id="publico">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>02</span> <span class="pt">Processo · Público e referências</span><span class="en">Process · Audience and references</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Ela chega <em>pelo story</em></span><span class="en">She arrives <em>from a story</em></span></h2>
+        </header>
+
+        <div class="case-grid">
+          <div></div>
+          <div class="case-body">
+            <p class="lead-text reveal-up"><span class="pt">Seguidoras da influenciadora, mulheres de 25 a 45 anos. Elas acompanham o dia a dia dela, confiam nas indicações e querem o estilo que veem nas redes. Chegam à loja quase sempre pelo celular, a partir de um post ou story.</span>
+              <span class="en">The influencer's followers, women aged 25 to 45. They follow her daily life, trust her recommendations and want the style they see online. They almost always reach the store on their phones, from a post or story.</span></p>
+          </div>
+        </div>
+
+        <div class="profile">
+          <div class="profile__grid">
+            <div class="profile__col reveal-up">
+              <p class="profile__head"><span class="pt">O que ela busca</span><span class="en">What she looks for</span></p>
+              <p class="competitor__good"><span class="pt">As peças que viu a influenciadora usar</span><span class="en">The pieces she saw the influencer wear</span></p>
+              <p class="competitor__good"><span class="pt">Segurança para pagar</span><span class="en">Security when paying</span></p>
+              <p class="competitor__good"><span class="pt">Saber frete e parcelamento logo</span><span class="en">Knowing shipping and instalments early</span></p>
+              <p class="competitor__good"><span class="pt">Comprar sem perder tempo</span><span class="en">Buying without wasting time</span></p>
+            </div>
+            <div class="profile__col reveal-up">
+              <p class="profile__head"><span class="pt">O que a faz desistir</span><span class="en">What makes her give up</span></p>
+              <p class="competitor__bad"><span class="pt">Não encontrar rápido o look do post</span><span class="en">Not quickly finding the look from the post</span></p>
+              <p class="competitor__bad"><span class="pt">Loja com cara de improvisada</span><span class="en">A store that looks improvised</span></p>
+              <p class="competitor__bad"><span class="pt">Descobrir custos só no fim</span><span class="en">Discovering costs only at the end</span></p>
+              <p class="competitor__bad"><span class="pt">Ser jogada para outra página a cada clique</span><span class="en">Being sent to another page with every click</span></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="statement statement--accent takeaway reveal-up">
+          <p class="statement__label"><span class="pt">Referências: grandes lojas de moda, como a Zara</span><span class="en">References: big fashion retailers, such as Zara</span></p>
+          <p class="statement__text"><span class="pt">Delas vieram o visual limpo, as fotos grandes como protagonistas e a organização por coleções.</span>
+            <span class="en">From them came the clean look, large photos as the stars and organisation by collections.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 JORNADA ============ -->
+    <section class="case-section" id="jornada">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>03</span> <span class="pt">Processo · Jornada de compra</span><span class="en">Process · Purchase journey</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Do Instagram ao pagamento, <em>sem interrupções</em></span><span class="en">From Instagram to checkout, <em>uninterrupted</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">A jornada começa fora da loja, no Instagram, e o design trabalha para que ela não seja interrompida até o pagamento.</span>
+            <span class="en">The journey starts outside the store, on Instagram, and the design works to keep it uninterrupted all the way to payment.</span></p>
+        </header>
+
+        <div class="journey" tabindex="0" aria-label="Jornada de compra">
+          <ol class="journey__track">
+            <li class="step"><span class="step__n">01</span><h3><span class="pt">Descoberta</span><span class="en">Discovery</span></h3>
+              <p class="step__think"><span class="pt">Vê um post ou story e clica no link</span><span class="en">Sees a post or story and taps the link</span></p>
+              <p class="step__opp"><span class="pt">Faixa "New collection!" no topo e home com fotos grandes</span><span class="en">"New collection!" bar at the top and a home page with large photos</span></p></li>
+            <li class="step"><span class="step__n">02</span><h3><span class="pt">Navegação</span><span class="en">Browsing</span></h3>
+              <p class="step__think"><span class="pt">Procura a peça ou a coleção</span><span class="en">Looks for the piece or collection</span></p>
+              <p class="step__opp"><span class="pt">Menu por coleções e Shop by Category</span><span class="en">Collection menu and Shop by Category</span></p></li>
+            <li class="step"><span class="step__n">03</span><h3><span class="pt">Escolha</span><span class="en">Choice</span></h3>
+              <p class="step__think"><span class="pt">Compara peças e cores</span><span class="en">Compares pieces and colours</span></p>
+              <p class="step__opp"><span class="pt">Cards com variações de cor, filtros e ordenação</span><span class="en">Cards with colour variations, filters and sorting</span></p></li>
+            <li class="step step--pain"><span class="step__n">04</span><h3><span class="pt">Sacola</span><span class="en">Bag</span></h3>
+              <p class="step__think"><span class="pt">Revisa a compra e calcula o frete</span><span class="en">Reviews the order and calculates shipping</span></p>
+              <p class="step__opp"><span class="pt">Sacola lateral, sem sair da página</span><span class="en">Side bag, without leaving the page</span></p></li>
+            <li class="step"><span class="step__n">05</span><h3><span class="pt">Decisão</span><span class="en">Decision</span></h3>
+              <p class="step__think"><span class="pt">Confirma que vale a pena</span><span class="en">Confirms it's worth it</span></p>
+              <p class="step__opp"><span class="pt">Frete grátis acima de R$ 500, retirada em São Paulo e 4x sem juros</span><span class="en">Free shipping over R$ 500, pickup in São Paulo and 4 interest-free instalments</span></p></li>
+            <li class="step"><span class="step__n">06</span><h3><span class="pt">Volta</span><span class="en">Return</span></h3>
+              <p class="step__think"><span class="pt">Continua acompanhando</span><span class="en">Keeps following</span></p>
+              <p class="step__opp"><span class="pt">Instafeed e newsletter</span><span class="en">Instafeed and newsletter</span></p></li>
+          </ol>
+        </div>
+        <p class="journey__legend"><span class="legend-dot"></span><span class="pt">Etapa mais crítica: a sacola, onde a compra costuma ser interrompida</span><span class="en">Most critical stage: the bag, where purchases usually get interrupted</span></p>
+      </div>
+    </section>
+
+    <!-- ============ 04 DECISÕES DE UX ============ -->
+    <section class="case-section" id="decisoes">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>04</span> <span class="pt">Solução · Decisões de UX por tela</span><span class="en">Solution · UX decisions by screen</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">A roupa vende <em>pela imagem</em></span><span class="en">Clothes sell <em>through images</em></span></h2>
+        </header>
+
+        <h3 class="screen-group reveal-up"><span>A</span> Home</h3>
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/influencer-digital/desktop-topo.jpg" alt="Topo da home com faixa New collection, menu por coleções e banner" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Menu com a voz da influenciadora</span><span class="en">A menu in the influencer's voice</span></strong><span class="pt">As coleções usam os nomes que ela já usa com as seguidoras (Monthly Faves, New, Last Chance to Buy, Life Essentials), o que deixa a loja familiar.</span><span class="en">Collections use the names she already uses with her followers (Monthly Faves, New, Last Chance to Buy, Life Essentials), making the store feel familiar.</span></li>
+          </ul>
+        </div>
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/influencer-digital/desktop-banners.jpg" alt="Banners grandes com fotos de looks e botões Shop Now" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Fotos como protagonistas</span><span class="en">Photos take centre stage</span></strong><span class="pt">Banners grandes e pouco texto, como nas grandes lojas de moda. A roupa vende pela imagem.</span><span class="en">Large banners and little text, like in big fashion stores. Clothes sell through images.</span></li>
+          </ul>
+        </div>
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/influencer-digital/desktop-instafeed.jpg" alt="Faixa de benefícios e Instafeed em preto e branco" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Benefícios visíveis</span><span class="en">Visible benefits</span></strong><span class="pt">Frete grátis acima de R$ 500, retirada no escritório em São Paulo e 4x sem juros respondem cedo às dúvidas de quem nunca comprou no site.</span><span class="en">Free shipping over R$ 500, office pickup in São Paulo and 4 interest-free instalments answer early the doubts of first-time buyers.</span></li>
+            <li class="reveal-up"><strong>Instafeed</strong><span class="pt">Os posts dela dentro da loja ligam o conteúdo que a seguidora já consome às peças à venda, e reforçam a confiança.</span><span class="en">Her posts inside the store connect the content followers already consume to the pieces for sale, and reinforce trust.</span></li>
+          </ul>
+        </div>
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/influencer-digital/desktop-rodape.jpg" alt="Newsletter e rodapé" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong>Newsletter</strong><span class="pt">"Cadastre-se e receba as novidades" mantém a cliente por perto entre uma coleção e outra.</span><span class="en">"Sign up and get the latest news" keeps customers close between collections.</span></li>
+          </ul>
+        </div>
+
+        <h3 class="screen-group reveal-up"><span>B</span> <span class="pt">Categoria</span><span class="en">Category</span></h3>
+        <div class="ux-block ux-block--phone">
+          <div class="cards-pair">
+            <figure class="shot media-reveal"><img src="../assets/img/influencer-digital/card-1.jpg" alt="Card de produto com variações de cor" loading="lazy"></figure>
+            <figure class="shot media-reveal"><img src="../assets/img/influencer-digital/card-2.jpg" alt="Card de produto com variações de cor" loading="lazy"></figure>
+          </div>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Cards com variações de cor</span><span class="en">Cards with colour variations</span></strong><span class="pt">A cliente vê as opções da peça sem abrir o produto.</span><span class="en">Customers see the piece's options without opening the product.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Preço de, preço por e parcela</span><span class="en">Original price, sale price and instalment</span></strong><span class="pt">Sempre no mesmo lugar.</span><span class="en">Always in the same place.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Filtros e ordenação</span><span class="en">Filters and sorting</span></strong><span class="pt">No topo da lista, inclusive no celular.</span><span class="en">At the top of the list, on mobile too.</span></li>
+          </ul>
+        </div>
+
+        <h3 class="screen-group reveal-up"><span>C</span> <span class="pt">Sacola lateral</span><span class="en">Side bag</span></h3>
+        <div class="ux-block ux-block--phone">
+          <figure class="shot bag-shot media-reveal"><img src="../assets/img/influencer-digital/sacola.jpg" alt="Sacola lateral com itens, frete, envio e botões Finalizar compra e Continuar comprando" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">A compra não é interrompida</span><span class="en">The purchase isn't interrupted</span></strong><span class="pt">A sacola abre ao lado da página, sem levar a cliente para outra tela. Ela revisa os itens e volta a navegar com um clique.</span><span class="en">The bag opens beside the page, without taking the customer to another screen. She reviews items and goes back to browsing in one click.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Tudo no mesmo lugar</span><span class="en">Everything in one place</span></strong><span class="pt">Quantidade, tamanho, cor, subtotal, cálculo de frete e opções de envio.</span><span class="en">Quantity, size, colour, subtotal, shipping calculation and delivery options.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Dois caminhos claros</span><span class="en">Two clear paths</span></strong><span class="pt">"Finalizar compra", em destaque, e "Continuar comprando".</span><span class="en">"Checkout", highlighted, and "Continue shopping".</span></li>
+          </ul>
+        </div>
+
+        <h3 class="screen-group reveal-up"><span>D</span> <span class="pt">Página de produto</span><span class="en">Product page</span></h3>
+        <div class="ux-block">
+          <div class="stack-shots">
+            <figure class="shot media-reveal"><img src="../assets/img/influencer-digital/desktop-produto-topo.jpg" alt="Página de produto com galeria de fotos, cor, tamanho e botão Adicionar ao carrinho" loading="lazy"></figure>
+            <figure class="shot media-reveal"><img src="../assets/img/influencer-digital/desktop-look.jpg" alt="Outras peças neste look" loading="lazy"></figure>
+          </div>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Galeria em destaque</span><span class="en">Featured gallery</span></strong><span class="pt">Várias fotos grandes da peça de todos os ângulos, com cor, tamanho e o botão preto "Adicionar ao carrinho" ao lado.</span><span class="en">Several large photos of the piece from every angle, with colour, size and the black "Add to cart" button alongside.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Outras peças neste look</span><span class="en">Other pieces in this look</span></strong><span class="pt">Sugere as peças que completam o visual, no espírito de quem compra o look que viu nas redes.</span><span class="en">Suggests pieces that complete the outfit, for those buying the look they saw online.</span></li>
+          </ul>
+        </div>
+
+        <div class="browser reveal-up">
+          <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>Influencer Digital</span></div>
+          <div class="browser__screen" data-scroll-shot>
+            <img src="../assets/img/influencer-digital/desktop-home.jpg" alt="Home completa da loja" loading="lazy">
+          </div>
+        </div>
+        <p class="strip-hint browser__hint"><span class="pt">Role para ver a home inteira passando na tela</span><span class="en">Scroll to watch the full home page move across the screen</span></p>
+      </div>
+    </section>
+
+    <!-- ============ 05 CONCEITO VISUAL ============ -->
+    <section class="case-section case-section--tint" id="conceito">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>05</span> <span class="pt">Solução · Conceito visual e guia de estilos</span><span class="en">Solution · Visual concept and style guide</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Menos cor, <em>mais produto</em></span><span class="en">Less colour, <em>more product</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">A partir da marca da influenciadora, propus um visual monocromático, só com tons do preto ao branco. Sem cores competindo, as fotos das roupas e da própria influenciadora viram o centro de tudo, e a loja ganha um ar sofisticado de marca de moda.</span>
+            <span class="en">Starting from the influencer's brand, I proposed a monochrome look, using only tones from black to white. With no colours competing, photos of the clothes and of the influencer herself become the focus, and the store gains the sophisticated feel of a fashion brand.</span></p>
+        </header>
+
+        <figure class="guide-shot media-reveal"><img src="../assets/img/influencer-digital/guia-de-estilos.jpg" alt="Guia de estilos com escala de 10 cinzas e tipografia Inter" loading="lazy"></figure>
+
+        <!-- Escala medida no guia de estilos -->
+        <div class="gray-scale reveal-up" aria-label="Escala de 10 tons, do preto ao branco">
+          <span style="--sw:#101010"><b>#101010</b></span><span style="--sw:#252525"><b>#252525</b></span><span style="--sw:#383838"><b>#383838</b></span><span style="--sw:#5f5f5f"><b>#5F5F5F</b></span><span style="--sw:#838383"><b>#838383</b></span>
+          <span style="--sw:#a8a8a8"><b>#A8A8A8</b></span><span style="--sw:#cccccc"><b>#CCCCCC</b></span><span style="--sw:#e6e6e6"><b>#E6E6E6</b></span><span style="--sw:#f2f2f2"><b>#F2F2F2</b></span><span style="--sw:#fafafa"><b>#FAFAFA</b></span>
+        </div>
+
+        <div class="ds">
+          <div class="ds__item reveal-up"><h3><span class="pt">Paleta</span><span class="en">Palette</span></h3><p><span class="pt">Escala de 10 tons, do preto ao branco, para fundos, textos, botões e bordas.</span><span class="en">A 10-step scale from black to white for backgrounds, text, buttons and borders.</span></p></div>
+          <div class="ds__item reveal-up"><h3><span class="pt">Tipografia</span><span class="en">Typography</span></h3><p><span class="pt">Inter: moderna, neutra e muito legível em telas pequenas.</span><span class="en">Inter: modern, neutral and highly readable on small screens.</span></p>
+            <div class="type-demo" aria-hidden="true" style="font-family:Inter,sans-serif"><span class="type-demo__aa" style="font-weight:600">Aa</span><span class="type-demo__info">Inter<br><small>Regular · Medium · Semi Bold · Bold</small></span></div></div>
+          <div class="ds__item reveal-up"><h3><span class="pt">Ações principais</span><span class="en">Primary actions</span></h3><p><span class="pt">Botões pretos, como "Finalizar compra", para máximo contraste. Fotos grandes e Instafeed em preto e branco mantêm a unidade visual.</span><span class="en">Black buttons, like "Checkout", for maximum contrast. Large photos and a black-and-white Instafeed keep visual unity.</span></p>
+            <div class="ds__demo" aria-hidden="true"><span class="mono-btn"><span class="pt">Finalizar compra</span><span class="en">Checkout</span></span><span class="mono-btn mono-btn--ghost"><span class="pt">Continuar comprando</span><span class="en">Continue shopping</span></span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 MOBILE ============ -->
+    <section class="case-section" id="mobile">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>06</span> <span class="pt">Solução · Mobile</span><span class="en">Solution · Mobile</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">De onde vem <em>a maioria das seguidoras</em></span><span class="en">Where <em>most followers</em> come from</span></h2>
+        </header>
+
+        <div class="mobile-split">
+          <div class="device device--lg phone-scroll media-reveal">
+            <div class="phone-scroll__screen" data-scroll-shot><img src="../assets/img/influencer-digital/mobile-home-pagina.jpg" alt="Home completa no celular" loading="lazy"></div>
+          </div>
+          <div class="case-body">
+            <p class="lead-text reveal-up"><span class="pt">Como a maioria das seguidoras chega pelo celular, o mobile recebeu o mesmo cuidado do desktop.</span>
+              <span class="en">Since most followers arrive on their phones, mobile got the same care as desktop.</span></p>
+            <p class="reveal-up"><span class="pt">A faixa de novidades e a busca ficam no topo, "Shop by Category" aparece logo depois do banner, e filtros e ordenação ganham botões grandes. Os cards aparecem dois por linha, com as variações de cor visíveis.</span>
+              <span class="en">The news bar and search stay at the top, "Shop by Category" appears right after the banner, and filters and sorting get large buttons. Cards appear two per row, with colour variations visible.</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mobile-strip" tabindex="0" aria-label="Telas mobile">
+        <figure class="device media-reveal"><img src="../assets/img/influencer-digital/mobile-home.jpg" alt="Home no celular" loading="lazy"><figcaption>Home</figcaption></figure>
+        <figure class="device media-reveal"><img src="../assets/img/influencer-digital/mobile-categoria.jpg" alt="Categoria com filtros e ordenação no celular" loading="lazy"><figcaption><span class="pt">Categoria</span><span class="en">Category</span></figcaption></figure>
+        <figure class="device media-reveal"><img src="../assets/img/influencer-digital/mobile-produto.jpg" alt="Produto no celular" loading="lazy"><figcaption><span class="pt">Produto</span><span class="en">Product</span></figcaption></figure>
+        <figure class="device media-reveal"><img src="../assets/img/influencer-digital/mobile-produto-compra.jpg" alt="Cor, tamanho e botão Adicionar ao carrinho no celular" loading="lazy"><figcaption><span class="pt">Cor, tamanho e carrinho</span><span class="en">Colour, size and cart</span></figcaption></figure>
+      </div>
+
+      <div class="container">
+        <div class="proto reveal-up">
+          <a href="https://www.figma.com/proto/UdHlILlvDewOv0qd8vMP4r?kind=proto&amp;node-id=1-6435&amp;page-id=1:6434&amp;scaling=min-zoom&amp;starting-point-node-id=1:6435&amp;t=1I6XKvSFXT7Xzp3M-1&amp;type=design&amp;viewport=833,411,0.21" target="_blank" rel="noopener" class="btn btn--primary magnetic">
+            <span class="pt">Ver protótipo navegável</span><span class="en">View clickable prototype</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 07 RESULTADOS ============ -->
+    <section class="case-section" id="resultados">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>07</span> <span class="pt">Resultados e aprendizados</span><span class="en">Results and learnings</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Mais confiança, <em>mais vendas</em></span><span class="en">More trust, <em>more sales</em></span></h2>
+        </header>
+
+        <div class="case-grid">
+          <div class="big-stats">
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="5">0</span><p><span class="pt">dias de design, da estrutura ao visual</span><span class="en">days of design, from structure to visuals</span></p></div>
+          </div>
+          <div class="case-body">
+            <p class="lead-text reveal-up"><span class="pt">Em cinco dias de design, a influenciadora passou a ter uma loja própria na Nuvemshop. Depois do lançamento, as vendas aumentaram: as clientes sentiram mais confiança para comprar pelo site do que pelas redes sociais.</span>
+              <span class="en">In five days of design, the influencer got her own store on Nuvemshop. After launch, sales increased: customers felt more confident buying on the website than through social media.</span></p>
+          </div>
+        </div>
+
+        <div class="learnings">
+          <article class="learning reveal-up"><span class="learning__n">01</span><h3><span class="pt">Confiança se transfere pelo design</span><span class="en">Trust transfers through design</span></h3>
+            <p><span class="pt">Quando a loja tem a cara da influenciadora, a seguidora confia nela como confia em quem indica.</span><span class="en">When the store looks like the influencer, followers trust it as they trust the person recommending it.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">02</span><h3><span class="pt">Não interromper vende</span><span class="en">Not interrupting sells</span></h3>
+            <p><span class="pt">A sacola lateral mantém a cliente no fluxo, em vez de tirá-la da página a cada item.</span><span class="en">The side bag keeps customers in the flow, instead of taking them off the page with every item.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">03</span><h3><span class="pt">Menos cor, mais produto</span><span class="en">Less colour, more product</span></h3>
+            <p><span class="pt">O visual monocromático deixou as roupas como protagonistas.</span><span class="en">The monochrome look made the clothes the stars.</span></p></article>
+        </div>
+
+        <div class="next-steps reveal-up">
+          <p class="info-card__label"><span class="pt">O que eu faria hoje</span><span class="en">What I would do today</span></p>
+          <p><span class="pt">Criaria uma seção "Shop the look", ligando cada post do Instafeed às peças usadas nele, para a seguidora comprar o look inteiro em um clique.</span>
+            <span class="en">Create a "Shop the look" section linking each Instafeed post to the pieces worn in it, so followers can buy the whole look in one click.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMO PROJETO + CONTATO ============ -->
+    <a href="pecas-automotivas.html" class="next-project" data-cursor>
+      <div class="container">
+        <p class="eyebrow"><span class="pt">Próximo projeto</span><span class="en">Next project</span></p>
+        <p class="next-project__title">Peças Automotivas
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+      </div>
+    </a>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="contact.eyebrow">Contato</p>
+        <h2 class="contact__title">
+          <span class="line"><span class="split" data-i18n="contact.t1">Vamos criar</span></span>
+          <span class="line"><em class="split" data-i18n="contact.t2">algo juntos?</em></span>
+        </h2>
+        <div class="contact__links">
+          <a href="mailto:antunessbrunaa@gmail.com" class="contact__mail magnetic">antunessbrunaa@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span class="year">2026</span> Bruna Antunes</p>
+      <p data-i18n="footer.made">Desenhado com cuidado no Brasil</p>
+      <a href="#" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../js/brand.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

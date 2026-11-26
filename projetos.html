@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projetos | Bruna Antunes</title>
+  <meta name="description" content="Projetos de Bruna Antunes, Product Designer: produtos digitais, web e e-commerce e mídias digitais.">
+  <meta property="og:title" content="Bruna Antunes — Product Designer | UX/UI">
+  <meta property="og:description" content="Transformo problemas de negócio em produtos digitais claros, bonitos e fáceis de usar.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Bruna Antunes",
+    "jobTitle": "Product Designer | UX/UI Designer",
+    "email": "mailto:antunessbrunaa@gmail.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/bruna-antunes-27a93572/"
+    ],
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "Graduação",
+        "name": "Design Gráfico"
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "Pós-graduação",
+        "name": "Marketing e Negócios"
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "Pós-graduação (em andamento)",
+        "name": "Gestão de Projetos"
+      }
+    ],
+    "knowsAbout": [
+      "UX/UI Design",
+      "Product Design",
+      "User Flows",
+      "Jornada do Usuário",
+      "Arquitetura da Informação",
+      "Wireframing",
+      "Prototipação",
+      "Usabilidade e Heurísticas",
+      "Acessibilidade",
+      "Design Responsivo",
+      "Testes de Usabilidade",
+      "Discovery",
+      "Design Centrado no Usuário",
+      "UI Design",
+      "Design Systems",
+      "Componentização",
+      "Style Guides",
+      "Auto Layout",
+      "Variants e Componentes",
+      "Protótipos de Alta Fidelidade",
+      "HTML",
+      "CSS",
+      "Conceitos de Front-end",
+      "E-commerce",
+      "VTEX",
+      "Tray",
+      "Nuvemshop",
+      "Wap.Store",
+      "WordPress",
+      "Metodologias Ágeis / Scrum",
+      "Figma",
+      "Adobe XD",
+      "Photoshop",
+      "Illustrator",
+      "IA aplicada ao Design"
+    ]
+  }
+  </script>
+
+  <!-- Aplica tema e idioma salvos antes de renderizar (evita "piscar") -->
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') d.setAttribute('lang', 'en');
+      d.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Jost:wght@200&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/projetos.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+
+  <!-- Tela de carregamento -->
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name" data-i18n="nav.work">Projetos</span>
+    <span class="loader__count">0</span>
+  </div>
+
+  <!-- Cursor personalizado (só em desktop) -->
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-i18n="cursor.view">Ver projeto</span></div>
+
+  <header class="header">
+    <a href="index.html" class="logo" aria-label="Bruna Antunes — início">
+      <span class="brand-sign" data-brand-sign="header"></span>
+    </a>
+
+    <nav class="nav" aria-label="Principal">
+      <a href="index.html" class="nav__link" data-i18n="nav.home">Home</a>
+      <a href="projetos.html" class="nav__link" data-i18n="nav.work" aria-current="page">Projetos</a>
+      <a href="index.html#sobre" class="nav__link" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" class="nav__link" data-i18n="nav.contact">Contato</a>
+    </nav>
+
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro" data-i18n-aria="theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria="menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menu mobile -->
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="index.html" data-i18n="nav.home">Home</a>
+    <a href="projetos.html" data-i18n="nav.work">Projetos</a>
+    <a href="index.html#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#contato" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main id="conteudo">
+    <section class="hero hero--case">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="pp.eyebrow">Portfólio</p>
+        <h1 class="hero__title case__title" aria-label="Projetos">
+          <span class="line"><span class="split" data-i18n="nav.work">Projetos</span></span>
+        </h1>
+        <p class="case__subtitle reveal-up" data-i18n="pp.lead">Projetos reais, publicados e em uso: do problema de negócio à interface, em produtos digitais, web e e-commerce.</p>
+        <nav class="cats cats--page reveal-up" aria-label="Categorias de projetos" data-i18n-aria="cats.aria">
+          <a href="#produtos" class="cats__link"><span>01</span> <span data-i18n="cat1.title">Produtos Digitais</span></a>
+          <a href="#ecommerce" class="cats__link"><span>02</span> <span data-i18n="cat2.title">Web & E-commerce</span></a>
+          <a href="#midias" class="cats__link"><span>03</span> <span data-i18n="cat3.title">Mídias Digitais</span></a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="work work--page" id="produtos">
+      <div class="container">
+        <header class="category__head reveal-up">
+          <span class="category__n">01</span>
+          <h2 class="category__title"><span data-i18n="cat1.title">Produtos Digitais</span> <em data-i18n="cat1.sub">do problema à interface</em></h2>
+          <span class="category__count" data-i18n="cat.count9">9 projetos</span>
+        </header>
+        <div class="prows">
+          <a href="projetos/poupi.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/poupi/capa.jpg" alt="Logo do Poupí e telas do app de finanças" data-i18n-alt="p27.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p27.title">Poupí · Finanças para casais</h3>
+                <p class="prow__desc" data-i18n="p27.desc">Um app de finanças compartilhado em tempo real, da ideia ao app no ar em cinco dias, com a IA como parceira.</p>
+              </div>
+              <p class="prow__meta">PWA · Desktop · IA <span>2026</span></p>
+            </div>
+          </a>
+          <a href="projetos/aplicativo-hospital.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/aplicativo-hospital/capa.jpg" alt="App do paciente e app do médico" data-i18n-alt="p16.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p16.title">Aplicativo Hospital · Pacientes e médicos</h3>
+                <p class="prow__desc" data-i18n="p16.desc">Um app que conecta pacientes e médicos e tirou do telefone quase metade dos agendamentos do hospital.</p>
+              </div>
+              <p class="prow__meta">Mobile · iOS & Android <span>2024</span></p>
+            </div>
+          </a>
+          <a href="projetos/sim-maternidade.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/sim-maternidade/capa.svg" alt="Telas do aplicativo SIM Maternidade" data-i18n-alt="p1.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p1.title">SIM Maternidade · Aplicativo para gestantes</h3>
+                <p class="prow__desc" data-i18n="p1.desc">Pré-natal mais perto de cada gestante: agendamentos, exames e equipe de saúde em um só app.</p>
+              </div>
+              <p class="prow__meta">Mobile · Web <span>2024</span></p>
+            </div>
+          </a>
+          <a href="projetos/central-do-paciente.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/central-do-paciente/capa.jpg" alt="Telas do app Central do Paciente" data-i18n-alt="p17.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p17.title">Central do Paciente · App hospitalar</h3>
+                <p class="prow__desc" data-i18n="p17.desc">Dez serviços do hospital reunidos em uma única home, organizados pelo objetivo do paciente.</p>
+              </div>
+              <p class="prow__meta">Mobile · Low-code <span>2023</span></p>
+            </div>
+          </a>
+          <a href="projetos/talkers.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/talkers/capa.jpg" alt="Telas da plataforma Talkers" data-i18n-alt="p18.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p18.title">Talkers · Representantes e consultórios</h3>
+                <p class="prow__desc" data-i18n="p18.desc">Uma plataforma de dois lados que troca horas de espera no consultório por visitas agendadas.</p>
+              </div>
+              <p class="prow__meta">Desktop · Mobile <span>2023</span></p>
+            </div>
+          </a>
+          <a href="projetos/pesquisa-de-mercado.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/pesquisa/capa.jpg" alt="Telas do app de pesquisa de mercado em azul" data-i18n-alt="p25.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p25.title">Pesquisa de Mercado · App de campo</h3>
+                <p class="prow__desc" data-i18n="p25.desc">As pesquisas de mercado de uma farmacêutica saíram do papel e viraram um app rápido de preencher durante as visitas, em cinco países.</p>
+              </div>
+              <p class="prow__meta">Mobile · Tablet · Low-code <span>2023</span></p>
+            </div>
+          </a>
+          <a href="projetos/clic.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/clic/capa.jpg" alt="Telas do Clic: home, inscrição de ideia e loja de brindes" data-i18n-alt="p26.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p26.title">Clic · Programa de ideias</h3>
+                <p class="prow__desc" data-i18n="p26.desc">O programa de ideias de uma farmacêutica saiu do e-mail e das planilhas e virou um site com inscrição guiada, pontos e loja de brindes.</p>
+              </div>
+              <p class="prow__meta">Desktop · PT/ES <span>2023</span></p>
+            </div>
+          </a>
+          <a href="projetos/prefeitura-digital.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/prefeitura-digital/capa.jpg" alt="Telas do app e do portal Prefeitura Digital" data-i18n-alt="p19.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p19.title">Prefeitura Digital · App da cidade</h3>
+                <p class="prow__desc" data-i18n="p19.desc">Todos os serviços de uma prefeitura em uma única porta de entrada, no celular e no computador.</p>
+              </div>
+              <p class="prow__meta">App · Desktop · Low-code <span>2022</span></p>
+            </div>
+          </a>
+          <a href="projetos/transformacao-digital.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/instituto-saude/capa.jpg" alt="Telas dos apps do ecossistema" data-i18n-alt="p20.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p20.title">Transformação Digital · Ecossistema de apps</h3>
+                <p class="prow__desc" data-i18n="p20.desc">Um instituto de saúde trocou planilhas e papel por um app principal e seis apps de gestão.</p>
+              </div>
+              <p class="prow__meta">Mobile · Low-code <span>2022</span></p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="work work--page" id="ecommerce">
+      <div class="container">
+        <header class="category__head reveal-up">
+          <span class="category__n">02</span>
+          <h2 class="category__title"><span data-i18n="cat2.title">Web & E-commerce</span> <em data-i18n="cat2.sub">lojas que vendem</em></h2>
+          <span class="category__count" data-i18n="cat.count11">11 projetos</span>
+        </header>
+        <div class="prows">
+          <a href="projetos/pecas-automotivas.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/pecas-automotivas/capa.jpg" alt="Loja de autopeças em celular e notebook, com um carro vermelho ao fundo" data-i18n-alt="p9.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p9.title">E-commerce de Peças Automotivas</h3>
+                <p class="prow__desc" data-i18n="p9.desc">Uma loja de autopeças desenhada para o cliente acertar a peça na primeira compra.</p>
+              </div>
+              <p class="prow__meta">VTEX <span>2022</span></p>
+            </div>
+          </a>
+          <a href="projetos/influencer-digital.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/influencer-digital/capa.jpg" alt="Loja de moda em notebook, sacola lateral e celular, em tons de preto e branco" data-i18n-alt="p8.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p8.title">E-commerce Influencer Digital</h3>
+                <p class="prow__desc" data-i18n="p8.desc">A loja de moda de uma influenciadora digital, desenhada para transformar seguidoras em clientes.</p>
+              </div>
+              <p class="prow__meta">Nuvemshop <span>2022</span></p>
+            </div>
+          </a>
+          <a href="projetos/orbit-ads.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/orbit-ads/capa.jpg" alt="Site da Orbit Ads em notebook e celular" data-i18n-alt="p3.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p3.title">Orbit Ads · Landing page</h3>
+                <p class="prow__desc" data-i18n="p3.desc">O primeiro site de uma agência de performance digital, pensado para transformar visitas em conversas no WhatsApp.</p>
+              </div>
+              <p class="prow__meta">WordPress <span>2022</span></p>
+            </div>
+          </a>
+          <a href="projetos/moveis-decoracao.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/moveis-decoracao/capa.jpg" alt="Loja virtual de móveis e decoração em notebook e celular" data-i18n-alt="p6.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p6.title">E-commerce de Móveis e Decoração</h3>
+                <p class="prow__desc" data-i18n="p6.desc">A primeira loja online de uma marca de móveis, desenhada para tirar as dúvidas de quem compra sem ver o produto de perto.</p>
+              </div>
+              <p class="prow__meta">Tray <span>2022</span></p>
+            </div>
+          </a>
+          <a href="projetos/papelaria.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/papelaria/capa.jpg" alt="Loja virtual de papelaria em notebook, com a página de produto ao lado" data-i18n-alt="p7.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p7.title">E-commerce de Papelaria</h3>
+                <p class="prow__desc" data-i18n="p7.desc">Uma papelaria física chegando à internet com uma loja alegre, organizada e fácil de navegar.</p>
+              </div>
+              <p class="prow__meta">Tray <span>2022</span></p>
+            </div>
+          </a>
+          <a href="projetos/loja-de-moveis.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/loja-de-moveis/capa.jpg" alt="Novo layout da loja de móveis em notebook, página de produto e celular" data-i18n-alt="p10.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p10.title">Redesign Loja de Móveis</h3>
+                <p class="prow__desc" data-i18n="p10.desc">De um catálogo simples a uma loja moderna, que mostra os produtos, informa e funciona no celular.</p>
+              </div>
+              <p class="prow__meta">Tray · Redesign <span>2022</span></p>
+            </div>
+          </a>
+          <a href="projetos/produtos-naturais.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/produtos-naturais/capa.jpg" alt="Loja de produtos naturais em notebook, carrinho lateral e card de produto" data-i18n-alt="p11.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p11.title">E-commerce de Produtos Naturais</h3>
+                <p class="prow__desc" data-i18n="p11.desc">Uma loja de suplementos pensada para quem busca resultado, e precisa confiar no que vai consumir.</p>
+              </div>
+              <p class="prow__meta">VTEX <span>2022</span></p>
+            </div>
+          </a>
+          <a href="projetos/moda-feminina.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/moda-feminina/capa.jpg" alt="Loja de moda feminina em notebook e celular, com as cores da coleção" data-i18n-alt="p12.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p12.title">E-commerce Moda Feminina</h3>
+                <p class="prow__desc" data-i18n="p12.desc">Uma loja de roupas básicas para a mulher que não tem tempo a perder: escolher pela cor, comprar mais de uma peça e pronto.</p>
+              </div>
+              <p class="prow__meta">Tray <span>2022</span></p>
+            </div>
+          </a>
+          <a href="projetos/marca-infantil.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/marca-infantil/capa.jpg" alt="Loja oficial em notebook, tablet e celular, com os personagens da marca" data-i18n-alt="p13.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p13.title">E-commerce Marca Infantil</h3>
+                <p class="prow__desc" data-i18n="p13.desc">A loja oficial de uma marca infantil de personagens, desenhada para os pais comprarem com segurança e as crianças se encantarem.</p>
+              </div>
+              <p class="prow__meta">Tray <span>2022</span></p>
+            </div>
+          </a>
+          <a href="projetos/loja-de-acessorios.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/loja-de-acessorios/capa.jpg" alt="Loja de relógios e acessórios em notebook, carrinho lateral e celular" data-i18n-alt="p14.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p14.title">E-commerce Loja de Acessórios</h3>
+                <p class="prow__desc" data-i18n="p14.desc">Um catálogo grande de relógios e acessórios de marcas renomadas, organizado para o cliente achar o modelo certo em poucos cliques.</p>
+              </div>
+              <p class="prow__meta">Tray <span>2022</span></p>
+            </div>
+          </a>
+          <a href="projetos/sex-shop.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/sex-shop/capa.jpg" alt="Loja de bem-estar íntimo em notebook e celular, em tons de coral e rosa" data-i18n-alt="p15.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p15.title">E-commerce Sex Shop</h3>
+                <p class="prow__desc" data-i18n="p15.desc">Uma loja de bem-estar íntimo fácil de usar, segura e discreta, pensada para a cliente comprar sem constrangimento.</p>
+              </div>
+              <p class="prow__meta">Tray <span>2022</span></p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="work work--page" id="midias">
+      <div class="container">
+        <header class="category__head reveal-up">
+          <span class="category__n">03</span>
+          <h2 class="category__title"><span data-i18n="cat3.title">Mídias Digitais</span> <em data-i18n="cat3.sub">campanhas e redes sociais</em></h2>
+          <span class="category__count" data-i18n="cat.count4">4 projetos</span>
+        </header>
+        <div class="prows">
+          <a href="projetos/acessorios-beleza.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/acessorios-beleza/capa.jpg" alt="Posts coloridos para uma loja de acessórios e produtos de beleza" data-i18n-alt="p22.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p22.title">Acessórios e Beleza · Redes sociais</h3>
+                <p class="prow__desc" data-i18n="p22.desc">Posts, ofertas e banners para uma loja de acessórios e produtos de beleza.</p>
+              </div>
+              <p class="prow__meta">Social media · Banners <span>2023</span></p>
+            </div>
+          </a>
+          <a href="projetos/materiais-construcao.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/construcao/capa.jpg" alt="Peças de campanha de ofertas para uma loja de materiais de construção" data-i18n-alt="p23.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p23.title">Materiais de Construção · Campanhas</h3>
+                <p class="prow__desc" data-i18n="p23.desc">Campanhas de ofertas para uma loja de materiais de construção, em formatos para feed, anúncios e stories.</p>
+              </div>
+              <p class="prow__meta">Social media · Ads <span>2022</span></p>
+            </div>
+          </a>
+          <a href="projetos/loja-autopecas.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/autopecas/capa.jpg" alt="Posts da campanha de Black Friday para uma loja de autopeças" data-i18n-alt="p24.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p24.title">Loja de Autopeças · Black Friday</h3>
+                <p class="prow__desc" data-i18n="p24.desc">Campanha de Black Friday para uma loja de autopeças: posts, carrossel de produtos e banners para o site.</p>
+              </div>
+              <p class="prow__meta">Social media · Black Friday <span>2022</span></p>
+            </div>
+          </a>
+          <a href="projetos/servicos-automotivos.html" class="prow reveal-up" data-cursor>
+            <span class="prow__media"><span class="mosaic__tile mosaic__tile--main"><img src="assets/img/servicos-automotivos/capa.jpg" alt="Posts para redes sociais de uma empresa de serviços automotivos" data-i18n-alt="p21.alt" loading="lazy"></span></span>
+            <div class="prow__head">
+              <div>
+                <h3 class="prow__title" data-i18n="p21.title">Serviços Automotivos · Redes sociais</h3>
+                <p class="prow__desc" data-i18n="p21.desc">Posts e stories para uma empresa de serviços automotivos: campanhas, datas e serviços do app.</p>
+              </div>
+              <p class="prow__meta">Social media · Freelance <span>2022</span></p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal-up"><span>✦</span> <span data-i18n="contact.eyebrow">Contato</span></p>
+        <h2 class="contact__title">
+          <span class="line"><span class="split" data-i18n="contact.t1">Vamos criar</span></span>
+          <span class="line"><em class="split" data-i18n="contact.t2">algo juntos?</em></span>
+        </h2>
+        <div class="contact__links">
+          <a href="mailto:antunessbrunaa@gmail.com" class="contact__mail magnetic">antunessbrunaa@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span class="year">2026</span> Bruna Antunes</p>
+      <p data-i18n="footer.made">Desenhado com cuidado no Brasil</p>
+      <a href="#" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/brand.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

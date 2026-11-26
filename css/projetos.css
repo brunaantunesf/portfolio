@@ -1,0 +1,50 @@
+/* =========================================================
+   Página Projetos: categorias + mosaico por projeto
+   (gerada por .claude/build-projetos.js)
+   ========================================================= */
+.cats--page { margin: var(--sp-card) 0 0; }
+.work--page { padding: var(--sp-block) 0 0; scroll-margin-top: 80px; }
+.work--page .category__head { margin-bottom: 0; }
+
+/* grade de 2 em 2 */
+.prows { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-wide) var(--sp-cols); padding-top: var(--sp-card); }
+.prow { display: flex; flex-direction: column; min-width: 0; }
+.prow__media { display: block; }
+.prow__media .mosaic__tile { aspect-ratio: 16 / 10; }
+.prow__head { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; padding-top: 16px; }
+.prow__title { margin: 0 0 4px; font-family: var(--font-display); font-weight: 600; font-size: clamp(22px, 2.2vw, 32px); letter-spacing: -0.025em; line-height: 1.15; transition: color .3s; }
+.prow:hover .prow__title { color: var(--accent); }
+.prow__desc { margin: 0; color: var(--muted); font-size: 16px; max-width: 60ch; }
+.prow__meta { margin: 4px 0 0; flex-shrink: 0; color: var(--muted); font-size: 14px; text-align: right; }
+.prow__meta span { display: block; font-family: var(--font-display); font-weight: 600; color: var(--text); font-size: 15px; }
+
+/* mosaico: a = 60/40 · b = 40/60 · c = uma imagem larga */
+.mosaic { display: grid; gap: var(--sp-grid); }
+.mosaic--a { grid-template-columns: 1.5fr 1fr; }
+.mosaic--b { grid-template-columns: 1fr 1.5fr; }
+.mosaic--b .mosaic__tile--main { order: 2; }
+.mosaic--c { grid-template-columns: 1fr; }
+.mosaic__tile { position: relative; display: block; overflow: hidden; border-radius: 16px; background: var(--tile, var(--card)); aspect-ratio: 4 / 3; }
+.mosaic--c .mosaic__tile { aspect-ratio: 16 / 7; }
+.mosaic--a .mosaic__tile--main, .mosaic--b .mosaic__tile--main { aspect-ratio: auto; }
+.mosaic__tile > img { width: 100%; height: 100%; object-fit: cover; object-position: top center; transition: transform 1.1s var(--ease); }
+.prow:hover .mosaic__tile > img { transform: scale(1.04); }
+
+/* duas telas de celular sobre cor */
+.mosaic__tile--phones { display: flex; align-items: center; justify-content: center; gap: 6%; padding: 6% 8% 0; }
+.mosaic__phone { display: block; width: 38%; align-self: flex-end; border-radius: 22px 22px 0 0; overflow: hidden; border: 6px solid #0b0c10; border-bottom: 0; box-shadow: 0 24px 50px -20px rgba(0,0,0,.6); transition: transform 1s var(--ease); }
+.mosaic__phone:nth-child(2) { transform: translateY(10%); }
+.mosaic__phone img { width: 100%; aspect-ratio: 390 / 700; object-fit: cover; object-position: top; }
+.prow:hover .mosaic__phone:first-child { transform: translateY(-4%); }
+.prow:hover .mosaic__phone:nth-child(2) { transform: translateY(4%); }
+
+@media (max-width: 760px) {
+  .prows { grid-template-columns: 1fr; }
+  .prow__head { flex-direction: column; gap: 8px; }
+  .prow__meta { text-align: left; margin: 0; }
+  .prow__meta span { display: inline; margin-left: 8px; }
+  .mosaic--a, .mosaic--b { grid-template-columns: 1fr; }
+  .mosaic--b .mosaic__tile--main { order: 0; }
+  .mosaic__tile, .mosaic--a .mosaic__tile--main, .mosaic--b .mosaic__tile--main { aspect-ratio: 16 / 10; }
+  .mosaic--c .mosaic__tile { aspect-ratio: 16 / 10; }
+}

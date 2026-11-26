@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E-commerce Moda Feminina | Bruna Antunes</title>
+  <meta name="description" content="Projeto: e-commerce de roupas básicas femininas na Tray, com Shop by Color, descontos progressivos e características em ícones, por Bruna Antunes.">
+  <meta property="og:title" content="E-commerce Moda Feminina | Bruna Antunes">
+  <meta property="og:description" content="Uma loja de roupas básicas para a mulher que não tem tempo a perder: escolher pela cor, comprar mais de uma peça e pronto.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') d.setAttribute('lang', 'en');
+      d.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Jost:wght@200&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/case.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name">Moda Feminina</span>
+    <span class="loader__count">0</span>
+  </div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-i18n="cursor.view">Ver projeto</span></div>
+
+  <header class="header">
+    <a href="../index.html" class="logo" aria-label="Bruna Antunes — início">
+      <span class="brand-sign" data-brand-sign="header"></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html" class="nav__link" data-i18n="nav.home">Home</a>
+      <a href="../projetos.html" class="nav__link" data-i18n="nav.work">Projetos</a>
+      <a href="../index.html#sobre" class="nav__link" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" class="nav__link" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro" data-i18n-aria="theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="../index.html" data-i18n="nav.home">Home</a>
+    <a href="../projetos.html" data-i18n="nav.work">Projetos</a>
+    <a href="../index.html#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#contato" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main id="conteudo">
+    <!-- ============ CAPA ============ -->
+    <section class="hero hero--case">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <a href="../projetos.html#ecommerce" class="back reveal-up">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span class="pt">Todos os projetos</span><span class="en">All projects</span>
+        </a>
+        <p class="eyebrow reveal-up">Web &amp; E-commerce</p>
+        <h1 class="hero__title case__title" aria-label="Moda Feminina">
+          <span class="line"><span class="split">Moda</span></span>
+          <span class="line"><span class="split">Feminina</span></span>
+        </h1>
+        <p class="case__subtitle reveal-up">
+          <span class="pt">Uma loja de roupas básicas para a mulher que não tem tempo a perder: escolher pela cor, comprar mais de uma peça e pronto.</span>
+          <span class="en">A basics clothing store for women with no time to waste: pick by colour, buy more than one piece, done.</span>
+        </p>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="case__cover media-reveal">
+        <img src="../assets/img/moda-feminina/capa.jpg" alt="Loja de moda feminina em notebook e celular, com as cores da coleção">
+      </figure>
+    </div>
+
+    <!-- ============ VISÃO GERAL ============ -->
+    <section class="case-section" id="visao-geral">
+      <div class="container case-grid">
+        <dl class="meta">
+          <div class="meta__item reveal-up"><dt><span class="pt">Cliente</span><span class="en">Client</span></dt>
+            <dd><span class="pt">Marca de roupas básicas femininas com loja física · Agência</span><span class="en">Women's basics brand with a physical store · Agency</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Prazo e plataforma</span><span class="en">Timeline and platform</span></dt><dd><span class="pt">5 dias · 2022 · Tray</span><span class="en">5 days · 2022 · Tray</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Meu papel</span><span class="en">My role</span></dt><dd><span class="pt">Pesquisa, layout completo e artes dos banners</span><span class="en">Research, complete layout and banner artwork</span></dd></div>
+        </dl>
+
+        <div class="case-body">
+          <p class="lead-text reveal-up">
+            <span class="pt">A marca vendia em loja física e estava chegando à internet. Fiz uma pesquisa de público e concorrência e desenhei uma loja limpa e elegante, que transforma em interface as estratégias comerciais da marca, como a compra por cor e os descontos progressivos.</span>
+            <span class="en">The brand sold in a physical store and was coming online. I researched the audience and competitors and designed a clean, elegant store that turns the brand's sales strategies, like shopping by colour and progressive discounts, into interface.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 PROBLEMA ============ -->
+    <section class="case-section" id="problema">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>01</span> <span class="pt">O problema</span><span class="en">The problem</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Básico se compra <em>pela cor</em></span><span class="en">Basics are bought <em>by colour</em></span></h2>
+        </header>
+        <div class="case-grid">
+          <div></div>
+          <div class="case-body">
+            <p class="reveal-up"><span class="pt">A cliente de básicos geralmente já sabe o modelo que quer, escolhe pela cor e costuma levar mais de uma peça. O público, mulheres de 26 a 38 anos com rotina ocupada, quer acertar rápido. Uma loja cheia de editoriais e caminhos longos faz essa cliente perder tempo.</span>
+              <span class="en">Basics shoppers usually already know the style they want, choose by colour and often buy more than one piece. The audience, busy women aged 26 to 38, wants to get it right fast. A store full of editorials and long paths wastes their time.</span></p>
+          </div>
+        </div>
+
+        <blockquote class="challenge reveal-up">
+          <p class="challenge__label"><span class="pt">Desafio de design</span><span class="en">Design challenge</span></p>
+          <p class="challenge__text"><span class="pt">Como fazer uma mulher ocupada comprar seus básicos em poucos cliques, com a mesma confiança de quem experimenta na loja?</span>
+            <span class="en">How might a busy woman buy her basics in a few clicks, with the same confidence as trying them on in store?</span></p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ 02 SOLUÇÃO ============ -->
+    <section class="case-section" id="solucao">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>02</span> <span class="pt">A solução</span><span class="en">The solution</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Estratégia comercial <em>também é UX</em></span><span class="en">Sales strategy <em>is UX too</em></span></h2>
+        </header>
+
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/moda-feminina/desktop-cores.jpg" alt="Faixa Shop by Color com bolinhas das cores da coleção" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong>Shop by Color</strong><span class="pt">Bolinhas com as cores da coleção logo abaixo do topo. A estratégia veio da marca; meu papel foi transformá-la em um atalho visual: a cliente toca na cor e vê todas as peças daquele tom.</span><span class="en">Swatches of the collection's colours right below the header. The strategy came from the brand; my role was turning it into a visual shortcut: tap a colour and see every piece in that shade.</span></li>
+          </ul>
+        </div>
+
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/moda-feminina/desktop-descontos.jpg" alt="Banner de descontos progressivos de 20%, 25% e 30%" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Descontos progressivos</span><span class="en">Progressive discounts</span></strong><span class="pt">Um banner deixa claro, logo na home, que levar mais peças sai mais barato (20%, 25% e 30%). Criei a arte e o lugar dele na página.</span><span class="en">A banner makes it clear, right on the home page, that buying more costs less (20%, 25% and 30%). I created the artwork and its place on the page.</span></li>
+          </ul>
+        </div>
+
+        <div class="ux-block">
+          <div class="stack-shots">
+            <figure class="shot media-reveal"><img src="../assets/img/moda-feminina/produto-topo.jpg" alt="Página de produto com galeria, cores em miniatura, tamanhos, Comprar e descontos por quantidade" loading="lazy"></figure>
+            <figure class="shot media-reveal"><img src="../assets/img/moda-feminina/produto-caracteristicas.jpg" alt="Características da peça em ícones: modelagem, manga, tecido, composição, gola e diferencial" loading="lazy"></figure>
+          </div>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Cores em miniatura</span><span class="en">Colour thumbnails</span></strong><span class="pt">Cada cor da peça aparece em foto, para a cliente ver o tom real antes de escolher.</span><span class="en">Each colour appears as a photo, so customers see the real shade before choosing.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Características em ícones</span><span class="en">Features as icons</span></strong><span class="pt">Tecido, caimento e outros detalhes rápidos de ler. Como a cliente não pode tocar na peça, essas informações substituem o provador.</span><span class="en">Fabric, fit and other details that are quick to read. Since customers can't touch the piece, this information replaces the fitting room.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 VISUAL E MOBILE ============ -->
+    <section class="case-section case-section--tint" id="visual">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>03</span> <span class="pt">Visual e mobile</span><span class="en">Visuals and mobile</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">As peças <em>dão cor</em> à loja</span><span class="en">The clothes <em>colour</em> the store</span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Simplicidade e elegância, como as próprias roupas: preto e branco da marca, fotos em fundo neutro e muito espaço em branco. No celular, principal canal dessa cliente, o Shop by Color vira um carrossel e as vitrines rolam para o lado.</span>
+            <span class="en">Simplicity and elegance, like the clothes themselves: the brand's black and white, photos on neutral backgrounds and plenty of white space. On mobile, this customer's main channel, Shop by Color becomes a carousel and showcases scroll sideways.</span></p>
+        </header>
+
+        <!-- Cores medidas nas telas do layout -->
+        <div class="mini-palette mini-palette--4 reveal-up" aria-label="Paleta">
+          <span style="--sw:#030504"><b>#030504</b><i class="pt">Preto · rodapé e títulos</i><i class="en">Black · footer and headings</i></span>
+          <span style="--sw:#f4f4f4" class="mini-palette__light"><b>#F4F4F4</b><i class="pt">Cinza-claro · fundos</i><i class="en">Light grey · backgrounds</i></span>
+          <span style="--sw:#00a441"><b>#00A441</b><i class="pt">Verde · Comprar</i><i class="en">Green · Buy</i></span>
+          <span style="--sw:#bc4b83"><b>#BC4B83</b><i class="pt">Rosa · Compre junto</i><i class="en">Pink · Buy together</i></span>
+        </div>
+
+        <div class="phone-solo">
+          <div class="device device--lg phone-scroll media-reveal">
+            <div class="phone-scroll__screen" data-scroll-shot><img src="../assets/img/moda-feminina/mobile-pagina.jpg" alt="Home completa da loja no celular" loading="lazy"></div>
+          </div>
+          <p class="strip-hint phone-solo__hint"><span class="pt">Role para ver a home mobile inteira passando na tela</span><span class="en">Scroll to watch the full mobile home move across the screen</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 RESULTADO ============ -->
+    <section class="case-section" id="resultados">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>04</span> <span class="pt">Resultado</span><span class="en">Result</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Da loja física <em>para a internet</em></span><span class="en">From the physical store <em>to the web</em></span></h2>
+        </header>
+
+        <div class="case-grid">
+          <div class="big-stats">
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="5">0</span><p><span class="pt">dias de design, publicado na Tray</span><span class="en">days of design, launched on Tray</span></p></div>
+          </div>
+          <div class="case-body">
+            <p class="lead-text reveal-up"><span class="pt">Um e-commerce que traduz em interface o jeito como as clientes compram básicos: pela cor e em quantidade.</span>
+              <span class="en">An e-commerce that turns how customers buy basics, by colour and in quantity, into interface.</span></p>
+            <p class="insight reveal-up"><span class="pt">Cada tipo de produto tem seu jeito de ser comprado.</span><span class="en">Every type of product has its own way of being bought.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMO PROJETO + CONTATO ============ -->
+    <a href="marca-infantil.html" class="next-project" data-cursor>
+      <div class="container">
+        <p class="eyebrow"><span class="pt">Próximo projeto</span><span class="en">Next project</span></p>
+        <p class="next-project__title">Marca Infantil
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+      </div>
+    </a>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="contact.eyebrow">Contato</p>
+        <h2 class="contact__title">
+          <span class="line"><span class="split" data-i18n="contact.t1">Vamos criar</span></span>
+          <span class="line"><em class="split" data-i18n="contact.t2">algo juntos?</em></span>
+        </h2>
+        <div class="contact__links">
+          <a href="mailto:antunessbrunaa@gmail.com" class="contact__mail magnetic">antunessbrunaa@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span class="year">2026</span> Bruna Antunes</p>
+      <p data-i18n="footer.made">Desenhado com cuidado no Brasil</p>
+      <a href="#" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../js/brand.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

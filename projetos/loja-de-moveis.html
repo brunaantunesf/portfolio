@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Redesign Loja de Móveis | Bruna Antunes</title>
+  <meta name="description" content="Projeto: redesign do e-commerce de uma loja de móveis na Tray. Navegação por categorias, variações de cor por foto e layout responsivo, por Bruna Antunes.">
+  <meta property="og:title" content="Redesign Loja de Móveis | Bruna Antunes">
+  <meta property="og:description" content="De um catálogo simples a uma loja moderna, que mostra os produtos, informa e funciona no celular.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') d.setAttribute('lang', 'en');
+      d.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Montserrat:wght@400;600&family=Jost:wght@200&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/case.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name">Loja de Móveis</span>
+    <span class="loader__count">0</span>
+  </div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-i18n="cursor.view">Ver projeto</span></div>
+
+  <header class="header">
+    <a href="../index.html" class="logo" aria-label="Bruna Antunes — início">
+      <span class="brand-sign" data-brand-sign="header"></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html" class="nav__link" data-i18n="nav.home">Home</a>
+      <a href="../projetos.html" class="nav__link" data-i18n="nav.work">Projetos</a>
+      <a href="../index.html#sobre" class="nav__link" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" class="nav__link" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro" data-i18n-aria="theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="../index.html" data-i18n="nav.home">Home</a>
+    <a href="../projetos.html" data-i18n="nav.work">Projetos</a>
+    <a href="../index.html#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#contato" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main id="conteudo">
+    <!-- ============ CAPA ============ -->
+    <section class="hero hero--case">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <a href="../projetos.html#ecommerce" class="back reveal-up">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span class="pt">Todos os projetos</span><span class="en">All projects</span>
+        </a>
+        <p class="eyebrow reveal-up">Web &amp; E-commerce · Redesign</p>
+        <h1 class="hero__title case__title" aria-label="Loja de Móveis">
+          <span class="line"><span class="split">Loja de</span></span>
+          <span class="line"><span class="split">Móveis</span></span>
+        </h1>
+        <p class="case__subtitle reveal-up">
+          <span class="pt">De um catálogo simples a uma loja moderna, que mostra os produtos, informa e funciona no celular.</span>
+          <span class="en">From a simple catalogue to a modern store that showcases products, informs and works on mobile.</span>
+        </p>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="case__cover media-reveal">
+        <img src="../assets/img/loja-de-moveis/capa.jpg" alt="Novo layout da loja de móveis em notebook, página de produto e celular">
+      </figure>
+    </div>
+
+    <!-- ============ VISÃO GERAL ============ -->
+    <section class="case-section" id="visao-geral">
+      <div class="container case-grid">
+        <dl class="meta">
+          <div class="meta__item reveal-up"><dt><span class="pt">Cliente</span><span class="en">Client</span></dt>
+            <dd><span class="pt">Loja de móveis e decoração · Agência</span><span class="en">Furniture and decor store · Agency</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Prazo e plataforma</span><span class="en">Timeline and platform</span></dt><dd><span class="pt">5 dias · 2022 · Tray</span><span class="en">5 days · 2022 · Tray</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Meu papel</span><span class="en">My role</span></dt><dd><span class="pt">Designer UX/UI do novo layout</span><span class="en">UX/UI Designer for the new layout</span></dd></div>
+        </dl>
+
+        <div class="case-body">
+          <p class="lead-text reveal-up">
+            <span class="pt">A loja já vendia online, mas o site era só um menu e um catálogo: difícil de usar no celular, com pouca informação e produtos difíceis de encontrar. Isso gerava devoluções e reclamações. Em cinco dias, redesenhei a loja para ser moderna, fácil de navegar e completa nas informações de cada produto.</span>
+            <span class="en">The store already sold online, but the site was just a menu and a catalogue: hard to use on mobile, with little information and hard-to-find products. That led to returns and complaints. In five days, I redesigned the store to be modern, easy to browse and complete in its product information.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 ANTES E DEPOIS ============ -->
+    <section class="case-section" id="problema">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>01</span> <span class="pt">O problema</span><span class="en">The problem</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Reclamações e devoluções <em>apontavam o caminho</em></span><span class="en">Complaints and returns <em>pointed the way</em></span></h2>
+        </header>
+
+        <div class="before-after">
+          <div class="before-after__row reveal-up">
+            <p class="before-after__old"><span class="pt">Só menu e catálogo: difícil encontrar o produto certo</span><span class="en">Just a menu and catalogue: hard to find the right product</span></p>
+            <p class="before-after__new"><span class="pt">Mosaico "Compre por categoria" com fotos e busca em destaque</span><span class="en">A photo "Shop by category" mosaic and prominent search</span></p>
+          </div>
+          <div class="before-after__row reveal-up">
+            <p class="before-after__old"><span class="pt">Pouca informação: a cliente comprava sem saber cor ou medidas, e devolvia</span><span class="en">Little information: customers bought without knowing colour or size, and returned it</span></p>
+            <p class="before-after__new"><span class="pt">Página de produto completa, com variações por foto e descrição detalhada</span><span class="en">A complete product page with photo variations and detailed description</span></p>
+          </div>
+          <div class="before-after__row reveal-up">
+            <p class="before-after__old"><span class="pt">Ruim no celular e com visual datado</span><span class="en">Poor on mobile, with a dated look</span></p>
+            <p class="before-after__new"><span class="pt">Layout responsivo e identidade moderna, com fotos de ambientes</span><span class="en">Responsive layout and a modern identity with room photos</span></p>
+          </div>
+        </div>
+
+        <blockquote class="challenge reveal-up">
+          <p class="challenge__label"><span class="pt">Desafio de design</span><span class="en">Design challenge</span></p>
+          <p class="challenge__text"><span class="pt">Como transformar um catálogo simples em uma loja que informa bem, para que a cliente compre certo na primeira vez?</span>
+            <span class="en">How might we turn a simple catalogue into a store that informs well, so customers buy right the first time?</span></p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ 02 SOLUÇÃO ============ -->
+    <section class="case-section" id="solucao">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>02</span> <span class="pt">A solução</span><span class="en">The solution</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Redesign é <em>repensar</em>, não só repintar</span><span class="en">Redesign means <em>rethinking</em>, not just repainting</span></h2>
+        </header>
+
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/loja-de-moveis/desktop-categorias.jpg" alt="Mosaico Compre por categoria com fotos de ambientes e blocos de oferta" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Mosaico de categorias</span><span class="en">Category mosaic</span></strong><span class="pt">No lugar do menu simples, fotos de ambientes levam direto a sofás, mesas, racks, iluminação e mais. A cliente reconhece a categoria pela imagem, sem ler.</span><span class="en">Instead of a simple menu, room photos lead straight to sofas, tables, TV units, lighting and more. Customers recognise the category by the image, without reading.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Ofertas no meio do mosaico</span><span class="en">Deals inside the mosaic</span></strong><span class="pt">Lançamentos e 50% off chamam atenção sem precisar de mais um banner.</span><span class="en">Launches and 50% off grab attention without another banner.</span></li>
+          </ul>
+        </div>
+
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/loja-de-moveis/produto.jpg" alt="Página de produto com variações de cor por foto, preço, Comprar e frete" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Variações de cor por foto</span><span class="en">Colour variations by photo</span></strong><span class="pt">Em vez de nomes de cor, a cliente vê o móvel em cada acabamento e sabe exatamente o que vai receber. Ataca direto o problema das devoluções.</span><span class="en">Instead of colour names, customers see the piece in each finish and know exactly what they'll get. It tackles returns head-on.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Preço, Comprar e frete claros</span><span class="en">Clear price, Buy and shipping</span></strong><span class="pt">Preço de, preço por, parcela e Pix em destaque, botão verde e frete logo abaixo, além do Compre junto.</span><span class="en">Original and sale price, instalments and Pix highlighted, a green button with shipping right below, plus Buy together.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 VISUAL E MOBILE ============ -->
+    <section class="case-section case-section--tint" id="visual">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>03</span> <span class="pt">Visual e mobile</span><span class="en">Visuals and mobile</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Uma loja que <em>inspira</em>, em qualquer tela</span><span class="en">A store that <em>inspires</em>, on any screen</span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Paleta terrosa, que lembra madeira, tecido e plantas, com tipografia Montserrat. No celular, o maior problema do site antigo, o mosaico vira duas colunas e as vitrines deslizam para o lado.</span>
+            <span class="en">An earthy palette evoking wood, fabric and plants, with Montserrat typography. On mobile, the old site's biggest problem, the mosaic becomes two columns and showcases swipe sideways.</span></p>
+        </header>
+
+        <!-- Cores medidas nas telas do layout -->
+        <div class="mini-palette reveal-up" aria-label="Paleta">
+          <span style="--sw:#b44c34"><b>#B44C34</b><i class="pt">Terracota</i><i class="en">Terracotta</i></span>
+          <span style="--sw:#ae8d66"><b>#AE8D66</b><i class="pt">Caramelo</i><i class="en">Caramel</i></span>
+          <span style="--sw:#ecccb5"><b>#ECCCB5</b><i class="pt">Pêssego</i><i class="en">Peach</i></span>
+          <span style="--sw:#4b708a"><b>#4B708A</b><i class="pt">Azul-acinzentado</i><i class="en">Slate blue</i></span>
+          <span style="--sw:#50ac44"><b>#50AC44</b><i class="pt">Verde · Comprar</i><i class="en">Green · Buy</i></span>
+        </div>
+      </div>
+
+      <div class="mobile-strip mobile-strip--tint" tabindex="0" aria-label="Telas mobile">
+        <figure class="device media-reveal"><img src="../assets/img/loja-de-moveis/mobile-home.jpg" alt="Home no celular" loading="lazy"><figcaption>Home</figcaption></figure>
+        <figure class="device media-reveal"><img src="../assets/img/loja-de-moveis/mobile-categorias.jpg" alt="Mosaico de categorias em duas colunas no celular" loading="lazy"><figcaption><span class="pt">Categorias</span><span class="en">Categories</span></figcaption></figure>
+        <figure class="device media-reveal"><img src="../assets/img/loja-de-moveis/mobile-novidades.jpg" alt="Vitrine de novidades no celular" loading="lazy"><figcaption><span class="pt">Novidades</span><span class="en">New arrivals</span></figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ============ 04 RESULTADO ============ -->
+    <section class="case-section" id="resultados">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>04</span> <span class="pt">Resultado</span><span class="en">Result</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Do catálogo simples <em>a uma loja moderna</em></span><span class="en">From a simple catalogue <em>to a modern store</em></span></h2>
+        </header>
+
+        <div class="case-grid">
+          <div class="big-stats">
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="5">0</span><p><span class="pt">dias de redesign, publicado na Tray</span><span class="en">days of redesign, launched on Tray</span></p></div>
+          </div>
+          <div class="case-body">
+            <p class="lead-text reveal-up"><span class="pt">O novo site recebeu elogios dos clientes pela melhora visual, e a nova estrutura passou a atacar as causas das reclamações: navegação difícil, falta de informação e experiência ruim no celular.</span>
+              <span class="en">The new site was praised by customers for its visual upgrade, and the new structure began tackling the causes of complaints: hard navigation, missing information and a poor mobile experience.</span></p>
+            <p class="insight reveal-up"><span class="pt">Mostrar cada acabamento em foto vale mais que qualquer texto explicando a cor.</span><span class="en">Showing each finish in a photo is worth more than any text describing the colour.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMO PROJETO + CONTATO ============ -->
+    <a href="produtos-naturais.html" class="next-project" data-cursor>
+      <div class="container">
+        <p class="eyebrow"><span class="pt">Próximo projeto</span><span class="en">Next project</span></p>
+        <p class="next-project__title">Produtos Naturais
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+      </div>
+    </a>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="contact.eyebrow">Contato</p>
+        <h2 class="contact__title">
+          <span class="line"><span class="split" data-i18n="contact.t1">Vamos criar</span></span>
+          <span class="line"><em class="split" data-i18n="contact.t2">algo juntos?</em></span>
+        </h2>
+        <div class="contact__links">
+          <a href="mailto:antunessbrunaa@gmail.com" class="contact__mail magnetic">antunessbrunaa@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span class="year">2026</span> Bruna Antunes</p>
+      <p data-i18n="footer.made">Desenhado com cuidado no Brasil</p>
+      <a href="#" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../js/brand.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

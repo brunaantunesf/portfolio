@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loja de Autopeças | Bruna Antunes</title>
+  <meta name="description" content="Projeto de mídias digitais: campanha de Black Friday para uma loja de autopeças, por Bruna Antunes.">
+  <meta property="og:title" content="Loja de Autopeças | Bruna Antunes">
+  <meta property="og:description" content="Campanha de Black Friday para uma loja de autopeças.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') d.setAttribute('lang', 'en');
+      d.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Open+Sans:wght@400;600;700&family=Jost:wght@200&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/case.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name">Loja de Autopeças</span>
+    <span class="loader__count">0</span>
+  </div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-i18n="cursor.view">Ver projeto</span></div>
+
+  <header class="header">
+    <a href="../index.html" class="logo" aria-label="Bruna Antunes — início">
+      <span class="brand-sign" data-brand-sign="header"></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html" class="nav__link" data-i18n="nav.home">Home</a>
+      <a href="../projetos.html" class="nav__link" data-i18n="nav.work">Projetos</a>
+      <a href="../index.html#sobre" class="nav__link" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" class="nav__link" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro" data-i18n-aria="theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="../index.html" data-i18n="nav.home">Home</a>
+    <a href="../projetos.html" data-i18n="nav.work">Projetos</a>
+    <a href="../index.html#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#contato" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main id="conteudo">
+    <!-- ============ CAPA ============ -->
+    <section class="hero hero--case">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <a href="../projetos.html#midias" class="back reveal-up">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span class="pt">Todos os projetos</span><span class="en">All projects</span>
+        </a>
+        <p class="eyebrow reveal-up"><span class="pt">Mídias Digitais · Campanha de Black Friday</span><span class="en">Digital Media · Black Friday campaign</span></p>
+        <h1 class="hero__title case__title" aria-label="Loja de Autopeças">
+          <span class="line"><span class="split">Loja de</span></span>
+          <span class="line"><span class="split">Autopeças</span></span>
+        </h1>
+        <p class="case__subtitle reveal-up">
+          <span class="pt">Campanha de Black Friday para uma loja de autopeças, com posts, carrossel de produtos e banners para o site.</span>
+          <span class="en">Black Friday campaign for an auto parts store, with posts, a product carousel and website banners.</span>
+        </p>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="case__cover case__cover--auto media-reveal">
+        <img src="../assets/img/autopecas/capa.jpg" alt="Três posts da campanha de Black Friday sobre fundo vermelho escuro" width="1440" height="1024">
+      </figure>
+    </div>
+
+    <!-- ============ SOBRE O PROJETO ============ -->
+    <section class="case-section" id="visao-geral">
+      <div class="container case-grid">
+        <dl class="meta">
+          <div class="meta__item reveal-up"><dt><span class="pt">Cliente</span><span class="en">Client</span></dt>
+            <dd><span class="pt">Loja de autopeças</span><span class="en">Auto parts store</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Ano</span><span class="en">Year</span></dt><dd>2022</dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Entregas</span><span class="en">Deliverables</span></dt>
+            <dd><span class="pt">Posts, carrossel e banners para o site</span><span class="en">Posts, carousel and website banners</span></dd></div>
+        </dl>
+
+        <div class="case-body">
+          <p class="lead-text reveal-up">
+            <span class="pt">A loja vende peças para manutenção de carros, como óleo, freios, correias e velas. Para a Black Friday, criei uma campanha com selo próprio, em preto e vermelho com efeito neon, que reuniu ofertas de produtos, cupom de primeira compra, frete grátis, dicas de manutenção e a contagem para os últimos dias.</span>
+            <span class="en">The store sells car maintenance parts such as oil, brakes, belts and spark plugs. For Black Friday I created a campaign with its own seal, in black and red with a neon effect, covering product offers, a first-purchase coupon, free shipping, maintenance tips and the countdown to the last days.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ARTES ============ -->
+    <section class="case-section" id="artes">
+      <div class="container">
+        <h3 class="screen-group reveal-up"><span>A</span> <span class="pt">Banners para o site</span><span class="en">Website banners</span></h3>
+        <div class="banner-grid">
+          <figure class="reveal-up"><img src="../assets/img/autopecas/banner-1.webp" alt="Banner Pode comemorar, começou a Black Friday" width="1440" height="546" loading="lazy"></figure>
+          <figure class="reveal-up"><img src="../assets/img/autopecas/banner-2.webp" alt="Banner de manutenção preventiva para as festas de fim de ano" width="1440" height="546" loading="lazy"></figure>
+        </div>
+
+        <h3 class="screen-group reveal-up"><span>B</span> <span class="pt">Carrossel de produtos</span><span class="en">Product carousel</span></h3>
+        <div class="art-grid">
+          <figure class="reveal-up"><img src="../assets/img/autopecas/carrossel-1.webp" alt="Capa do carrossel: principais peças para a manutenção preventiva" width="710" height="710" loading="lazy"></figure>
+          <figure class="reveal-up"><img src="../assets/img/autopecas/carrossel-2.webp" alt="Correia dentada a partir de R$ 31,50" width="710" height="710" loading="lazy"></figure>
+          <figure class="reveal-up"><img src="../assets/img/autopecas/carrossel-3.webp" alt="Pastilhas de freio a partir de R$ 34,50" width="710" height="710" loading="lazy"></figure>
+          <figure class="reveal-up"><img src="../assets/img/autopecas/carrossel-4.webp" alt="Velas a partir de R$ 64,00" width="710" height="710" loading="lazy"></figure>
+        </div>
+
+        <h3 class="screen-group reveal-up"><span>C</span> <span class="pt">Posts da campanha</span><span class="en">Campaign posts</span></h3>
+        <div class="art-grid">
+          <figure class="reveal-up"><img src="../assets/img/autopecas/post-01.webp" alt="Post de abertura da Black Friday com até 15% de desconto" width="712" height="712" loading="lazy"></figure>
+          <figure class="reveal-up"><img src="../assets/img/autopecas/post-02.webp" alt="Post de descontos em óleo de motor" width="713" height="713" loading="lazy"></figure>
+          <figure class="reveal-up"><img src="../assets/img/autopecas/post-03.webp" alt="Post de cupom de primeira compra com 10% off" width="712" height="712" loading="lazy"></figure>
+          <figure class="reveal-up"><img src="../assets/img/autopecas/post-04.webp" alt="Post 3 dicas para uma manutenção preventiva eficiente" width="712" height="712" loading="lazy"></figure>
+          <figure class="reveal-up"><img src="../assets/img/autopecas/post-05.webp" alt="Post Preço baixo e entrega rápida" width="713" height="713" loading="lazy"></figure>
+          <figure class="reveal-up"><img src="../assets/img/autopecas/post-06.webp" alt="Post de frete grátis" width="712" height="712" loading="lazy"></figure>
+          <figure class="reveal-up"><img src="../assets/img/autopecas/post-07.webp" alt="Post É hoje, Black Friday com até 15% off" width="712" height="712" loading="lazy"></figure>
+          <figure class="reveal-up"><img src="../assets/img/autopecas/post-08.webp" alt="Post Corre, últimos dias de Black Friday" width="712" height="712" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMO PROJETO + CONTATO ============ -->
+    <a href="poupi.html" class="next-project" data-cursor>
+      <div class="container">
+        <p class="eyebrow"><span class="pt">Próximo projeto</span><span class="en">Next project</span></p>
+        <p class="next-project__title">Poupí
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+      </div>
+    </a>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="contact.eyebrow">Contato</p>
+        <h2 class="contact__title">
+          <span class="line"><span class="split" data-i18n="contact.t1">Vamos criar</span></span>
+          <span class="line"><em class="split" data-i18n="contact.t2">algo juntos?</em></span>
+        </h2>
+        <div class="contact__links">
+          <a href="mailto:antunessbrunaa@gmail.com" class="contact__mail magnetic">antunessbrunaa@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span class="year">2026</span> Bruna Antunes</p>
+      <p data-i18n="footer.made">Desenhado com cuidado no Brasil</p>
+      <a href="#" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../js/brand.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

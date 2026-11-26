@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Móveis e Decoração | Bruna Antunes</title>
+  <meta name="description" content="Projeto: e-commerce de móveis e decoração na Tray para uma loja de móveis e decoração. Público, jornada de compra, decisões de UX e interface por Bruna Antunes.">
+  <meta property="og:title" content="Móveis e Decoração | Bruna Antunes">
+  <meta property="og:description" content="A primeira loja online de uma marca de móveis, desenhada para tirar as dúvidas de quem compra sem ver o produto de perto.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') d.setAttribute('lang', 'en');
+      d.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Jost:wght@200&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/case.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name">Móveis e Decoração</span>
+    <span class="loader__count">0</span>
+  </div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-i18n="cursor.view">Ver projeto</span></div>
+
+  <header class="header">
+    <a href="../index.html" class="logo" aria-label="Bruna Antunes — início">
+      <span class="brand-sign" data-brand-sign="header"></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html" class="nav__link" data-i18n="nav.home">Home</a>
+      <a href="../projetos.html" class="nav__link" data-i18n="nav.work">Projetos</a>
+      <a href="../index.html#sobre" class="nav__link" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" class="nav__link" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro" data-i18n-aria="theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="../index.html" data-i18n="nav.home">Home</a>
+    <a href="../projetos.html" data-i18n="nav.work">Projetos</a>
+    <a href="../index.html#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#contato" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main id="conteudo">
+    <!-- ============ CAPA ============ -->
+    <section class="hero hero--case">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <a href="../projetos.html#ecommerce" class="back reveal-up">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span class="pt">Todos os projetos</span><span class="en">All projects</span>
+        </a>
+        <p class="eyebrow reveal-up">Web &amp; E-commerce</p>
+        <h1 class="hero__title case__title" aria-label="Móveis e Decoração">
+          <span class="line"><span class="split">Móveis e</span></span>
+          <span class="line"><span class="split">Decoração</span></span>
+        </h1>
+        <p class="case__subtitle reveal-up">
+          <span class="pt">A primeira loja online de uma marca de móveis, desenhada para tirar as dúvidas de quem compra sem ver o produto de perto.</span>
+          <span class="en">The first online store of a furniture brand, designed to answer the doubts of people buying without seeing the product up close.</span>
+        </p>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="case__cover media-reveal">
+        <img src="../assets/img/moveis-decoracao/capa.jpg" alt="Loja virtual de móveis e decoração em notebook e celular">
+      </figure>
+    </div>
+
+    <!-- ============ VISÃO GERAL ============ -->
+    <section class="case-section" id="visao-geral">
+      <div class="container case-grid">
+        <dl class="meta">
+          <div class="meta__item reveal-up"><dt><span class="pt">Cliente</span><span class="en">Client</span></dt>
+            <dd><span class="pt">Loja de móveis e decoração (nome preservado)</span><span class="en">Furniture and home decor store (name withheld)</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Empresa</span><span class="en">Company</span></dt><dd><span class="pt">Agência</span><span class="en">Agency</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Prazo</span><span class="en">Timeline</span></dt><dd><span class="pt">1 semana · 2022</span><span class="en">1 week · 2022</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Plataforma</span><span class="en">Platform</span></dt>
+            <dd><span class="pt">Tray (e-commerce responsivo, desktop e mobile)</span><span class="en">Tray (responsive e-commerce, desktop and mobile)</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Ferramentas</span><span class="en">Tools</span></dt><dd>Adobe XD, Photoshop, Illustrator</dd></div>
+          <div class="meta__item reveal-up"><dt>Status</dt><dd><span class="status-dot"></span><span class="pt">Publicado</span><span class="en">Live</span></dd></div>
+        </dl>
+
+        <div class="case-body">
+          <p class="lead-text reveal-up">
+            <span class="pt">A marca vendia móveis sem ter loja online. Em uma semana, desenhei o e-commerce completo (home, categoria e página de produto) com foco em resolver as duas maiores barreiras de quem compra móveis pela internet: o preço e o frete.</span>
+            <span class="en">The brand sold furniture without an online store. In one week, I designed the complete e-commerce (home, category and product page), focused on solving the two biggest barriers for people buying furniture online: price and shipping.</span>
+          </p>
+          <div class="role reveal-up">
+            <h2 class="role__label"><span class="pt">Meu papel</span><span class="en">My role</span></h2>
+            <p><span class="pt">Designer UX/UI responsável pelo layout completo: estrutura, fluxo de compra e interface.</span>
+              <span class="en">UX/UI Designer responsible for the complete layout: structure, purchase flow and interface.</span></p>
+            <ul class="chips"><li>UX</li><li>UI</li><li><span class="pt">Fluxo de compra</span><span class="en">Purchase flow</span></li><li>E-commerce</li><li>Tray</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 DESAFIO ============ -->
+    <section class="case-section" id="desafio">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>01</span> <span class="pt">Contexto e problema</span><span class="en">Context and problem</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Comprar móvel pela internet <em>exige confiança</em></span><span class="en">Buying furniture online <em>takes trust</em></span></h2>
+        </header>
+        <div class="case-grid">
+          <div></div>
+          <div class="case-body">
+            <p class="reveal-up"><span class="pt">O cliente não senta no sofá, não toca no tecido e ainda precisa pagar o frete de um produto grande. Uma loja nova, sem histórico online, precisava vencer essas barreiras desde a primeira visita.</span>
+              <span class="en">Customers can't sit on the sofa or touch the fabric, and they still have to pay shipping for a large product. A new store with no online track record had to overcome these barriers from the very first visit.</span></p>
+          </div>
+        </div>
+
+        <h3 class="case-h3 reveal-up needs-title"><span class="pt">O que a loja precisava fazer</span><span class="en">What the store needed to do</span></h3>
+        <ol class="needs">
+          <li class="reveal-up"><span class="needs__n">01</span><strong><span class="pt">Transmitir uma imagem profissional</span><span class="en">Look professional</span></strong><span class="pt">à altura da marca, logo no primeiro acesso.</span><span class="en">and live up to the brand from the first visit.</span></li>
+          <li class="reveal-up"><span class="needs__n">02</span><strong><span class="pt">Deixar claro que cabe no bolso</span><span class="en">Show it's affordable</span></strong><span class="pt">com parcelamento e condições de pagamento visíveis.</span><span class="en">with visible instalments and payment terms.</span></li>
+          <li class="reveal-up"><span class="needs__n">03</span><strong><span class="pt">Responder cedo sobre o frete</span><span class="en">Answer shipping early</span></strong><span class="pt">antes que o cliente desistisse no carrinho.</span><span class="en">before customers gave up at the cart.</span></li>
+          <li class="reveal-up"><span class="needs__n">04</span><strong><span class="pt">Mostrar bem o produto</span><span class="en">Show the product well</span></strong><span class="pt">já que a imagem substitui a visita à loja física.</span><span class="en">since images replace the visit to the physical store.</span></li>
+          <li class="reveal-up"><span class="needs__n">05</span><strong><span class="pt">Funcionar bem no celular</span><span class="en">Work well on mobile</span></strong><span class="pt">onde boa parte das pessoas pesquisa e compra.</span><span class="en">where many people browse and buy.</span></li>
+        </ol>
+
+        <blockquote class="challenge reveal-up">
+          <p class="challenge__label"><span class="pt">Desafio de design</span><span class="en">Design challenge</span></p>
+          <p class="challenge__text"><span class="pt">Como fazer alguém comprar um móvel sem ver de perto, numa loja que acabou de chegar à internet?</span>
+            <span class="en">How might we get someone to buy furniture without seeing it up close, in a store that has just arrived online?</span></p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ 02 PÚBLICO E REFERÊNCIAS ============ -->
+    <section class="case-section" id="publico">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>02</span> <span class="pt">Processo · Público e referências</span><span class="en">Process · Audience and references</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Ela decide pela <em>parcela que cabe no mês</em></span><span class="en">She decides by the <em>instalment that fits the month</em></span></h2>
+        </header>
+
+        <div class="case-grid">
+          <div></div>
+          <div class="case-body">
+            <p class="lead-text reveal-up"><span class="pt">Principalmente mulheres das classes C e D, que montam ou renovam a casa com orçamento planejado. Elas comparam preços em várias lojas, pesquisam pelo celular e decidem pela parcela que cabe no mês.</span>
+              <span class="en">Mostly lower- and middle-income women furnishing or refreshing their homes on a planned budget. They compare prices across stores, research on their phones and decide by the instalment that fits their month.</span></p>
+          </div>
+        </div>
+
+        <div class="profile">
+          <h3 class="case-h3 reveal-up"><span class="pt">Perfil de compra</span><span class="en">Buying profile</span></h3>
+          <div class="profile__grid">
+            <div class="profile__col reveal-up">
+              <p class="profile__head profile__head--good"><span class="pt">O que ela busca</span><span class="en">What she looks for</span></p>
+              <p class="competitor__good"><span class="pt">Parcelas pequenas, sem juros</span><span class="en">Small, interest-free instalments</span></p>
+              <p class="competitor__good"><span class="pt">Saber o frete antes de decidir</span><span class="en">Knowing the shipping cost before deciding</span></p>
+              <p class="competitor__good"><span class="pt">Fotos que mostrem o móvel de verdade</span><span class="en">Photos that show the real piece</span></p>
+              <p class="competitor__good"><span class="pt">Opções de cor e tamanho</span><span class="en">Colour and size options</span></p>
+              <p class="competitor__good"><span class="pt">Confiança na loja</span><span class="en">Trust in the store</span></p>
+            </div>
+            <div class="profile__col reveal-up">
+              <p class="profile__head profile__head--bad"><span class="pt">O que a faz desistir</span><span class="en">What makes her give up</span></p>
+              <p class="competitor__bad"><span class="pt">Preço à vista alto, sem opção de parcelar</span><span class="en">A high upfront price with no instalment option</span></p>
+              <p class="competitor__bad"><span class="pt">Descobrir um frete caro só no fim da compra</span><span class="en">Finding out about expensive shipping only at checkout</span></p>
+              <p class="competitor__bad"><span class="pt">Foto única, sem detalhes nem ambiente</span><span class="en">A single photo, with no details or setting</span></p>
+              <p class="competitor__bad"><span class="pt">Ter que procurar cada variação em outra página</span><span class="en">Having to look for each variation on another page</span></p>
+              <p class="competitor__bad"><span class="pt">Loja desconhecida, sem selos nem depoimentos</span><span class="en">An unknown store with no badges or reviews</span></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="statement statement--accent takeaway reveal-up">
+          <p class="statement__label"><span class="pt">Referências: Mobly, Tok&amp;Stok e MadeiraMadeira</span><span class="en">References: Mobly, Tok&amp;Stok and MadeiraMadeira</span></p>
+          <p class="statement__text"><span class="pt">Dos grandes e-commerces de móveis vieram padrões que o público já conhece: parcelamento em destaque, cálculo de frete na página do produto, variações lado a lado e fotos em ambientes reais. Usar padrões conhecidos reduz o esforço de quem compra numa loja nova.</span>
+            <span class="en">Brazil's leading furniture e-commerces provided patterns the audience already knows: prominent instalments, shipping calculation on the product page, side-by-side variations and photos in real settings. Familiar patterns reduce the effort of buying from a new store.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 JORNADA DE COMPRA ============ -->
+    <section class="case-section" id="jornada">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>03</span> <span class="pt">Processo · Jornada de compra</span><span class="en">Process · Purchase journey</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Cada dúvida respondida <em>na hora em que aparece</em></span><span class="en">Every doubt answered <em>the moment it appears</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Desenhei o caminho de compra pensando em responder cada dúvida no momento em que ela aparece, sem esperar o carrinho.</span>
+            <span class="en">I designed the purchase path to answer each doubt the moment it comes up, without waiting for the cart.</span></p>
+        </header>
+
+        <div class="journey" tabindex="0" aria-label="Jornada de compra">
+          <ol class="journey__track journey__track--5">
+            <li class="step"><span class="step__n">01</span><h3>Home</h3>
+              <p class="step__think"><span class="pt">"Essa loja é confiável? Cabe no meu bolso?"</span><span class="en">"Is this store trustworthy? Can I afford it?"</span></p>
+              <p class="step__opp"><span class="pt">Faixa de benefícios: 12x sem juros, desconto no Pix, direto da fábrica</span><span class="en">Benefits bar: 12 interest-free instalments, Pix discount, factory direct</span></p></li>
+            <li class="step"><span class="step__n">02</span><h3><span class="pt">Categoria</span><span class="en">Category</span></h3>
+              <p class="step__think"><span class="pt">"Onde está o que eu quero?"</span><span class="en">"Where is what I want?"</span></p>
+              <p class="step__opp"><span class="pt">Filtros, ordenação e cards com preço e parcela visíveis</span><span class="en">Filters, sorting and cards with visible price and instalments</span></p></li>
+            <li class="step step--pain"><span class="step__n">03</span><h3><span class="pt">Produto</span><span class="en">Product</span></h3>
+              <p class="step__think"><span class="pt">"Como ele é de verdade? Quanto fica o frete?"</span><span class="en">"What is it really like? How much is shipping?"</span></p>
+              <p class="step__opp"><span class="pt">Galeria de fotos, variações de cor e tamanho, cálculo de frete</span><span class="en">Photo gallery, colour and size variations, shipping calculator</span></p></li>
+            <li class="step"><span class="step__n">04</span><h3><span class="pt">Decisão</span><span class="en">Decision</span></h3>
+              <p class="step__think"><span class="pt">"Vale a pena?"</span><span class="en">"Is it worth it?"</span></p>
+              <p class="step__opp"><span class="pt">Preço no Pix em destaque, avaliações e "Compre junto"</span><span class="en">Highlighted Pix price, reviews and "Buy together"</span></p></li>
+            <li class="step"><span class="step__n">05</span><h3><span class="pt">Compra</span><span class="en">Purchase</span></h3>
+              <p class="step__think"><span class="pt">"Vou ter suporte?"</span><span class="en">"Will I get support?"</span></p>
+              <p class="step__opp"><span class="pt">Selos de compra garantida, envio para todo o Brasil e atendimento</span><span class="en">Guaranteed purchase badges, nationwide shipping and customer service</span></p></li>
+          </ol>
+        </div>
+        <p class="journey__legend"><span class="legend-dot"></span><span class="pt">Etapa mais crítica: a página de produto · Resposta do design no rodapé de cada etapa</span><span class="en">Most critical stage: the product page · Design answer at the bottom of each stage</span></p>
+      </div>
+    </section>
+
+    <!-- ============ 04 DECISÕES DE UX POR TELA ============ -->
+    <section class="case-section" id="decisoes">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>04</span> <span class="pt">Solução · Decisões de UX por tela</span><span class="en">Solution · UX decisions by screen</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Em e-commerce, UX é <em>responder objeções</em></span><span class="en">In e-commerce, UX means <em>answering objections</em></span></h2>
+        </header>
+
+        <!-- Home -->
+        <h3 class="screen-group reveal-up"><span>A</span> Home</h3>
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/moveis-decoracao/desktop-topo.jpg" alt="Topo da home com faixa de parcelamento, menu, banner e faixa de benefícios" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Parcelamento no topo</span><span class="en">Instalments at the top</span></strong><span class="pt">A faixa "Parcelamento em até 12x sem juros" fica acima do menu, em todas as páginas. É a primeira resposta para a principal objeção do público.</span><span class="en">The "Up to 12 interest-free instalments" bar sits above the menu on every page. It is the first answer to the audience's main objection.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Faixa de benefícios</span><span class="en">Benefits bar</span></strong><span class="pt">Logo abaixo do banner, ícones resumem produtos direto da fábrica, desconto no Pix e condições de pagamento.</span><span class="en">Right below the banner, icons sum up factory-direct products, the Pix discount and payment terms.</span></li>
+          </ul>
+        </div>
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/moveis-decoracao/desktop-vitrine.jpg" alt="Vitrine Novidades da loja com preço e parcela em cada card" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Vitrines</span><span class="en">Product showcases</span></strong><span class="pt">"Novidades da loja" e "Lançamentos" mostram preço e parcela em cada card, sem precisar clicar.</span><span class="en">"New in store" and "Launches" show price and instalments on every card, no click needed.</span></li>
+          </ul>
+        </div>
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/moveis-decoracao/desktop-confianca.jpg" alt="Depoimentos, fotos do Instagram e selos de confiança" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Prova social</span><span class="en">Social proof</span></strong><span class="pt">Depoimentos de clientes e fotos do Instagram ajudam uma loja nova a ganhar confiança.</span><span class="en">Customer testimonials and Instagram photos help a new store earn trust.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Rodapé de confiança</span><span class="en">Trust footer</span></strong><span class="pt">Selos de envio para todo o Brasil, compra garantida, atendimento e formas de pagamento.</span><span class="en">Badges for nationwide shipping, guaranteed purchase, customer service and payment methods.</span></li>
+          </ul>
+        </div>
+
+        <!-- Categoria -->
+        <h3 class="screen-group reveal-up"><span>B</span> <span class="pt">Categoria</span><span class="en">Category</span></h3>
+        <div class="ux-block ux-block--phone">
+          <figure class="device device--lg media-reveal"><img src="../assets/img/moveis-decoracao/mobile-categoria.jpg" alt="Página de categoria no celular com ordenação e cards de produto" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Filtros e ordenação</span><span class="en">Filters and sorting</span></strong><span class="pt">Para a cliente chegar rápido ao móvel e à faixa de preço que procura.</span><span class="en">So the customer quickly reaches the piece and price range she's looking for.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Cards padronizados</span><span class="en">Standardised cards</span></strong><span class="pt">Foto, nome, preço de, preço por e parcela, sempre na mesma posição, para facilitar a comparação.</span><span class="en">Photo, name, original price, sale price and instalment, always in the same position, to make comparison easy.</span></li>
+          </ul>
+        </div>
+
+        <!-- Produto -->
+        <h3 class="screen-group reveal-up"><span>C</span> <span class="pt">Página de produto</span><span class="en">Product page</span></h3>
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/moveis-decoracao/desktop-produto-topo.jpg" alt="Topo da página de produto com galeria, preço, variações, botão Comprar e frete" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Imagens em primeiro lugar</span><span class="en">Images first</span></strong><span class="pt">Galeria com várias fotos e miniaturas, porque a imagem substitui a visita à loja.</span><span class="en">A gallery with multiple photos and thumbnails, because images replace the store visit.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Variações na mesma página</span><span class="en">Variations on the same page</span></strong><span class="pt">Cor e tamanho (1, 2 ou 3 lugares) escolhidos sem sair do produto.</span><span class="en">Colour and size (1, 2 or 3 seats) chosen without leaving the product.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Preço claro</span><span class="en">Clear pricing</span></strong><span class="pt">Preço antigo riscado, preço atual, valor da parcela e economia no Pix em destaque.</span><span class="en">Struck-through old price, current price, instalment amount and highlighted Pix savings.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Frete antes do carrinho</span><span class="en">Shipping before the cart</span></strong><span class="pt">Campo "Calcular frete" logo abaixo do botão Comprar, para a cliente decidir sem surpresas.</span><span class="en">A "Calculate shipping" field right below the Buy button, so the customer decides with no surprises.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Botão Comprar em verde</span><span class="en">Green Buy button</span></strong><span class="pt">A única cor fora da paleta, para não competir com nada.</span><span class="en">The only colour outside the palette, so nothing competes with it.</span></li>
+          </ul>
+        </div>
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/moveis-decoracao/desktop-compre-junto.jpg" alt="Bloco Compre junto com três poltronas" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Compre junto</span><span class="en">Buy together</span></strong><span class="pt">Sugere itens que combinam, aumentando o ticket médio.</span><span class="en">Suggests matching items, increasing the average order value.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Abas de informação</span><span class="en">Information tabs</span></strong><span class="pt">Descrição, especificações técnicas (medidas, materiais) e avaliações.</span><span class="en">Description, technical specs (dimensions, materials) and reviews.</span></li>
+          </ul>
+        </div>
+
+        <!-- Página completa no navegador -->
+        <div class="browser reveal-up">
+          <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>Móveis e Decoração</span></div>
+          <div class="browser__screen" data-scroll-shot>
+            <img src="../assets/img/moveis-decoracao/desktop-home.jpg" alt="Home completa da loja" loading="lazy">
+          </div>
+        </div>
+        <p class="strip-hint browser__hint"><span class="pt">Role para ver a home inteira passando na tela</span><span class="en">Scroll to watch the full home page move across the screen</span></p>
+      </div>
+    </section>
+
+    <!-- ============ 05 CONCEITO VISUAL ============ -->
+    <section class="case-section case-section--tint" id="conceito">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>05</span> <span class="pt">Solução · Conceito visual</span><span class="en">Solution · Visual concept</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Loja de valor, <em>preço acessível</em></span><span class="en">A premium look, <em>accessible prices</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">A identidade da marca, em preto e dourado, já transmitia sofisticação. Levei essa identidade para a loja e equilibrei com muito branco e fotos de ambientes, para os móveis serem os protagonistas.</span>
+            <span class="en">The brand identity, in black and gold, already conveyed sophistication. I carried it into the store and balanced it with plenty of white and room photos, so the furniture takes centre stage.</span></p>
+        </header>
+
+        <!-- Cores medidas nas telas do layout; confirme com o guia da marca se tiver -->
+        <div class="palette">
+          <div class="swatch reveal-up" style="--sw:#0c0704"><span class="swatch__chip"></span><p class="swatch__name"><span class="pt">Preto</span><span class="en">Black</span></p><p class="swatch__hex">#0C0704</p><p class="swatch__use"><span class="pt">Cabeçalho e rodapé: moldura elegante para os produtos</span><span class="en">Header and footer: an elegant frame for the products</span></p></div>
+          <div class="swatch reveal-up" style="--sw:#9e5116"><span class="swatch__chip"></span><p class="swatch__name"><span class="pt">Dourado</span><span class="en">Gold</span></p><p class="swatch__hex">#9E5116</p><p class="swatch__use"><span class="pt">Logo, títulos de seção e detalhes</span><span class="en">Logo, section titles and details</span></p></div>
+          <div class="swatch reveal-up" style="--sw:#f6ae3a"><span class="swatch__chip"></span><p class="swatch__name"><span class="pt">Amarelo-mostarda</span><span class="en">Mustard yellow</span></p><p class="swatch__hex">#F6AE3A</p><p class="swatch__use"><span class="pt">Botões de banner, preços e faixa de newsletter</span><span class="en">Banner buttons, prices and newsletter bar</span></p></div>
+          <div class="swatch reveal-up" style="--sw:#0bad49"><span class="swatch__chip"></span><p class="swatch__name"><span class="pt">Verde</span><span class="en">Green</span></p><p class="swatch__hex">#0BAD49</p><p class="swatch__use"><span class="pt">Só no botão Comprar e na economia do Pix</span><span class="en">Only on the Buy button and Pix savings</span></p></div>
+        </div>
+
+        <div class="ds">
+          <div class="ds__item reveal-up"><h3><span class="pt">Branco</span><span class="en">White</span></h3><p><span class="pt">Fundo das vitrines e das páginas de produto.</span><span class="en">Background for showcases and product pages.</span></p></div>
+          <div class="ds__item reveal-up"><h3><span class="pt">Tipografia</span><span class="en">Typography</span></h3><p><span class="pt">Fonte serifada nos títulos, para sofisticação, e sem serifa nos textos, para leitura.</span><span class="en">A serif typeface for headings, for sophistication, and a sans-serif for body text, for readability.</span></p></div>
+          <div class="ds__item reveal-up"><h3><span class="pt">Hierarquia de botões</span><span class="en">Button hierarchy</span></h3><p><span class="pt">Mostarda para descobrir, verde para comprar.</span><span class="en">Mustard to explore, green to buy.</span></p>
+            <div class="ds__demo" aria-hidden="true"><span class="bq-btn bq-btn--mustard"><span class="pt">Saiba mais</span><span class="en">Learn more</span></span><span class="bq-btn bq-btn--green"><span class="pt">Comprar</span><span class="en">Buy</span></span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 MOBILE ============ -->
+    <section class="case-section" id="mobile">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>06</span> <span class="pt">Solução · Mobile</span><span class="en">Solution · Mobile</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">A mesma loja, <em>na palma da mão</em></span><span class="en">The same store, <em>in the palm of her hand</em></span></h2>
+        </header>
+
+        <div class="mobile-split">
+          <div class="device device--lg phone-scroll media-reveal">
+            <div class="phone-scroll__screen" data-scroll-shot><img src="../assets/img/moveis-decoracao/mobile-produto-pagina.jpg" alt="Página de produto completa no celular" loading="lazy"></div>
+          </div>
+          <div class="case-body">
+            <p class="lead-text reveal-up"><span class="pt">A loja foi desenhada para funcionar no celular com a mesma estrutura do desktop.</span>
+              <span class="en">The store was designed to work on mobile with the same structure as desktop.</span></p>
+            <p class="reveal-up"><span class="pt">O menu vira um ícone, a busca fica sempre visível no topo, os banners se empilham e os cards de produto aparecem dois por linha. Na página de produto, a ordem segue a do desktop: fotos, preço, variações, botão Comprar e frete, tudo em uma rolagem contínua.</span>
+              <span class="en">The menu becomes an icon, search is always visible at the top, banners stack and product cards appear two per row. On the product page, the order follows desktop: photos, price, variations, Buy button and shipping, all in one continuous scroll.</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mobile-strip" tabindex="0" aria-label="Telas mobile">
+        <figure class="device media-reveal"><img src="../assets/img/moveis-decoracao/mobile-home.jpg" alt="Home no celular" loading="lazy"><figcaption>Home</figcaption></figure>
+        <figure class="device media-reveal"><img src="../assets/img/moveis-decoracao/mobile-categoria.jpg" alt="Categoria no celular" loading="lazy"><figcaption><span class="pt">Categoria</span><span class="en">Category</span></figcaption></figure>
+        <figure class="device media-reveal"><img src="../assets/img/moveis-decoracao/mobile-produto.jpg" alt="Produto no celular" loading="lazy"><figcaption><span class="pt">Produto</span><span class="en">Product</span></figcaption></figure>
+        <figure class="device media-reveal"><img src="../assets/img/moveis-decoracao/mobile-produto-compra.jpg" alt="Preço, variações, botão Comprar e frete no celular" loading="lazy"><figcaption><span class="pt">Preço, Comprar e frete</span><span class="en">Price, Buy and shipping</span></figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ============ 07 RESULTADOS ============ -->
+    <section class="case-section" id="resultados">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>07</span> <span class="pt">Resultados e aprendizados</span><span class="en">Results and learnings</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">A primeira loja online <em>no ar</em></span><span class="en">The first online store, <em>live</em></span></h2>
+        </header>
+
+        <div class="case-grid">
+          <div class="big-stats">
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="1">0</span><p><span class="pt">semana de design, da estrutura à interface</span><span class="en">week of design, from structure to interface</span></p></div>
+          </div>
+          <div class="case-body">
+            <p class="lead-text reveal-up"><span class="pt">Em uma semana de design, a marca ganhou sua primeira loja online, que foi ao ar na Tray. Depois do lançamento, o cliente relatou aumento nas vendas e no número de visitas.</span>
+              <span class="en">In one week of design, the brand got its first online store, launched on Tray. After launch, the client reported an increase in sales and visits.</span></p>
+          </div>
+        </div>
+
+        <div class="learnings">
+          <article class="learning reveal-up"><span class="learning__n">01</span><h3><span class="pt">Em e-commerce, UX é responder objeções</span><span class="en">In e-commerce, UX means answering objections</span></h3>
+            <p><span class="pt">Parcela e frete visíveis cedo valem mais que qualquer efeito visual.</span><span class="en">Instalments and shipping shown early are worth more than any visual effect.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">02</span><h3><span class="pt">Padrões conhecidos geram confiança</span><span class="en">Familiar patterns build trust</span></h3>
+            <p><span class="pt">Uma loja nova vende mais quando funciona como as lojas que a cliente já usa.</span><span class="en">A new store sells more when it works like the stores the customer already uses.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">03</span><h3><span class="pt">A imagem é o vendedor</span><span class="en">The image is the salesperson</span></h3>
+            <p><span class="pt">Para móveis, a galeria de fotos faz o papel do showroom.</span><span class="en">For furniture, the photo gallery plays the role of the showroom.</span></p></article>
+        </div>
+
+        <div class="next-steps reveal-up">
+          <p class="info-card__label"><span class="pt">O que eu faria hoje</span><span class="en">What I would do today</span></p>
+          <p><span class="pt">Criaria um botão Comprar fixo no mobile e acompanharia em que etapa as clientes abandonam a compra, para seguir melhorando a loja com dados.</span>
+            <span class="en">Add a sticky Buy button on mobile and track at which step customers abandon their purchase, to keep improving the store with data.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMO PROJETO + CONTATO ============ -->
+    <a href="papelaria.html" class="next-project" data-cursor>
+      <div class="container">
+        <p class="eyebrow"><span class="pt">Próximo projeto</span><span class="en">Next project</span></p>
+        <p class="next-project__title">Papelaria &amp; Afins
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+      </div>
+    </a>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="contact.eyebrow">Contato</p>
+        <h2 class="contact__title">
+          <span class="line"><span class="split" data-i18n="contact.t1">Vamos criar</span></span>
+          <span class="line"><em class="split" data-i18n="contact.t2">algo juntos?</em></span>
+        </h2>
+        <div class="contact__links">
+          <a href="mailto:antunessbrunaa@gmail.com" class="contact__mail magnetic">antunessbrunaa@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span class="year">2026</span> Bruna Antunes</p>
+      <p data-i18n="footer.made">Desenhado com cuidado no Brasil</p>
+      <a href="#" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../js/brand.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

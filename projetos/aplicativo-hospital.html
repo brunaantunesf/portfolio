@@ -1,0 +1,647 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aplicativo Hospital | Bruna Antunes</title>
+  <meta name="description" content="Projeto: app hospitalar para pacientes e médicos, com entrevistas, matriz CSD, arquitetura da informação, acessibilidade WCAG e −48% nas ligações para agendamento, por Bruna Antunes.">
+  <meta property="og:title" content="Aplicativo Hospital | Bruna Antunes">
+  <meta property="og:description" content="Um app que conecta pacientes e médicos e tirou do telefone quase metade dos agendamentos do hospital.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') d.setAttribute('lang', 'en');
+      d.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Open+Sans:wght@400;600;700&family=Jost:wght@200&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/case.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name">Aplicativo Hospital</span>
+    <span class="loader__count">0</span>
+  </div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-i18n="cursor.view">Ver projeto</span></div>
+
+  <header class="header">
+    <a href="../index.html" class="logo" aria-label="Bruna Antunes — início">
+      <span class="brand-sign" data-brand-sign="header"></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html" class="nav__link" data-i18n="nav.home">Home</a>
+      <a href="../projetos.html" class="nav__link" data-i18n="nav.work">Projetos</a>
+      <a href="../index.html#sobre" class="nav__link" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" class="nav__link" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro" data-i18n-aria="theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="../index.html" data-i18n="nav.home">Home</a>
+    <a href="../projetos.html" data-i18n="nav.work">Projetos</a>
+    <a href="../index.html#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#contato" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main id="conteudo">
+    <!-- ============ CAPA ============ -->
+    <section class="hero hero--case">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <a href="../projetos.html#produtos" class="back reveal-up">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span class="pt">Todos os projetos</span><span class="en">All projects</span>
+        </a>
+        <p class="eyebrow reveal-up"><span class="pt">Produtos Digitais · Saúde</span><span class="en">Digital Products · Healthcare</span></p>
+        <h1 class="hero__title case__title" aria-label="Aplicativo Hospital">
+          <span class="line"><span class="split">Aplicativo</span></span>
+          <span class="line"><span class="split">Hospital</span></span>
+        </h1>
+        <p class="case__subtitle reveal-up">
+          <span class="pt">Um app que conecta pacientes e médicos e tirou do telefone quase metade dos agendamentos do hospital.</span>
+          <span class="en">An app that connects patients and doctors and took almost half of the hospital's bookings off the phone.</span>
+        </p>
+        <div class="result-badge reveal-up">
+          <span class="result-badge__num">−<span data-count="48">0</span>%</span>
+          <span class="result-badge__label"><span class="pt">nas ligações para agendamento</span><span class="en">in booking phone calls</span></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="case__cover media-reveal">
+        <img src="../assets/img/aplicativo-hospital/capa.jpg" alt="App do paciente com login e home, e app do médico com prontuário">
+      </figure>
+    </div>
+
+    <!-- ============ VISÃO GERAL ============ -->
+    <section class="case-section" id="visao-geral">
+      <div class="container case-grid">
+        <dl class="meta">
+          <div class="meta__item reveal-up"><dt><span class="pt">Cliente</span><span class="en">Client</span></dt>
+            <dd><span class="pt">Hospital com consultas, exames e tratamentos multiprofissionais</span><span class="en">Hospital offering consultations, tests and multidisciplinary treatment</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Empresa</span><span class="en">Company</span></dt><dd><span class="pt">Empresa de tecnologia</span><span class="en">Technology company</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Prazo</span><span class="en">Timeline</span></dt><dd><span class="pt">3 meses · 2024</span><span class="en">3 months · 2024</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Plataformas</span><span class="en">Platforms</span></dt>
+            <dd><span class="pt">App do paciente + app do médico (mobile)</span><span class="en">Patient app + doctor app (mobile)</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Tecnologia</span><span class="en">Technology</span></dt>
+            <dd><span class="pt">Plataforma low-code</span><span class="en">Low-code platform</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Ferramentas</span><span class="en">Tools</span></dt><dd>Figma</dd></div>
+          <div class="meta__item reveal-up"><dt>Status</dt><dd><span class="status-dot"></span><span class="pt">Publicado e em uso</span><span class="en">Live and in use</span></dd></div>
+        </dl>
+
+        <div class="case-body">
+          <p class="lead-text reveal-up">
+            <span class="pt">Para marcar uma consulta ou saber um resultado, os pacientes precisavam ligar ou ir ao hospital, e a central telefônica vivia congestionada. Entrevistei pacientes e a equipe de atendimento, mapeei a jornada de quem faz tratamento contínuo e desenhei um app que reúne agendamento, exames, receitas e plano terapêutico em um só lugar, com segurança e acessibilidade para diferentes perfis de usuário.</span>
+            <span class="en">To book an appointment or get a result, patients had to call or go to the hospital, and the call centre was always congested. I interviewed patients and the service team, mapped the journey of people in ongoing treatment and designed an app that brings booking, tests, prescriptions and treatment plans together in one place, secure and accessible for very different users.</span>
+          </p>
+          <div class="role reveal-up">
+            <h2 class="role__label"><span class="pt">Meu papel</span><span class="en">My role</span></h2>
+            <p><span class="pt">Designer UX/UI do projeto: pesquisa, arquitetura da informação, fluxos, protótipos, testes e UI, em parceria com o PO e o time de desenvolvimento.</span>
+              <span class="en">UX/UI Designer on the project: research, information architecture, flows, prototypes, testing and UI, in partnership with the PO and the development team.</span></p>
+            <ul class="chips"><li>UX Research</li><li><span class="pt">Arquitetura da informação</span><span class="en">Information architecture</span></li><li><span class="pt">Fluxos</span><span class="en">Flows</span></li><li><span class="pt">Testes</span><span class="en">Testing</span></li><li>UI</li><li><span class="pt">Acessibilidade</span><span class="en">Accessibility</span></li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 PROBLEMA ============ -->
+    <section class="case-section" id="problema">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>01</span> <span class="pt">O problema e os objetivos</span><span class="en">The problem and goals</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Tudo passava pelo <em>telefone</em></span><span class="en">Everything went through the <em>phone</em></span></h2>
+        </header>
+        <div class="case-grid">
+          <div></div>
+          <div class="case-body">
+            <p class="reveal-up"><span class="pt">O paciente só tinha dois caminhos para agendar uma consulta ou saber um resultado: ligar para a central ou ir até o hospital. Com a demanda concentrada no telefone, a central vivia congestionada. O paciente esperava na linha, a equipe passava o dia atendendo ligações repetitivas e o hospital perdia eficiência.</span>
+              <span class="en">Patients had only two ways to book an appointment or get a result: call the centre or go to the hospital. With demand concentrated on the phone, the call centre was always congested. Patients waited on hold, staff spent the day answering repetitive calls and the hospital lost efficiency.</span></p>
+          </div>
+        </div>
+
+        <blockquote class="testimonial testimonial--sm reveal-up">
+          <p class="testimonial__text"><span class="pt">"Eu passava mais de 20 minutos no telefone para conseguir marcar uma consulta."</span>
+            <span class="en">"I used to spend more than 20 minutes on the phone just to book an appointment."</span></p>
+          <footer class="testimonial__who">Maria Lúcia · <span class="pt">paciente entrevistada</span><span class="en">interviewed patient</span></footer>
+        </blockquote>
+
+        <blockquote class="challenge reveal-up">
+          <p class="challenge__label"><span class="pt">Desafio de design</span><span class="en">Design challenge</span></p>
+          <p class="challenge__text"><span class="pt">Como tirar do telefone as tarefas mais comuns do paciente, sem deixar para trás quem tem pouca familiaridade com tecnologia?</span>
+            <span class="en">How might we take patients' most common tasks off the phone without leaving behind those less familiar with technology?</span></p>
+        </blockquote>
+
+        <div class="goals">
+          <div class="goals__col reveal-up">
+            <h3><span class="pt">Objetivos do hospital</span><span class="en">Hospital goals</span></h3>
+            <ul>
+              <li><span class="pt">Desafogar a central telefônica</span><span class="en">Relieve the call centre</span></li>
+              <li><span class="pt">Reduzir filas e tempo de espera</span><span class="en">Reduce queues and waiting times</span></li>
+              <li><span class="pt">Centralizar o histórico do paciente</span><span class="en">Centralise the patient's history</span></li>
+              <li><span class="pt">Melhorar a comunicação entre médico e paciente</span><span class="en">Improve doctor–patient communication</span></li>
+              <li><span class="pt">Proteger dados sensíveis, conforme a LGPD</span><span class="en">Protect sensitive data under Brazil's LGPD</span></li>
+            </ul>
+          </div>
+          <div class="goals__col reveal-up">
+            <h3><span class="pt">Objetivos do paciente</span><span class="en">Patient goals</span></h3>
+            <ul>
+              <li><span class="pt">Agendar sem ligar nem ir ao hospital</span><span class="en">Book without calling or going to the hospital</span></li>
+              <li><span class="pt">Ver resultados de exames assim que saírem</span><span class="en">See test results as soon as they are ready</span></li>
+              <li><span class="pt">Ter receitas, laudos e plano de tratamento no mesmo lugar</span><span class="en">Have prescriptions, reports and treatment plan in one place</span></li>
+              <li><span class="pt">Falar com o hospital de forma rápida e segura</span><span class="en">Reach the hospital quickly and safely</span></li>
+              <li><span class="pt">Confiar que suas informações de saúde estão seguras</span><span class="en">Trust that their health data is secure</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 DESAFIOS ============ -->
+    <section class="case-section" id="desafios">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>02</span> <span class="pt">Desafios</span><span class="en">Challenges</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Muito além do <em>design e do código</em></span><span class="en">Far beyond <em>design and code</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Criar um app hospitalar exige entender a jornada do paciente e o funcionamento da instituição. Três desafios guiaram o projeto.</span>
+            <span class="en">Building a hospital app means understanding the patient journey and how the institution works. Three challenges guided the project.</span></p>
+        </header>
+
+        <div class="learnings">
+          <article class="learning reveal-up"><span class="learning__n">01</span><h3><span class="pt">Segurança e privacidade</span><span class="en">Security and privacy</span></h3>
+            <p><span class="pt">Seguir a LGPD, com dados protegidos no armazenamento e na transmissão e autenticação forte, sem tornar o acesso difícil para quem tem pouca prática com tecnologia.</span><span class="en">Comply with the LGPD, with data protected at rest and in transit and strong authentication, without making access hard for less tech-savvy users.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">02</span><h3><span class="pt">Perfis muito diferentes</span><span class="en">Very different users</span></h3>
+            <p><span class="pt">Pacientes de várias idades, condições de saúde e níveis de familiaridade com tecnologia, além dos médicos. Acessível para dificuldades motoras ou visuais, sem ficar infantil para quem já domina apps.</span><span class="en">Patients of all ages, health conditions and tech familiarity, plus doctors. Accessible for motor or visual impairments, without feeling childish to experienced users.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">03</span><h3><span class="pt">Adoção e engajamento</span><span class="en">Adoption and engagement</span></h3>
+            <p><span class="pt">Um app perfeito não tem impacto se ninguém usa. Pacientes acostumados a ligar precisavam trocar o telefone pelo app, e os médicos, adotá-lo no dia a dia.</span><span class="en">A perfect app has no impact if no one uses it. Patients used to calling had to switch to the app, and doctors had to adopt it daily.</span></p></article>
+        </div>
+
+        <div class="next-steps reveal-up">
+          <p class="info-card__label"><span class="pt">Restrição técnica</span><span class="en">Technical constraint</span></p>
+          <p><span class="pt">O app foi construído em uma plataforma low-code, com componentes pré-definidos. Isso limitou a personalização visual e deslocou o foco do meu trabalho para onde o impacto era maior: estrutura, fluxos e usabilidade.</span>
+            <span class="en">The app was built on a low-code platform with predefined components. That limited visual customisation and shifted my focus to where the impact was greatest: structure, flows and usability.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 PESQUISA ============ -->
+    <section class="case-section" id="pesquisa">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>03</span> <span class="pt">Processo · Entrevistas e benchmark</span><span class="en">Process · Interviews and benchmark</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Ouvir <em>quem usa</em> e <em>quem atende</em></span><span class="en">Listening to <em>users</em> and <em>staff</em></span></h2>
+        </header>
+
+        <div class="case-grid">
+          <div class="big-stats">
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="12">0</span><p><span class="pt">pacientes entrevistados</span><span class="en">patients interviewed</span></p></div>
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="4">0</span><p><span class="pt">funcionários do atendimento</span><span class="en">service staff</span></p></div>
+          </div>
+          <div class="case-body">
+            <p class="reveal-up"><span class="pt">Ouvir os dois lados mostrou o problema de forma completa: a frustração de quem espera na linha e a sobrecarga de quem atende.</span>
+              <span class="en">Hearing both sides showed the full problem: the frustration of those waiting on hold and the overload of those answering.</span></p>
+            <div class="interview">
+              <div class="interview__group reveal-up">
+                <p class="interview__who"><span class="pt">Pacientes</span><span class="en">Patients</span></p>
+                <p class="interview__q"><span class="pt">"Conte como foi a última vez que você precisou marcar uma consulta ou pegar um resultado de exame."</span><span class="en">"Tell me about the last time you needed to book an appointment or get a test result."</span></p>
+                <p class="interview__q"><span class="pt">"O que mais te incomoda ou te preocupa quando precisa falar com o hospital?"</span><span class="en">"What bothers or worries you most when you need to contact the hospital?"</span></p>
+              </div>
+              <div class="interview__group reveal-up">
+                <p class="interview__who"><span class="pt">Equipe de atendimento</span><span class="en">Service team</span></p>
+                <p class="interview__q"><span class="pt">"Quais são os pedidos que vocês mais recebem por telefone em um dia normal?"</span><span class="en">"What requests do you get most by phone on a normal day?"</span></p>
+                <p class="interview__q"><span class="pt">"Quais dúvidas ou pedidos poderiam ser resolvidos sem falar com alguém?"</span><span class="en">"Which questions or requests could be solved without talking to someone?"</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="decisions">
+          <h3 class="case-h3 reveal-up"><span class="pt">Principais descobertas</span><span class="en">Key findings</span></h3>
+          <ul>
+            <li class="reveal-up"><strong><span class="pt">O telefone era o gargalo</span><span class="en">The phone was the bottleneck</span></strong><span class="pt">Pacientes relataram longas esperas, e a central confirmou: a maior parte das ligações era de agendamento e de perguntas sobre resultados.</span><span class="en">Patients reported long waits, and the centre confirmed it: most calls were about booking and results.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Os pedidos eram repetitivos</span><span class="en">Requests were repetitive</span></strong><span class="pt">Muitas ligações tratavam de tarefas simples, que um app poderia resolver sozinho.</span><span class="en">Many calls were about simple tasks an app could handle on its own.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Tratamento contínuo sofria mais</span><span class="en">Ongoing treatment suffered most</span></strong><span class="pt">Quem volta ao hospital toda semana repetia o mesmo esforço a cada consulta.</span><span class="en">Those returning every week repeated the same effort at every visit.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Algumas dúvidas ainda pediam uma pessoa</span><span class="en">Some questions still needed a person</span></strong><span class="pt">Nem tudo deveria ir para o app: perguntas específicas precisavam de um canal humano e rápido.</span><span class="en">Not everything belonged in the app: specific questions needed a fast human channel.</span></li>
+          </ul>
+        </div>
+
+        <div class="statement statement--accent takeaway reveal-up">
+          <p class="statement__label"><span class="pt">Benchmark: apps de hospitais e redes de laboratório</span><span class="en">Benchmark: hospital and lab network apps</span></p>
+          <p class="statement__text"><span class="pt">Clareza e foco fazem a diferença: os melhores apps mostram poucas ações por tela e deixam as tarefas mais comuns a um toque; os piores escondem o básico atrás de menus cheios de opções.</span>
+            <span class="en">Clarity and focus make the difference: the best apps show few actions per screen and keep common tasks one tap away; the worst hide the basics behind crowded menus.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 MATRIZ CSD ============ -->
+    <section class="case-section" id="csd">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>04</span> <span class="pt">Processo · Matriz CSD</span><span class="en">Process · CSD matrix</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Certezas, suposições e <em>dúvidas</em></span><span class="en">Certainties, assumptions and <em>doubts</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">A matriz CSD separou o que já sabíamos do que precisávamos validar, e guiou as entrevistas e as prioridades do projeto.</span>
+            <span class="en">The CSD matrix separated what we knew from what we needed to validate, guiding the interviews and project priorities.</span></p>
+        </header>
+
+        <div class="csd">
+          <div class="csd__col csd__col--c reveal-up">
+            <p class="csd__head"><span class="csd__letter">C</span><span class="pt">Certezas</span><span class="en">Certainties</span></p>
+            <p><span class="pt">Segurança e privacidade dos dados (LGPD)</span><span class="en">Data security and privacy (LGPD)</span></p>
+            <p><span class="pt">Integração com prontuários eletrônicos e sistemas hospitalares</span><span class="en">Integration with electronic records and hospital systems</span></p>
+            <p><span class="pt">Interface acessível e intuitiva para diferentes perfis</span><span class="en">An accessible, intuitive interface for different users</span></p>
+            <p><span class="pt">Agendamento de consultas e exames e acesso a laudos</span><span class="en">Booking appointments and tests, and access to reports</span></p>
+          </div>
+          <div class="csd__col csd__col--s reveal-up">
+            <p class="csd__head"><span class="csd__letter">S</span><span class="pt">Suposições</span><span class="en">Assumptions</span></p>
+            <p><span class="pt">Os pacientes vão aderir ao app para consultas e acompanhamento</span><span class="en">Patients will adopt the app for appointments and follow-up</span></p>
+            <p><span class="pt">O app pode reduzir filas e otimizar o atendimento</span><span class="en">The app can reduce queues and speed up service</span></p>
+            <p><span class="pt">Notificações push vão ajudar no engajamento</span><span class="en">Push notifications will help engagement</span></p>
+            <p><span class="pt">Um onboarding intuitivo vai ajudar na adoção</span><span class="en">An intuitive onboarding will help adoption</span></p>
+          </div>
+          <div class="csd__col csd__col--d reveal-up">
+            <p class="csd__head"><span class="csd__letter">D</span><span class="pt">Dúvidas</span><span class="en">Doubts</span></p>
+            <p><span class="pt">Como garantir que médicos e pacientes usem o app regularmente?</span><span class="en">How do we ensure doctors and patients use the app regularly?</span></p>
+            <p><span class="pt">Quais sistemas legados serão compatíveis com a integração?</span><span class="en">Which legacy systems will be compatible with the integration?</span></p>
+            <p><span class="pt">Como garantir suporte rápido em caso de falhas?</span><span class="en">How do we ensure fast support when something fails?</span></p>
+            <p><span class="pt">Como garantir que o app funcione bem em conexões instáveis?</span><span class="en">How do we ensure the app works on unstable connections?</span></p>
+          </div>
+        </div>
+
+        <h3 class="case-h3 reveal-up qa-title"><span class="pt">Como as dúvidas viraram decisões</span><span class="en">How doubts became decisions</span></h3>
+        <div class="qa">
+          <div class="qa__row reveal-up"><p class="qa__q"><span class="pt">Uso regular por médicos e pacientes</span><span class="en">Regular use by doctors and patients</span></p>
+            <p class="qa__a"><span class="pt">Foco nas tarefas que o paciente repete toda semana, atalhos na home e um app próprio para o médico, com a rotina dele.</span><span class="en">Focus on tasks patients repeat weekly, home shortcuts and a dedicated doctor app built around their routine.</span></p></div>
+          <div class="qa__row reveal-up"><p class="qa__q"><span class="pt">Compatibilidade com sistemas legados</span><span class="en">Legacy system compatibility</span></p>
+            <p class="qa__a"><span class="pt">Mapeamento com o PO e os desenvolvedores, logo no início, de quais dados vinham de cada sistema. As telas foram desenhadas a partir dos dados realmente disponíveis.</span><span class="en">Early mapping with the PO and developers of which data came from each system. Screens were designed around the data actually available.</span></p></div>
+          <div class="qa__row reveal-up"><p class="qa__q"><span class="pt">Suporte rápido em caso de falha</span><span class="en">Fast support on failure</span></p>
+            <p class="qa__a"><span class="pt">Mensagens de erro que dizem o que aconteceu e o que fazer, e atalho para as Centrais de Atendimento e o WhatsApp nas telas principais.</span><span class="en">Error messages that say what happened and what to do, plus shortcuts to the service centres and WhatsApp on main screens.</span></p></div>
+          <div class="qa__row reveal-up"><p class="qa__q"><span class="pt">Conexões instáveis</span><span class="en">Unstable connections</span></p>
+            <p class="qa__a"><span class="pt">Telas leves, carregamento por partes e status visível ("carregando", "sem conexão"), para o paciente nunca ficar diante de uma tela em branco.</span><span class="en">Light screens, progressive loading and visible status ("loading", "offline"), so patients never face a blank screen.</span></p></div>
+        </div>
+        <p class="insight reveal-up"><span class="pt">As suposições se confirmaram: os pacientes queriam fugir do telefone, e a queda de 48% nas ligações comprovou a adesão.</span><span class="en">The assumptions held: patients wanted to escape the phone, and the 48% drop in calls proved adoption.</span></p>
+      </div>
+    </section>
+
+    <!-- ============ 05 PERSONA E JORNADA ============ -->
+    <section class="case-section" id="persona">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>05</span> <span class="pt">Processo · Persona e jornada</span><span class="en">Process · Persona and journey</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Quem volta <em>toda semana</em></span><span class="en">Those who come back <em>every week</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Quem mais sofria com o telefone era o paciente em tratamento contínuo: ele repete o mesmo esforço a cada consulta, exame e receita.</span>
+            <span class="en">Those who suffered most from the phone were patients in ongoing treatment: they repeat the same effort for every appointment, test and prescription.</span></p>
+        </header>
+
+        <div class="persona reveal-up">
+          <div class="persona__id">
+            <div class="persona__avatar persona__avatar--blue" aria-hidden="true">MA</div>
+            <div>
+              <p class="persona__name">Marco Antônio, 58</p>
+              <p class="persona__meta"><span class="pt">Em tratamento contínuo, com equipe multiprofissional</span><span class="en">In ongoing treatment with a multidisciplinary team</span></p>
+            </div>
+          </div>
+          <p class="persona__bio"><span class="pt">Tem consultas e exames frequentes. Usa o celular para WhatsApp e notícias, mas desiste de apps com muitas opções.</span>
+            <span class="en">Has frequent appointments and tests. Uses his phone for WhatsApp and news, but gives up on apps with too many options.</span></p>
+          <div class="persona__cols">
+            <div><h3><span class="pt">Objetivos</span><span class="en">Goals</span></h3><p><span class="pt">Marcar consultas sem perder tempo, acompanhar exames e saber o que fazer em cada fase do tratamento.</span><span class="en">Book appointments without wasting time, track tests and know what to do at each treatment stage.</span></p></div>
+            <div><h3><span class="pt">Dores</span><span class="en">Pain points</span></h3><p><span class="pt">Esperar na linha da central, ir ao hospital só para pegar um resultado, perder receitas e papéis.</span><span class="en">Waiting on hold, going to the hospital just for a result, losing prescriptions and papers.</span></p></div>
+            <div><h3><span class="pt">Preocupações</span><span class="en">Concerns</span></h3><p><span class="pt">A segurança dos seus dados e conseguir ajuda quando não entender algo.</span><span class="en">The security of his data and getting help when he doesn't understand something.</span></p></div>
+          </div>
+        </div>
+
+        <div class="statements">
+          <div class="statement reveal-up">
+            <p class="statement__label">Needs statement</p>
+            <p class="statement__text"><span class="pt">Marco precisa de uma forma simples e segura de agendar, acompanhar exames e consultar seu tratamento, porque depender da central telefônica atrasa e desgasta a rotina de quem vai ao hospital toda semana.</span>
+              <span class="en">Marco needs a simple, secure way to book, track tests and check his treatment, because relying on the call centre delays and wears down the routine of someone who visits the hospital every week.</span></p>
+          </div>
+          <div class="statement statement--accent reveal-up">
+            <p class="statement__label"><span class="pt">Como poderíamos…</span><span class="en">How might we…</span></p>
+            <p class="statement__text"><span class="pt">transformar o esforço semanal do tratamento em poucos toques, sem que o paciente precise ligar para o hospital?</span>
+              <span class="en">turn the weekly effort of treatment into a few taps, without patients needing to call the hospital?</span></p>
+          </div>
+        </div>
+
+        <h3 class="case-h3 reveal-up journey-title"><span class="pt">Jornada do paciente (antes do app)</span><span class="en">Patient journey (before the app)</span></h3>
+        <div class="journey" tabindex="0" aria-label="Jornada do paciente">
+          <ol class="journey__track">
+            <li class="step step--pain"><span class="step__n">01</span><h3><span class="pt">Precisa de consulta</span><span class="en">Needs an appointment</span></h3>
+              <p class="step__do"><span class="pt">Liga para a central</span><span class="en">Calls the centre</span></p>
+              <p class="step__think"><span class="pt">"Mais de 20 minutos na linha"</span><span class="en">"Over 20 minutes on hold"</span></p>
+              <p class="step__feel">😤 <span class="pt">Impaciente</span><span class="en">Impatient</span></p>
+              <p class="step__opp"><span class="pt">Agendamento online em poucos toques</span><span class="en">Online booking in a few taps</span></p></li>
+            <li class="step"><span class="step__n">02</span><h3><span class="pt">Faz exames</span><span class="en">Takes tests</span></h3>
+              <p class="step__do"><span class="pt">Vai ao laboratório do hospital</span><span class="en">Goes to the hospital lab</span></p>
+              <p class="step__think"><span class="pt">"Quando sai o resultado?"</span><span class="en">"When will results be out?"</span></p>
+              <p class="step__feel">😟 <span class="pt">Ansioso</span><span class="en">Anxious</span></p>
+              <p class="step__opp"><span class="pt">Status do exame no app</span><span class="en">Test status in the app</span></p></li>
+            <li class="step step--pain"><span class="step__n">03</span><h3><span class="pt">Espera o resultado</span><span class="en">Waits for results</span></h3>
+              <p class="step__do"><span class="pt">Liga ou volta ao hospital</span><span class="en">Calls or goes back</span></p>
+              <p class="step__think"><span class="pt">"Por que demora tanto?"</span><span class="en">"Why does it take so long?"</span></p>
+              <p class="step__feel">😣 <span class="pt">Frustrado</span><span class="en">Frustrated</span></p>
+              <p class="step__opp"><span class="pt">Resultados e laudos direto no app</span><span class="en">Results and reports in the app</span></p></li>
+            <li class="step"><span class="step__n">04</span><h3><span class="pt">Retorno ao médico</span><span class="en">Back to the doctor</span></h3>
+              <p class="step__do"><span class="pt">Leva receitas e exames em papel</span><span class="en">Brings paper prescriptions and tests</span></p>
+              <p class="step__think"><span class="pt">"Onde coloquei aquele exame?"</span><span class="en">"Where did I put that test?"</span></p>
+              <p class="step__feel">😕 <span class="pt">Desorganizado</span><span class="en">Disorganised</span></p>
+              <p class="step__opp"><span class="pt">Histórico, receitas e laudos centralizados</span><span class="en">Centralised history, prescriptions and reports</span></p></li>
+            <li class="step"><span class="step__n">05</span><h3><span class="pt">Durante o tratamento</span><span class="en">During treatment</span></h3>
+              <p class="step__do"><span class="pt">Tenta lembrar orientações da equipe</span><span class="en">Tries to remember the team's guidance</span></p>
+              <p class="step__think"><span class="pt">"O que era mesmo para fazer?"</span><span class="en">"What was I supposed to do?"</span></p>
+              <p class="step__feel">😰 <span class="pt">Inseguro</span><span class="en">Unsure</span></p>
+              <p class="step__opp"><span class="pt">Plano terapêutico sempre disponível</span><span class="en">Treatment plan always available</span></p></li>
+            <li class="step"><span class="step__n">06</span><h3><span class="pt">Tem uma dúvida</span><span class="en">Has a question</span></h3>
+              <p class="step__do"><span class="pt">Liga de novo</span><span class="en">Calls again</span></p>
+              <p class="step__think"><span class="pt">"Não tem outro jeito?"</span><span class="en">"Is there no other way?"</span></p>
+              <p class="step__feel">😞 <span class="pt">Sem alternativa</span><span class="en">No alternative</span></p>
+              <p class="step__opp"><span class="pt">WhatsApp para dúvidas rápidas</span><span class="en">WhatsApp for quick questions</span></p></li>
+          </ol>
+        </div>
+        <p class="journey__legend"><span class="legend-dot"></span><span class="pt">Etapas mais críticas · Oportunidade em destaque no rodapé de cada etapa</span><span class="en">Most critical stages · Opportunity highlighted at the bottom of each stage</span></p>
+      </div>
+    </section>
+
+    <!-- ============ 06 ARQUITETURA ============ -->
+    <section class="case-section" id="arquitetura">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>06</span> <span class="pt">Processo · Arquitetura da informação e fluxos</span><span class="en">Process · Information architecture and flows</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Organizado pelo que <em>mais gerava ligações</em></span><span class="en">Organised by what <em>drove the most calls</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">O app do paciente tem quatro áreas. Tudo começa na home, que funciona como um painel de atalhos, e o agendamento, maior causa de ligações, ganhou destaque.</span>
+            <span class="en">The patient app has four areas. Everything starts at the home screen, a shortcut panel, and booking, the main cause of calls, gets the spotlight.</span></p>
+        </header>
+
+        <div class="tree reveal-up" aria-label="Arquitetura do app do paciente">
+          <div class="tree__node tree__node--root">Login <small><span class="pt">biometria ou 2FA</span><span class="en">biometrics or 2FA</span></small></div>
+          <div class="tree__stem"></div>
+          <div class="tree__node tree__node--home"><span class="pt">Home com atalhos</span><span class="en">Home with shortcuts</span></div>
+          <div class="tree__branches">
+            <div class="tree__col tree__col--hl"><span class="tree__node"><span class="pt">Agendamento</span><span class="en">Booking</span></span><span class="tree__leaf"><span class="pt">Consultas</span><span class="en">Appointments</span></span><span class="tree__leaf"><span class="pt">Dúvidas via WhatsApp</span><span class="en">Questions via WhatsApp</span></span></div>
+            <div class="tree__col"><span class="tree__node"><span class="pt">Meus exames</span><span class="en">My tests</span></span><span class="tree__leaf"><span class="pt">Laboratoriais</span><span class="en">Lab</span></span><span class="tree__leaf"><span class="pt">De imagem</span><span class="en">Imaging</span></span><span class="tree__leaf"><span class="pt">Antigos</span><span class="en">Past</span></span></div>
+            <div class="tree__col"><span class="tree__node"><span class="pt">Meu tratamento</span><span class="en">My treatment</span></span><span class="tree__leaf"><span class="pt">Receitas</span><span class="en">Prescriptions</span></span><span class="tree__leaf"><span class="pt">Plano terapêutico</span><span class="en">Treatment plan</span></span></div>
+            <div class="tree__col"><span class="tree__node">Hospital</span><span class="tree__leaf"><span class="pt">Especialidades</span><span class="en">Specialties</span></span><span class="tree__leaf"><span class="pt">Convênios</span><span class="en">Insurance</span></span><span class="tree__leaf"><span class="pt">Contatos</span><span class="en">Contacts</span></span></div>
+          </div>
+        </div>
+
+        <div class="flow">
+          <h3 class="case-h3 reveal-up"><span class="pt">Fluxo principal: agendar uma consulta</span><span class="en">Main flow: booking an appointment</span></h3>
+          <ol class="flow__steps flow__steps--6">
+            <li class="flow__step"><span>1</span><p><span class="pt">Entrar com biometria ou 2FA</span><span class="en">Sign in with biometrics or 2FA</span></p></li>
+            <li class="flow__step"><span>2</span><p><span class="pt">Tocar em "Agendamento online"</span><span class="en">Tap "Online booking"</span></p></li>
+            <li class="flow__step"><span>3</span><p><span class="pt">Escolher "Agendamento de consultas"</span><span class="en">Choose "Book appointments"</span></p></li>
+            <li class="flow__step"><span>4</span><p><span class="pt">Escolher especialidade e médico, com CRM visível</span><span class="en">Choose specialty and doctor, with licence number visible</span></p></li>
+            <li class="flow__step"><span>5</span><p><span class="pt">Escolher data e horário e confirmar</span><span class="en">Pick date and time and confirm</span></p></li>
+            <li class="flow__step"><span>6</span><p><span class="pt">Receber confirmação e lembrete</span><span class="en">Get confirmation and a reminder</span></p></li>
+          </ol>
+        </div>
+
+        <div class="case-grid sides">
+          <h3 class="case-h3 reveal-up"><span class="pt">Dois apps, duas rotinas</span><span class="en">Two apps, two routines</span></h3>
+          <p class="reveal-up"><span class="pt">Além do app do paciente, o médico tem um app direcionado para ele, com acesso aos pacientes e às informações de que precisa no dia a dia. Separar os dois evitou uma interface única cheia de opções que não serviam a nenhum dos públicos.</span>
+            <span class="en">Alongside the patient app, doctors have a dedicated app with access to their patients and the information they need daily. Splitting them avoided a single interface full of options that served neither audience.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 07 WIREFRAMES E TESTE ============ -->
+    <section class="case-section" id="testes">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>07</span> <span class="pt">Processo · Wireframes e teste de usabilidade</span><span class="en">Process · Wireframes and usability testing</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Previsibilidade <em>vale mais</em> que detalhe visual</span><span class="en">Predictability <em>beats</em> visual detail</span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Comecei pela home e pelo fluxo de agendamento, as telas de maior impacto. Como o app seria construído em low-code, desenhei os wireframes já a partir dos componentes da plataforma, validando com os desenvolvedores o que era viável antes de evoluir para a alta fidelidade.</span>
+            <span class="en">I started with the home screen and booking flow, the highest-impact screens. Since the app would be built in low-code, I designed wireframes from the platform's components, validating feasibility with developers before moving to high fidelity.</span></p>
+        </header>
+
+        <div class="test">
+          <!-- Acrescente o número de participantes e as outras tarefas quando tiver os dados -->
+          <p class="reveal-up"><span class="pt">Testei o protótipo navegável com pacientes, pedindo que realizassem tarefas reais sem ajuda.</span>
+            <span class="en">I tested the clickable prototype with patients, asking them to complete real tasks without help.</span></p>
+          <div class="test__row reveal-up">
+            <div><p class="test__k"><span class="pt">Tarefa</span><span class="en">Task</span></p><p><span class="pt">Agendar uma consulta</span><span class="en">Book an appointment</span></p></div>
+            <div><p class="test__k"><span class="pt">O que observei</span><span class="en">What I observed</span></p><p><span class="pt">Alguns participantes hesitaram para encontrar a ação principal da tela</span><span class="en">Some participants hesitated to find the screen's primary action</span></p></div>
+            <div><p class="test__k"><span class="pt">Ajuste feito</span><span class="en">Change made</span></p><p><span class="pt">Mudei a posição de alguns botões, deixando a ação principal sempre no mesmo lugar e em destaque</span><span class="en">I moved some buttons so the primary action is always in the same place and highlighted</span></p></div>
+          </div>
+          <p class="insight reveal-up"><span class="pt">Manter os botões principais sempre na mesma posição deixou o fluxo mais rápido e seguro.</span><span class="en">Keeping primary buttons in the same position made the flow faster and safer.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 DECISÕES ============ -->
+    <section class="case-section" id="decisoes">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>08</span> <span class="pt">Solução · Decisões de design</span><span class="en">Solution · Design decisions</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Um app para <em>todos os perfis</em></span><span class="en">An app for <em>everyone</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Defini diretrizes de acessibilidade baseadas nas WCAG e as apliquei a todas as telas.</span>
+            <span class="en">I defined accessibility guidelines based on WCAG and applied them to every screen.</span></p>
+        </header>
+
+        <div class="a11y">
+          <div class="a11y__item reveal-up"><span class="a11y__k">48 × 48 px</span><h3><span class="pt">Áreas de toque grandes</span><span class="en">Large touch targets</span></h3><p><span class="pt">Para pessoas com dificuldade motora ou tremores.</span><span class="en">For people with motor difficulties or tremors.</span></p></div>
+          <div class="a11y__item reveal-up"><span class="a11y__k">4,5 : 1</span><h3><span class="pt">Contraste AA</span><span class="en">AA contrast</span></h3><p><span class="pt">Texto e fundo com contraste mínimo, para baixa visão.</span><span class="en">Minimum text contrast, for low vision.</span></p></div>
+          <div class="a11y__item reveal-up"><span class="a11y__k">16 px</span><h3><span class="pt">Texto legível e ajustável</span><span class="en">Readable, scalable text</span></h3><p><span class="pt">Fonte base que respeita o aumento de fonte do celular.</span><span class="en">A base size that respects the phone's font scaling.</span></p></div>
+          <div class="a11y__item reveal-up"><span class="a11y__k">Aa + ◎</span><h3><span class="pt">Ícone sempre com texto</span><span class="en">Icons always with text</span></h3><p><span class="pt">Nenhuma ação depende só de um ícone.</span><span class="en">No action relies on an icon alone.</span></p></div>
+          <div class="a11y__item reveal-up"><span class="a11y__k">ARIA</span><h3><span class="pt">Leitores de tela</span><span class="en">Screen readers</span></h3><p><span class="pt">Botões e campos com rótulos descritivos.</span><span class="en">Buttons and fields with descriptive labels.</span></p></div>
+          <div class="a11y__item reveal-up"><span class="a11y__k">ABC</span><h3><span class="pt">Linguagem simples</span><span class="en">Plain language</span></h3><p><span class="pt">Termos do dia a dia no lugar de jargão hospitalar.</span><span class="en">Everyday words instead of hospital jargon.</span></p></div>
+          <div class="a11y__item reveal-up"><span class="a11y__k">1</span><h3><span class="pt">Uma ação principal por tela</span><span class="en">One primary action per screen</span></h3><p><span class="pt">Sempre em destaque e na mesma posição.</span><span class="en">Always highlighted and in the same position.</span></p></div>
+          <div class="a11y__item reveal-up"><span class="a11y__k">!</span><h3><span class="pt">Erros que explicam</span><span class="en">Errors that explain</span></h3><p><span class="pt">Dizem o que aconteceu e o que fazer.</span><span class="en">They say what happened and what to do.</span></p></div>
+        </div>
+
+        <div class="two-cards">
+          <article class="info-card reveal-up">
+            <p class="info-card__label"><span class="pt">Segurança sem atrito</span><span class="en">Frictionless security</span></p>
+            <p><span class="pt">Biometria e autenticação em duas etapas protegem dados de saúde sem obrigar o paciente a decorar senhas. Cada paciente vê apenas o próprio histórico, e o médico acessa os dados pelo app dele, seguindo a LGPD.</span>
+              <span class="en">Biometrics and two-factor authentication protect health data without forcing patients to memorise passwords. Each patient sees only their own history, and doctors access data through their own app, in line with the LGPD.</span></p>
+          </article>
+          <article class="info-card reveal-up">
+            <p class="info-card__label"><span class="pt">Engajamento e adoção</span><span class="en">Engagement and adoption</span></p>
+            <p><span class="pt">Atalhos para o que se repete, onboarding curto, notificações úteis e não invasivas, WhatsApp para dúvidas e o plano terapêutico sempre à mão, com diagnóstico, objetivos e equipe multiprofissional por mês.</span>
+              <span class="en">Shortcuts for repeated tasks, a short onboarding, useful non-intrusive notifications, WhatsApp for questions and the treatment plan always at hand, with diagnosis, goals and multidisciplinary team by month.</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 09 STYLE GUIDE + UI ============ -->
+    <section class="case-section case-section--tint" id="ui">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>09</span> <span class="pt">Solução · Style guide e UI final</span><span class="en">Solution · Style guide and final UI</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Confiança e <em>calma</em></span><span class="en">Trust and <em>calm</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Os azuis da identidade do hospital transmitem segurança e cuidado, e o fundo claro com muito espaço em branco deixa cada tela leve, mesmo para quem está preocupado com a própria saúde.</span>
+            <span class="en">The hospital's blues convey safety and care, and the light background with plenty of white space keeps every screen calm, even for someone worried about their health.</span></p>
+        </header>
+
+        <div class="palette">
+          <div class="swatch reveal-up" style="--sw:#00bcd6"><span class="swatch__chip"></span><p class="swatch__name"><span class="pt">Azul-turquesa · Primária</span><span class="en">Turquoise · Primary</span></p><p class="swatch__hex">#00BCD6</p><p class="swatch__use"><span class="pt">Cabeçalho, ícones e destaques</span><span class="en">Header, icons and highlights</span></p></div>
+          <div class="swatch reveal-up" style="--sw:#0034cf"><span class="swatch__chip"></span><p class="swatch__name"><span class="pt">Azul · Secundária</span><span class="en">Blue · Secondary</span></p><p class="swatch__hex">#0034CF</p><p class="swatch__use"><span class="pt">Botões e ações principais</span><span class="en">Buttons and primary actions</span></p></div>
+          <div class="swatch reveal-up" style="--sw:#4f4f4f"><span class="swatch__chip"></span><p class="swatch__name"><span class="pt">Cinza · Apoio</span><span class="en">Grey · Support</span></p><p class="swatch__hex">#4F4F4F</p><p class="swatch__use"><span class="pt">Textos</span><span class="en">Text</span></p></div>
+          <div class="swatch reveal-up" style="--sw:#fafafa"><span class="swatch__chip"></span><p class="swatch__name"><span class="pt">Cinza-claro · Extra</span><span class="en">Light grey · Extra</span></p><p class="swatch__hex">#FAFAFA</p><p class="swatch__use"><span class="pt">Fundos de tela e cards</span><span class="en">Screen and card backgrounds</span></p></div>
+        </div>
+        <div class="ds">
+          <div class="ds__item reveal-up"><h3><span class="pt">Tipografia</span><span class="en">Typography</span></h3><p><span class="pt">Open Sans: neutra e muito legível em telas pequenas.</span><span class="en">Open Sans: neutral and highly readable on small screens.</span></p>
+            <div class="type-demo" aria-hidden="true"><span class="type-demo__aa">Aa</span><span class="type-demo__info">Open Sans<br><small>Regular · Medium · Semi Bold · Bold</small></span></div></div>
+          <div class="ds__item reveal-up"><h3><span class="pt">Componentes</span><span class="en">Components</span></h3><p><span class="pt">Cards de atalho com ícone e texto, listas com status, botões grandes e campos com rótulo sempre visível.</span><span class="en">Shortcut cards with icon and text, lists with status, large buttons and always-visible field labels.</span></p>
+            <div class="ds__demo" aria-hidden="true"><span class="hs-btn">Entrar</span><span class="hs-chip"><span class="pt">Exame disponível</span><span class="en">Result ready</span></span></div></div>
+          <div class="ds__item reveal-up"><h3><span class="pt">Low-code</span><span class="en">Low-code</span></h3><p><span class="pt">O visual respeita os componentes da plataforma; o esforço foi para estrutura, hierarquia e clareza.</span><span class="en">The visuals respect the platform's components; the effort went into structure, hierarchy and clarity.</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section" id="telas">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>10</span> <span class="pt">Solução · App do paciente</span><span class="en">Solution · Patient app</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Cada tela, <em>uma decisão</em></span><span class="en">Every screen, <em>a decision</em></span></h2>
+        </header>
+
+        <div class="screens">
+          <figure class="screen">
+            <div class="device device--lg media-reveal"><img src="../assets/img/aplicativo-hospital/paciente-login.jpg" alt="Tela de login do paciente" loading="lazy"></div>
+            <figcaption><span class="screen__n">01</span><strong>Login</strong><span class="pt">E-mail e senha no primeiro acesso, biometria nos seguintes. Segurança sem atrito.</span><span class="en">Email and password the first time, biometrics after that. Frictionless security.</span></figcaption>
+          </figure>
+          <figure class="screen">
+            <div class="device device--lg phone-scroll media-reveal"><div class="phone-scroll__screen" data-scroll-shot><img src="../assets/img/aplicativo-hospital/paciente-home.jpg" alt="Home do paciente com atalhos" loading="lazy"></div></div>
+            <figcaption><span class="screen__n">02</span><strong>Home</strong><span class="pt">Atalhos com ícone e texto para exames, agendamento, agenda e histórico. As tarefas mais comuns, a um toque.</span><span class="en">Icon-and-text shortcuts for tests, booking, schedule and history. Common tasks one tap away.</span></figcaption>
+          </figure>
+          <figure class="screen">
+            <div class="device device--lg media-reveal"><img src="../assets/img/aplicativo-hospital/paciente-exames-imagem.jpg" alt="Exames de imagem com data e status" loading="lazy"></div>
+            <figcaption><span class="screen__n">03</span><strong><span class="pt">Meus exames</span><span class="en">My tests</span></strong><span class="pt">Organizados por data, com status ("exame disponível") e atalhos para ver, baixar e compartilhar.</span><span class="en">Organised by date, with status ("result ready") and shortcuts to view, download and share.</span></figcaption>
+          </figure>
+          <figure class="screen">
+            <div class="device device--lg media-reveal"><img src="../assets/img/aplicativo-hospital/paciente-atendimentos.jpg" alt="Lista de atendimentos com status" loading="lazy"></div>
+            <figcaption><span class="screen__n">04</span><strong><span class="pt">Histórico de atendimento</span><span class="en">Visit history</span></strong><span class="pt">Cada atendimento com data, status, especialidade e médico com CRM, e favoritos para achar rápido.</span><span class="en">Each visit with date, status, specialty and doctor's licence number, plus favourites to find it fast.</span></figcaption>
+          </figure>
+          <figure class="screen">
+            <div class="device device--lg media-reveal"><img src="../assets/img/aplicativo-hospital/paciente-atendimento-opcoes.jpg" alt="Opções do atendimento: sumário de alta, exames, plano terapêutico e educação do paciente" loading="lazy"></div>
+            <figcaption><span class="screen__n">05</span><strong><span class="pt">Tudo do atendimento</span><span class="en">Everything about a visit</span></strong><span class="pt">Sumário de alta, exames, plano terapêutico e educação do paciente a partir de um único atendimento.</span><span class="en">Discharge summary, tests, treatment plan and patient education from a single visit.</span></figcaption>
+          </figure>
+          <figure class="screen">
+            <div class="device device--lg media-reveal"><img src="../assets/img/aplicativo-hospital/paciente-receitas.jpg" alt="Minhas receitas com busca" loading="lazy"></div>
+            <figcaption><span class="screen__n">06</span><strong><span class="pt">Minhas receitas</span><span class="en">My prescriptions</span></strong><span class="pt">Busca no topo e cada receita com data, especialidade e médico. Fim das receitas perdidas.</span><span class="en">Search at the top and each prescription with date, specialty and doctor. No more lost prescriptions.</span></figcaption>
+          </figure>
+        </div>
+
+        <header class="case-head apps-doctor">
+          <p class="eyebrow reveal-up"><span>11</span> <span class="pt">Solução · App do médico</span><span class="en">Solution · Doctor app</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">A rotina <em>do médico</em></span><span class="en">The <em>doctor's</em> routine</span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Mesma estrutura, outra identidade: o azul-escuro diferencia o app do médico, com pacientes, prontuário e consulta rápida ao CID-10.</span>
+            <span class="en">Same structure, different identity: dark blue sets the doctor app apart, with patients, medical records and quick ICD-10 lookup.</span></p>
+        </header>
+      </div>
+
+      <div class="mobile-strip" tabindex="0" aria-label="Telas do app do médico">
+        <figure class="device media-reveal"><img src="../assets/img/aplicativo-hospital/medico-login.jpg" alt="Login do médico" loading="lazy"><figcaption>Login</figcaption></figure>
+        <figure class="device media-reveal"><img src="../assets/img/aplicativo-hospital/medico-home.jpg" alt="Home do médico" loading="lazy"><figcaption>Home</figcaption></figure>
+        <figure class="device media-reveal"><img src="../assets/img/aplicativo-hospital/medico-pacientes.jpg" alt="Lista de pacientes" loading="lazy"><figcaption><span class="pt">Pacientes</span><span class="en">Patients</span></figcaption></figure>
+        <figure class="device media-reveal"><img src="../assets/img/aplicativo-hospital/medico-prontuario.jpg" alt="Prontuário do paciente" loading="lazy"><figcaption><span class="pt">Prontuário</span><span class="en">Medical record</span></figcaption></figure>
+        <figure class="device media-reveal"><img src="../assets/img/aplicativo-hospital/medico-cid10.jpg" alt="Consulta ao CID-10" loading="lazy"><figcaption>CID-10</figcaption></figure>
+      </div>
+      <p class="container strip-hint" aria-hidden="true"><span class="pt">Arraste para o lado →</span><span class="en">Swipe sideways →</span></p>
+    </section>
+
+    <!-- ============ 12 RESULTADOS ============ -->
+    <section class="case-section" id="resultados">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>12</span> <span class="pt">Resultados e aprendizados</span><span class="en">Results and learnings</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Quase metade dos agendamentos <em>fora do telefone</em></span><span class="en">Almost half of bookings <em>off the phone</em></span></h2>
+        </header>
+
+        <div class="case-grid">
+          <div class="big-stats">
+            <div class="big-stat reveal-up"><span class="big-stat__num">−<span data-count="48">0</span>%</span><p><span class="pt">nas ligações para agendamento</span><span class="en">in booking phone calls</span></p></div>
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="2">0</span><p><span class="pt">apps publicados e em uso, em 3 meses</span><span class="en">apps live and in use, in 3 months</span></p></div>
+          </div>
+          <div class="case-body">
+            <p class="lead-text reveal-up"><span class="pt">Em 3 meses, o projeto saiu das entrevistas para dois apps publicados, um para pacientes e outro para médicos. Quase metade dos agendamentos deixou de passar pelo telefone: a central desafogou, a equipe ficou livre para casos que precisam de uma pessoa e o paciente saiu da fila de espera.</span>
+              <span class="en">In 3 months, the project went from interviews to two live apps, one for patients and one for doctors. Almost half of bookings no longer went through the phone: the call centre was relieved, staff were free for cases that need a person and patients left the waiting line.</span></p>
+            <p class="reveal-up"><span class="pt">Os pacientes elogiaram a facilidade de uso.</span><span class="en">Patients praised how easy it was to use.</span></p>
+          </div>
+        </div>
+
+        <div class="learnings learnings--4">
+          <article class="learning reveal-up"><span class="learning__n">01</span><h3><span class="pt">Ouvir quem atende</span><span class="en">Listen to the staff</span></h3>
+            <p><span class="pt">A equipe da central mostrou exatamente quais tarefas o app precisava resolver primeiro.</span><span class="en">The call centre team showed exactly which tasks the app had to solve first.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">02</span><h3><span class="pt">Restrição também direciona</span><span class="en">Constraints give direction</span></h3>
+            <p><span class="pt">O low-code me fez concentrar esforço em estrutura, fluxo e usabilidade.</span><span class="en">Low-code made me focus on structure, flow and usability.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">03</span><h3><span class="pt">Acessibilidade é para todos</span><span class="en">Accessibility is for everyone</span></h3>
+            <p><span class="pt">Botões grandes e texto claro ajudaram idosos, mas deixaram o app mais rápido para qualquer pessoa.</span><span class="en">Large buttons and clear text helped older users and made the app faster for everyone.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">04</span><h3><span class="pt">Um canal humano gera confiança</span><span class="en">A human channel builds trust</span></h3>
+            <p><span class="pt">Manter o WhatsApp para dúvidas ajudou o paciente a confiar no app.</span><span class="en">Keeping WhatsApp for questions helped patients trust the app.</span></p></article>
+        </div>
+
+        <div class="next-steps reveal-up">
+          <p class="info-card__label"><span class="pt">Próximos passos para o produto</span><span class="en">Next steps for the product</span></p>
+          <p><span class="pt">Medir a redução de ligações sobre resultados de exames, acompanhar a taxa de faltas em consultas e testar lembretes personalizados para o tratamento contínuo.</span>
+            <span class="en">Measure the drop in calls about test results, track appointment no-show rates and test personalised reminders for ongoing treatment.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMO PROJETO + CONTATO ============ -->
+    <a href="central-do-paciente.html" class="next-project" data-cursor>
+      <div class="container">
+        <p class="eyebrow"><span class="pt">Próximo projeto</span><span class="en">Next project</span></p>
+        <p class="next-project__title">Central do Paciente
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+      </div>
+    </a>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="contact.eyebrow">Contato</p>
+        <h2 class="contact__title">
+          <span class="line"><span class="split" data-i18n="contact.t1">Vamos criar</span></span>
+          <span class="line"><em class="split" data-i18n="contact.t2">algo juntos?</em></span>
+        </h2>
+        <div class="contact__links">
+          <a href="mailto:antunessbrunaa@gmail.com" class="contact__mail magnetic">antunessbrunaa@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span class="year">2026</span> Bruna Antunes</p>
+      <p data-i18n="footer.made">Desenhado com cuidado no Brasil</p>
+      <a href="#" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../js/brand.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

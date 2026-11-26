@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Poupí | Bruna Antunes</title>
+  <meta name="description" content="Projeto: Poupí, app de finanças para casais, da ideia ao app no ar em 5 dias, com entrevistas, benchmark, personas, princípios, design system, acessibilidade e IA no processo, por Bruna Antunes.">
+  <meta property="og:title" content="Poupí | Bruna Antunes">
+  <meta property="og:description" content="Um app de finanças para casais: o que um lança, o outro vê na hora.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') d.setAttribute('lang', 'en');
+      d.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Open+Sans:wght@400;600;700&family=Jost:wght@200&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/case.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name">Poupí</span>
+    <span class="loader__count">0</span>
+  </div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-i18n="cursor.view">Ver projeto</span></div>
+
+  <header class="header">
+    <a href="../index.html" class="logo" aria-label="Bruna Antunes — início">
+      <span class="brand-sign" data-brand-sign="header"></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html" class="nav__link" data-i18n="nav.home">Home</a>
+      <a href="../projetos.html" class="nav__link" data-i18n="nav.work">Projetos</a>
+      <a href="../index.html#sobre" class="nav__link" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" class="nav__link" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro" data-i18n-aria="theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="../index.html" data-i18n="nav.home">Home</a>
+    <a href="../projetos.html" data-i18n="nav.work">Projetos</a>
+    <a href="../index.html#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#contato" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main id="conteudo">
+    <!-- ============ CAPA ============ -->
+    <section class="hero hero--case">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <a href="../projetos.html#produtos" class="back reveal-up">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span class="pt">Todos os projetos</span><span class="en">All projects</span>
+        </a>
+        <p class="eyebrow reveal-up"><span class="pt">Produtos Digitais · Finanças · Produto próprio</span><span class="en">Digital Products · Finance · Own product</span></p>
+        <h1 class="hero__title case__title" aria-label="Poupí">
+          <span class="line"><span class="split">Poupí</span></span>
+        </h1>
+        <p class="case__subtitle reveal-up">
+          <span class="pt">Um app de finanças para casais e famílias: o que um lança, o outro vê na hora. Responde às duas perguntas de todo meio de mês, "quanto sobrou?" e "o que ainda vai cair?".</span>
+          <span class="en">A finance app for couples and families: what one person adds, the other sees instantly. It answers the two mid-month questions, "how much is left?" and "what's still due?".</span>
+        </p>
+        <div class="result-badge reveal-up">
+          <span class="result-badge__num" data-count="5">0</span>
+          <span class="result-badge__label"><span class="pt">dias da ideia ao app no ar</span><span class="en">days from idea to live app</span></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="case__cover media-reveal">
+        <img src="../assets/img/poupi/capa.jpg" alt="Logo do Poupí, um casal de porquinhos com uma moeda, ao lado das telas de Cartões, Início e Poupança">
+      </figure>
+    </div>
+
+    <!-- ============ VISÃO GERAL ============ -->
+    <section class="case-section" id="visao-geral">
+      <div class="container case-grid">
+        <dl class="meta">
+          <div class="meta__item reveal-up"><dt><span class="pt">Tipo</span><span class="en">Type</span></dt>
+            <dd><span class="pt">Produto próprio, da ideia ao app publicado</span><span class="en">Own product, from idea to published app</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Prazo</span><span class="en">Timeline</span></dt><dd><span class="pt">5 dias · 2026</span><span class="en">5 days · 2026</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Ferramentas</span><span class="en">Tools</span></dt>
+            <dd><span class="pt">Figma para design e protótipo, Claude como parceiro de pesquisa, escrita e desenvolvimento</span><span class="en">Figma for design and prototyping, Claude as a partner for research, writing and development</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Plataforma</span><span class="en">Platform</span></dt>
+            <dd><span class="pt">App instalável no iPhone (PWA) e versão desktop</span><span class="en">iPhone-installable app (PWA) and desktop version</span></dd></div>
+          <div class="meta__item reveal-up"><dt>Status</dt><dd><span class="pt">No ar e usado todos os dias</span><span class="en">Live and used every day</span></dd></div>
+        </dl>
+
+        <div class="case-body">
+          <p class="lead-text reveal-up">
+            <span class="pt">Em vez de cada pessoa controlar o seu dinheiro em um app individual, o Poupí cria um ambiente financeiro compartilhado e atualizado em tempo real. Lançar uma despesa leva poucos toques, direto do celular.</span>
+            <span class="en">Instead of each person tracking their money in a personal app, Poupí creates a shared financial space updated in real time. Adding an expense takes a few taps, right from the phone.</span>
+          </p>
+          <div class="role reveal-up">
+            <h2 class="role__label"><span class="pt">Meu papel</span><span class="en">My role</span></h2>
+            <p><span class="pt">Product Designer de ponta a ponta: pesquisa, produto, UX, UI, design system e protótipo, e o app construído com IA.</span>
+              <span class="en">End-to-end Product Designer: research, product, UX, UI, design system and prototype, with the app built alongside AI.</span></p>
+            <ul class="chips"><li><span class="pt">Entrevistas</span><span class="en">Interviews</span></li><li>Benchmark</li><li>Personas</li><li><span class="pt">Arquitetura</span><span class="en">Architecture</span></li><li>Design System</li><li><span class="pt">Acessibilidade</span><span class="en">Accessibility</span></li><li><span class="pt">IA no processo</span><span class="en">AI in the process</span></li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 ORIGEM ============ -->
+    <section class="case-section" id="problema">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>01</span> <span class="pt">A origem</span><span class="en">The origin</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Uma dor <em>de casa</em></span><span class="en">A pain <em>from home</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Eu e minha esposa tentávamos organizar as finanças do casal, mas os apps do mercado são feitos para uma pessoa só. Uma de nós lançava tudo, e a outra ficava sem saber o que estava acontecendo. Isso gerava perguntas repetidas:</span>
+            <span class="en">My wife and I were trying to organise our finances, but market apps are built for one person. One of us logged everything, and the other was left in the dark. That led to the same questions over and over:</span></p>
+        </header>
+
+        <div class="learnings learnings--4">
+          <article class="learning reveal-up"><span class="learning__n">01</span><h3><span class="pt">"A conta de luz já foi paga?"</span><span class="en">"Has the electricity bill been paid?"</span></h3></article>
+          <article class="learning reveal-up"><span class="learning__n">02</span><h3><span class="pt">"Quando vence o cartão?"</span><span class="en">"When is the card due?"</span></h3></article>
+          <article class="learning reveal-up"><span class="learning__n">03</span><h3><span class="pt">"Quanto falta daquela compra parcelada?"</span><span class="en">"How much is left on that instalment purchase?"</span></h3></article>
+          <article class="learning reveal-up"><span class="learning__n">04</span><h3><span class="pt">"Quanto a gente já tem guardado?"</span><span class="en">"How much have we saved?"</span></h3></article>
+        </div>
+
+        <div class="statements">
+          <div class="statement reveal-up">
+            <p class="statement__label"><span class="pt">O problema</span><span class="en">The problem</span></p>
+            <p class="statement__text"><span class="pt">A informação existia, mas ficava presa no celular de uma pessoa.</span><span class="en">The information existed, but it was stuck on one person's phone.</span></p>
+          </div>
+          <div class="statement statement--accent reveal-up">
+            <p class="statement__label"><span class="pt">Pergunta que guiou o projeto</span><span class="en">Guiding question</span></p>
+            <p class="statement__text"><span class="pt">Como fazer as duas pessoas do casal acompanharem a mesma vida financeira, ao mesmo tempo, sem esforço?</span><span class="en">How can both people in a couple follow the same financial life, at the same time, effortlessly?</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 PESQUISA ============ -->
+    <section class="case-section" id="pesquisa">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>02</span> <span class="pt">Processo · Entrevistas</span><span class="en">Process · Interviews</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">A dor era <em>só nossa?</em></span><span class="en">Was the pain <em>just ours?</em></span></h2>
+        </header>
+        <div class="case-grid">
+          <div class="big-stats">
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="3">0</span><p><span class="pt">casais que dividem as despesas da casa</span><span class="en">couples who share household costs</span></p></div>
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="6">0</span><p><span class="pt">pessoas ouvidas, primeiro sozinhas e depois com o parceiro</span><span class="en">people heard, first alone and then with their partner</span></p></div>
+          </div>
+          <div class="case-body">
+            <p class="reveal-up"><span class="pt">Ouvir cada pessoa sozinha e depois junto com o parceiro ou a parceira permitiu comparar como cada um enxergava a mesma vida financeira. O roteiro passou por como o casal organiza o dinheiro, que ferramentas usa, como fica sabendo dos gastos do outro, contas atrasadas ou pagas duas vezes, cartões e parcelas, e metas em conjunto.</span>
+              <span class="en">Hearing each person alone and then with their partner made it possible to compare how each saw the same financial life. The script covered how the couple organises money, which tools they use, how they hear about the other's spending, late or double-paid bills, cards and instalments, and shared goals.</span></p>
+            <div class="kv">
+              <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Acompanhar</span><span class="en">Keeping up</span></p>
+                <p><strong><span class="pt">"Eu lanço tudo no meu app, mas ele nunca abre. Acabo mandando print no WhatsApp."</span><span class="en">"I log everything in my app, but he never opens it. I end up sending screenshots on WhatsApp."</span></strong></p></div>
+              <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Contas</span><span class="en">Bills</span></p>
+                <p><strong><span class="pt">"Já pagamos a internet duas vezes porque cada um achou que o outro tinha esquecido."</span><span class="en">"We've paid the internet twice because each of us thought the other had forgotten."</span></strong></p></div>
+              <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Cartões</span><span class="en">Cards</span></p>
+                <p><strong><span class="pt">"Com três cartões e um monte de parcelas, eu nunca sei quanto da fatura já está comprometido."</span><span class="en">"With three cards and lots of instalments, I never know how much of the bill is already committed."</span></strong></p></div>
+            </div>
+          </div>
+        </div>
+
+        <blockquote class="testimonial testimonial--sm reveal-up">
+          <p class="testimonial__text"><span class="pt">"Se eu perguntar agora quanto vocês ainda têm para pagar este mês, você sabe responder sem perguntar para o seu parceiro?"</span><span class="en">"If I asked you now how much you still have to pay this month, could you answer without asking your partner?"</span></p>
+          <p class="testimonial__who"><span class="pt">A pergunta que mais revelou: nenhum dos 6 entrevistados conseguiu responder com segurança.</span><span class="en">The most revealing question: none of the 6 interviewees could answer with confidence.</span></p>
+        </blockquote>
+
+        <h3 class="case-h3 reveal-up qa-title"><span class="pt">O que aprendemos</span><span class="en">What we learned</span></h3>
+        <div class="learnings learnings--4">
+          <article class="learning reveal-up"><span class="learning__n">01</span><h3><span class="pt">Sempre há quem cuida</span><span class="en">Someone always manages</span></h3>
+            <p><span class="pt">Uma pessoa cuida das contas e a outra acompanha de longe. O app precisava servir as duas.</span><span class="en">One person handles the bills and the other follows from afar. The app had to serve both.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">02</span><h3><span class="pt">Apps individuais não resolvem</span><span class="en">Personal apps don't solve it</span></h3>
+            <p><span class="pt">Planilhas e apps de uma pessoa deixam a informação com quem lançou.</span><span class="en">Spreadsheets and single-user apps keep the information with whoever logged it.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">03</span><h3><span class="pt">O medo é a surpresa</span><span class="en">The fear is surprise</span></h3>
+            <p><span class="pt">Não é gastar, é ser pego por uma conta vencida ou uma fatura maior que o esperado.</span><span class="en">It's not spending, it's being caught out by an overdue bill or a bigger statement.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">04</span><h3><span class="pt">Parcelas são o ponto cego</span><span class="en">Instalments are the blind spot</span></h3>
+            <p><span class="pt">Ninguém sabia quanto da renda dos próximos meses já estava comprometido.</span><span class="en">Nobody knew how much of the coming months' income was already committed.</span></p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 BENCHMARK ============ -->
+    <section class="case-section" id="benchmark">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>03</span> <span class="pt">Processo · Benchmark</span><span class="en">Process · Benchmark</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Padrões que as pessoas <em>já conhecem</em></span><span class="en">Patterns people <em>already know</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Analisei apps de finanças populares no Brasil e interfaces de bancos digitais. O objetivo não era copiar cores, mas entender padrões de organização e leitura.</span>
+            <span class="en">I analysed popular Brazilian finance apps and digital-bank interfaces. The goal wasn't to copy colours but to understand organisation and reading patterns.</span></p>
+        </header>
+
+        <div class="bt">
+          <div class="bt__row bt__row--head" aria-hidden="true"><span><span class="pt">Referência</span><span class="en">Reference</span></span><span><span class="pt">O que deixei de fora</span><span class="en">What I left out</span></span><span><span class="pt">O que aproveitei</span><span class="en">What I kept</span></span></div>
+          <div class="bt__row reveal-up"><strong>Mobills</strong><p class="bt__old"><span class="pt">Gradientes e fundo azul saturado em tela inteira</span><span class="en">Gradients and full-screen saturated blue</span></p><p class="bt__new"><span class="pt">Seletor de mês no cabeçalho, saldo grande no topo, lista por dia e botão + central</span><span class="en">Month picker in the header, big balance on top, list by day and central + button</span></p></div>
+          <div class="bt__row reveal-up"><strong><span class="pt">Mobills (lançamentos)</span><span class="en">Mobills (entries)</span></strong><p class="bt__old"><span class="pt">Gráfico de rosca para categorias</span><span class="en">Doughnut chart for categories</span></p><p class="bt__new"><span class="pt">Ícone redondo da categoria e parcela indicada como "4/10"</span><span class="en">Round category icon and instalment shown as "4/10"</span></p></div>
+          <div class="bt__row reveal-up"><strong><span class="pt">Dashboard de gráficos</span><span class="en">Chart dashboard</span></strong><p class="bt__old"><span class="pt">Rosca com muitas fatias e menus decorativos</span><span class="en">Many-slice doughnut and decorative menus</span></p><p class="bt__new"><span class="pt">Cards brancos com título forte e receitas x despesas lado a lado</span><span class="en">White cards with strong titles and income vs expenses side by side</span></p></div>
+          <div class="bt__row reveal-up"><strong><span class="pt">Banco digital</span><span class="en">Digital bank</span></strong><p class="bt__old"><span class="pt">Tema escuro neon e efeitos de vidro</span><span class="en">Neon dark theme and glass effects</span></p><p class="bt__new"><span class="pt">Centavos menores, grade 2×2 de indicadores e olho para ocultar valores</span><span class="en">Smaller cents, a 2×2 indicator grid and an eye icon to hide amounts</span></p></div>
+          <div class="bt__row reveal-up"><strong>MoneyCare</strong><p class="bt__old"><span class="pt">Cores saturadas, gradientes e sombras pesadas</span><span class="en">Saturated colours, gradients and heavy shadows</span></p><p class="bt__new"><span class="pt">Status por cor sempre com um indicador, datas em destaque</span><span class="en">Colour status always paired with an indicator, highlighted dates</span></p></div>
+        </div>
+
+        <div class="statements">
+          <div class="statement statement--accent reveal-up">
+            <p class="statement__label"><span class="pt">Principal achado</span><span class="en">Key finding</span></p>
+            <p class="statement__text"><span class="pt">Nenhuma referência resolvia o uso a dois. Todas partiam de uma conta individual, e o compartilhamento era um recurso escondido. No Poupí, o compartilhamento é a base do produto.</span><span class="en">No reference solved shared use. All started from an individual account, with sharing as a hidden feature. In Poupí, sharing is the foundation of the product.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 PERSONAS ============ -->
+    <section class="case-section" id="personas">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>04</span> <span class="pt">Processo · Personas</span><span class="en">Process · Personas</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Quem <em>organiza</em> e quem <em>acompanha</em></span><span class="en">Who <em>organises</em> and who <em>follows</em></span></h2>
+        </header>
+        <div class="personas3 personas3--2">
+          <article class="persona3 reveal-up">
+            <span class="persona3__icon" aria-hidden="true">📊</span>
+            <h3><span class="pt">Mariana, a organizadora</span><span class="en">Mariana, the organiser</span></h3>
+            <p class="persona3__k"><span class="pt">Quem é</span><span class="en">Who she is</span></p>
+            <p><span class="pt">34 anos, analista de RH. Paga os boletos, controla os cartões e guarda para a reserva, com uma planilha e um app que só ela usa.</span><span class="en">34, HR analyst. Pays the bills, manages the cards and saves for the emergency fund, with a spreadsheet and an app only she uses.</span></p>
+            <p class="persona3__k"><span class="pt">Objetivos</span><span class="en">Goals</span></p>
+            <p><span class="pt">Saber quanto sobra no mês, não atrasar contas e juntar para a viagem dos sonhos.</span><span class="en">Know what's left each month, never miss a bill and save for a dream trip.</span></p>
+            <p class="persona3__k"><span class="pt">Frustração</span><span class="en">Frustration</span></p>
+            <p><span class="pt">Sente que carrega a vida financeira sozinha e precisa repassar tudo por mensagem.</span><span class="en">Feels she carries the finances alone and has to relay everything by message.</span></p>
+            <p class="persona3__a"><span class="pt">"Eu queria que ele abrisse o celular e visse a mesma coisa que eu vejo."</span><span class="en">"I wish he'd open his phone and see the same thing I see."</span></p>
+          </article>
+          <article class="persona3 reveal-up">
+            <span class="persona3__icon" aria-hidden="true">⏱️</span>
+            <h3><span class="pt">Lucas, o acompanhante</span><span class="en">Lucas, the follower</span></h3>
+            <p class="persona3__k"><span class="pt">Quem é</span><span class="en">Who he is</span></p>
+            <p><span class="pt">36 anos, técnico de manutenção em turnos. Divide as despesas, mas deixa a organização com a esposa e consulta o app do banco.</span><span class="en">36, shift maintenance technician. Shares the costs but leaves the organising to his wife and checks his bank app.</span></p>
+            <p class="persona3__k"><span class="pt">Objetivos</span><span class="en">Goals</span></p>
+            <p><span class="pt">Saber rápido se pode fazer uma compra e se alguma conta vence logo.</span><span class="en">Quickly know whether he can buy something and whether a bill is due soon.</span></p>
+            <p class="persona3__k"><span class="pt">Frustração</span><span class="en">Frustration</span></p>
+            <p><span class="pt">Sem tempo para planilhas, esquece de avisar quando passa o cartão. Usa o celular nos intervalos.</span><span class="en">No time for spreadsheets, forgets to mention card purchases. Uses his phone on breaks.</span></p>
+            <p class="persona3__a"><span class="pt">"Só quero saber se está tudo em dia e quanto posso gastar."</span><span class="en">"I just want to know everything's up to date and how much I can spend."</span></p>
+          </article>
+        </div>
+        <div class="statements">
+          <div class="statement reveal-up">
+            <p class="statement__label"><span class="pt">O desafio de design</span><span class="en">The design challenge</span></p>
+            <p class="statement__text"><span class="pt">O mesmo app precisava ser completo para a Mariana e simples para o Lucas: controle e detalhes para uma, resposta rápida e lançamento fácil para o outro.</span><span class="en">The same app had to be complete for Mariana and simple for Lucas: control and detail for one, a quick answer and easy logging for the other.</span></p>
+          </div>
+          <div class="statement statement--accent reveal-up">
+            <p class="statement__label"><span class="pt">Como poderíamos…</span><span class="en">How might we…</span></p>
+            <p class="statement__text"><span class="pt">fazer as duas pessoas de um casal acompanharem a mesma vida financeira, em tempo real, sem que uma precise repassar tudo para a outra?</span><span class="en">help both people in a couple follow the same financial life, in real time, without one relaying everything to the other?</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 PRINCÍPIOS ============ -->
+    <section class="case-section" id="principios">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>05</span> <span class="pt">Definição · Princípios do produto</span><span class="en">Definition · Product principles</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Cinco regras para <em>todas as decisões</em></span><span class="en">Five rules for <em>every decision</em></span></h2>
+        </header>
+        <div class="decisions">
+          <ul>
+            <li class="reveal-up"><strong><span class="pt">01 · Um ambiente, duas pessoas</span><span class="en">01 · One space, two people</span></strong><span class="pt">Tudo o que um lança aparece para o outro na hora, sem atualizar a tela.</span><span class="en">Everything one person logs appears for the other instantly, with no refresh.</span></li>
+            <li class="reveal-up"><strong><span class="pt">02 · Responder antes de detalhar</span><span class="en">02 · Answer before detail</span></strong><span class="pt">A primeira tela responde "quanto sobrou?" e "o que ainda vai cair?" antes de qualquer lista.</span><span class="en">The first screen answers "what's left?" and "what's still due?" before any list.</span></li>
+            <li class="reveal-up"><strong><span class="pt">03 · Lançar em poucos toques</span><span class="en">03 · Log in a few taps</span></strong><span class="pt">Um botão + sempre à mão e formulários curtos, na ordem em que a pessoa pensa.</span><span class="en">A + button always at hand and short forms, in the order people think.</span></li>
+            <li class="reveal-up"><strong><span class="pt">04 · Nada de surpresas</span><span class="en">04 · No surprises</span></strong><span class="pt">Status de pagamento claro, aviso de contas que vencem amanhã e parcelas futuras sempre visíveis.</span><span class="en">Clear payment status, alerts for bills due tomorrow and future instalments always visible.</span></li>
+            <li class="reveal-up"><strong><span class="pt">05 · Confiança e privacidade</span><span class="en">05 · Trust and privacy</span></strong><span class="pt">Valores ocultos com um toque, e notificações que nunca mostram valores na tela de bloqueio.</span><span class="en">Amounts hidden with one tap, and notifications that never show amounts on the lock screen.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 PROCESSO ============ -->
+    <section class="case-section" id="processo">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>06</span> <span class="pt">Processo em 5 dias</span><span class="en">A 5-day process</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Da ideia ao app no ar <em>em cinco dias</em></span><span class="en">From idea to live app <em>in five days</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Fiz o projeto sozinha, com o Figma para o design e o protótipo e o Claude como parceiro em todas as etapas: organizar a pesquisa, revisar textos, calcular contraste e transformar o design em um app funcionando. O ritmo só foi possível porque o design veio antes do código: com princípios, fluxos e design system definidos, quase nada precisou ser refeito.</span>
+            <span class="en">I built it solo, with Figma for design and prototyping and Claude as a partner at every step: organising research, reviewing copy, calculating contrast and turning the design into a working app. The pace was only possible because design came before code: with principles, flows and the design system defined, almost nothing had to be redone.</span></p>
+        </header>
+        <div class="flow">
+          <ol class="flow__steps flow__steps--6">
+            <li class="flow__step"><span>1</span><p><span class="pt">Descoberta: entrevistas, benchmark e personas</span><span class="en">Discovery: interviews, benchmark and personas</span></p></li>
+            <li class="flow__step"><span>2</span><p><span class="pt">Definição: princípios, arquitetura, fluxos e wireframes</span><span class="en">Definition: principles, architecture, flows and wireframes</span></p></li>
+            <li class="flow__step"><span>3</span><p><span class="pt">Design: marca, design system no Figma e protótipo</span><span class="en">Design: brand, Figma design system and prototype</span></p></li>
+            <li class="flow__step"><span>4</span><p><span class="pt">Construção com o Claude: tempo real, cartões e poupança</span><span class="en">Build with Claude: real time, cards and savings</span></p></li>
+            <li class="flow__step"><span>5</span><p><span class="pt">Lançamento: avisos, app no iPhone e primeiro uso real</span><span class="en">Launch: alerts, iPhone app and first real use</span></p></li>
+            <li class="flow__step"><span>+</span><p><span class="pt">Depois: iteração com o uso diário do casal</span><span class="en">After: iteration from the couple's daily use</span></p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 07 ARQUITETURA E FLUXOS ============ -->
+    <section class="case-section" id="arquitetura">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>07</span> <span class="pt">Definição · Arquitetura e fluxos</span><span class="en">Definition · Architecture and flows</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Organizado pelas <em>perguntas do casal</em></span><span class="en">Organised by the <em>couple's questions</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">No celular, as quatro áreas mais usadas ficam na barra inferior e o restante em Mais. No desktop, as sete áreas aparecem em uma barra lateral.</span>
+            <span class="en">On mobile, the four most-used areas sit in the bottom bar and the rest under More. On desktop, all seven areas appear in a sidebar.</span></p>
+        </header>
+        <div class="kv kv--wide">
+          <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Início</span><span class="en">Home</span></p><p><span class="pt">Quanto sobrou este mês? O que ainda vai cair?</span><span class="en">What's left this month? What's still due?</span></p></div>
+          <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Receitas</span><span class="en">Income</span></p><p><span class="pt">Quanto entrou e de onde veio?</span><span class="en">How much came in and from where?</span></p></div>
+          <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Despesas</span><span class="en">Expenses</span></p><p><span class="pt">O que já foi pago e o que ainda vence?</span><span class="en">What's paid and what's still due?</span></p></div>
+          <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Cartões</span><span class="en">Cards</span></p><p><span class="pt">Quanto está na fatura e quais parcelas ainda faltam?</span><span class="en">What's on the statement and which instalments remain?</span></p></div>
+          <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Poupança</span><span class="en">Savings</span></p><p><span class="pt">Quanto temos guardado?</span><span class="en">How much have we saved?</span></p></div>
+          <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Relatórios</span><span class="en">Reports</span></p><p><span class="pt">Para onde o dinheiro está indo?</span><span class="en">Where is the money going?</span></p></div>
+          <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Configurações</span><span class="en">Settings</span></p><p><span class="pt">Família, cartões, categorias, notificações e tema</span><span class="en">Family, cards, categories, notifications and theme</span></p></div>
+        </div>
+
+        <div class="flow">
+          <h3 class="case-h3 reveal-up"><span class="pt">Fluxo 1: entrar como casal</span><span class="en">Flow 1: joining as a couple</span></h3>
+          <ol class="flow__steps flow__steps--4">
+            <li class="flow__step"><span>1</span><p><span class="pt">A primeira pessoa cria a conta e o ambiente da família</span><span class="en">The first person creates an account and the family space</span></p></li>
+            <li class="flow__step"><span>2</span><p><span class="pt">O app gera um código de convite</span><span class="en">The app generates an invite code</span></p></li>
+            <li class="flow__step"><span>3</span><p><span class="pt">A segunda pessoa cria a conta e entra com o código</span><span class="en">The second person signs up and joins with the code</span></p></li>
+            <li class="flow__step"><span>4</span><p><span class="pt">Os dois veem o mesmo ambiente, em tempo real (até 4 pessoas)</span><span class="en">Both see the same space in real time (up to 4 people)</span></p></li>
+          </ol>
+        </div>
+        <div class="flow">
+          <h3 class="case-h3 reveal-up"><span class="pt">Fluxo 2: lançar um gasto</span><span class="en">Flow 2: logging an expense</span></h3>
+          <ol class="flow__steps flow__steps--4">
+            <li class="flow__step"><span>1</span><p><span class="pt">O botão + abre: Receita, Despesa ou Compra no cartão</span><span class="en">The + button opens: Income, Expense or Card purchase</span></p></li>
+            <li class="flow__step"><span>2</span><p><span class="pt">O formulário sobe como uma gaveta, ao alcance do polegar</span><span class="en">The form slides up as a sheet, within thumb reach</span></p></li>
+            <li class="flow__step"><span>3</span><p><span class="pt">Valor, descrição, categoria e data, nessa ordem</span><span class="en">Amount, description, category and date, in that order</span></p></li>
+            <li class="flow__step"><span>4</span><p><span class="pt">Uma mensagem confirma, e avisa se caiu em outro mês</span><span class="en">A message confirms, and says if it landed in another month</span></p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 UI FINAL ============ -->
+    <section class="case-section case-section--tint" id="telas">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>08</span> <span class="pt">Solução · Funcionalidades e UI</span><span class="en">Solution · Features and UI</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">A resposta <em>em uma olhada</em></span><span class="en">The answer <em>at a glance</em></span></h2>
+        </header>
+
+        <div class="ux-block ux-block--phone">
+          <figure class="phone-video reveal-up">
+            <video src="../assets/img/poupi/poupi-motion.mp4" poster="../assets/img/poupi/tela-inicio.webp" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo de apresentação do Poupí passando pelas telas do app"></video>
+          </figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">O app em movimento</span><span class="en">The app in motion</span></strong><span class="pt">Início, lançamento, cartões, lembretes, família, poupança, relatórios e tema escuro, em 38 segundos.</span><span class="en">Home, logging, cards, reminders, family, savings, reports and dark theme, in 38 seconds.</span></li>
+          </ul>
+        </div>
+
+        <div class="ux-block ux-block--phone">
+          <figure class="phone-shot reveal-up"><img src="../assets/img/poupi/tela-inicio.webp" alt="Tela Início com saldo do mês, quatro indicadores, poupança e despesas por categoria" width="598" height="1253" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Início: ordem fixa</span><span class="en">Home: a fixed order</span></strong><span class="pt">Saldo do mês em destaque, verde se positivo e vermelho se negativo, com receitas menos despesas e a comparação com o mês anterior. O Lucas tem a resposta em segundos.</span><span class="en">Month balance up front, green if positive and red if negative, with income minus expenses and a comparison with last month. Lucas gets his answer in seconds.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Indicadores que viram atalhos</span><span class="en">Indicators that act as shortcuts</span></strong><span class="pt">Receitas, despesas, cartões e pendentes. Tocar no número leva aos detalhes do mesmo mês.</span><span class="en">Income, expenses, cards and pending. Tapping a number opens that month's details.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Detalhe para quem quer</span><span class="en">Detail for those who want it</span></strong><span class="pt">Descendo a tela, a Mariana encontra a poupança, as despesas por categoria e as últimas movimentações.</span><span class="en">Scrolling down, Mariana finds savings, expenses by category and recent activity.</span></li>
+          </ul>
+        </div>
+
+        <div class="ux-block ux-block--phone">
+          <figure class="phone-shot reveal-up"><img src="../assets/img/poupi/tela-lancar.webp" alt="Gaveta Nova despesa com valor, descrição e categorias" width="598" height="1253" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Lançar em segundos</span><span class="en">Log in seconds</span></strong><span class="pt">A gaveta sobe da parte de baixo, com o valor primeiro e as categorias em ícones grandes.</span><span class="en">The sheet rises from the bottom, with the amount first and categories as big icons.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Campos de 16 px</span><span class="en">16px fields</span></strong><span class="pt">Para o iPhone não dar zoom ao tocar no campo.</span><span class="en">So the iPhone doesn't zoom in when a field is tapped.</span></li>
+          </ul>
+        </div>
+
+        <div class="ux-block ux-block--phone">
+          <figure class="phone-shot reveal-up"><img src="../assets/img/poupi/tela-cartoes.webp" alt="Tela Cartões com fatura do mês e compras parceladas" width="598" height="1253" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Parcelas sem ponto cego</span><span class="en">Instalments with no blind spot</span></strong><span class="pt">Cada compra mostra a parcela atual, como 3/10, e quantas faltam. Nos totais do mês entra só a parcela, nunca o valor inteiro.</span><span class="en">Each purchase shows the current instalment, like 3/10, and how many remain. Monthly totals include only the instalment, never the full amount.</span></li>
+            <li class="reveal-up"><strong><span class="pt">A cor do banco</span><span class="en">The bank's colour</span></strong><span class="pt">Cada cartão tem a cor do banco, e a fatura tem status: aberta, fechada, vencida ou paga. Cartão com histórico é arquivado, nunca apagado.</span><span class="en">Each card uses its bank's colour, and the statement has a status: open, closed, overdue or paid. Cards with history are archived, never deleted.</span></li>
+          </ul>
+        </div>
+
+        <h3 class="screen-group reveal-up"><span>+</span> <span class="pt">Lembretes, família, poupança e relatórios</span><span class="en">Reminders, family, savings and reports</span></h3>
+        <div class="app-row">
+          <figure class="reveal-up"><img src="../assets/img/poupi/tela-lembrete.webp" alt="Notificação Contas vencendo amanhã sobre a lista de despesas" width="598" height="1253" loading="lazy"><figcaption><span class="pt">Avisos sem valores</span><span class="en">Alerts without amounts</span></figcaption></figure>
+          <figure class="reveal-up"><img src="../assets/img/poupi/tela-familia.webp" alt="Despesas com o card Família, quatro pessoas sincronizadas em tempo real" width="598" height="1253" loading="lazy"><figcaption><span class="pt">Quem fez o quê</span><span class="en">Who did what</span></figcaption></figure>
+          <figure class="reveal-up"><img src="../assets/img/poupi/tela-poupanca.webp" alt="Tela Poupança com total guardado, entradas e retiradas" width="598" height="1253" loading="lazy"><figcaption><span class="pt">Poupança do casal</span><span class="en">Couple's savings</span></figcaption></figure>
+          <figure class="reveal-up"><img src="../assets/img/poupi/tela-relatorios.webp" alt="Relatórios com despesas por categoria em barras e receitas x despesas" width="598" height="1253" loading="lazy"><figcaption><span class="pt">Relatórios em barras</span><span class="en">Bar-chart reports</span></figcaption></figure>
+        </div>
+
+        <div class="decisions">
+          <ul>
+            <li class="reveal-up"><strong><span class="pt">"Já foi paga?" sem perguntar</span><span class="en">"Is it paid?" without asking</span></strong><span class="pt">Toda despesa mostra o status com ícone e texto, nunca só com cor: Pago, Vence 20/11 ou Venceu 07/11.</span><span class="en">Every expense shows its status with an icon and text, never colour alone: Paid, Due 20/11 or Overdue 07/11.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Aviso de contas que vencem amanhã</span><span class="en">Alerts for bills due tomorrow</span></strong><span class="pt">Todo dia às 9h, as duas pessoas recebem os nomes das contas, sem valores, para proteger a tela de bloqueio. Só é ativado quando a pessoa pede.</span><span class="en">Every day at 9am, both people get the bill names, without amounts, to protect the lock screen. It's only enabled when requested.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Contas que se repetem</span><span class="en">Recurring bills</span></strong><span class="pt">Ao editar ou excluir uma recorrente, o app pergunta: só este mês ou este e os próximos. Ninguém apaga o ano inteiro sem querer.</span><span class="en">When editing or deleting a recurring bill, the app asks: this month only, or this and future ones. Nobody wipes the whole year by accident.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Poupança fora do saldo</span><span class="en">Savings outside the balance</span></strong><span class="pt">Cada depósito ou retirada tem justificativa e quem fez. Guardar não é gastar, e o saldo guardado nunca fica negativo.</span><span class="en">Each deposit or withdrawal has a reason and who made it. Saving isn't spending, and the saved balance never goes negative.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Quem fez o quê</span><span class="en">Who did what</span></strong><span class="pt">Cada pessoa tem avatar com inicial e cor própria, e as listas filtram por pessoa. Não é para vigiar, é para evitar perguntas.</span><span class="en">Each person has an initial avatar and their own colour, and lists filter by person. It's not surveillance, it's fewer questions.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Estados pensados com cuidado</span><span class="en">Carefully designed states</span></strong><span class="pt">Erro mostra "—", nunca R$ 0,00. Sem internet, uma faixa avisa e nada fica "salvando" para sempre. Telas vazias explicam o que fazer.</span><span class="en">Errors show "—", never R$ 0.00. Offline, a banner warns and nothing stays "saving" forever. Empty screens explain what to do.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 09 DESIGN SYSTEM ============ -->
+    <section class="case-section" id="ui">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>09</span> <span class="pt">Design system e acessibilidade</span><span class="en">Design system and accessibility</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Acolhedor, leve e <em>confiável</em></span><span class="en">Warm, light and <em>trustworthy</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">A logo é um casal de porquinhos com uma moeda: o produto é sobre guardar dinheiro, e sobre fazer isso a dois. Dela saiu a personalidade do app: fundo creme, texto ameixa escuro e o azul da marca nas ações. Todo o sistema foi documentado em um guia único, com tokens, componentes, padrões de tela e um registro de decisões com data e motivo.</span>
+            <span class="en">The logo is a pair of piggy banks with a coin: the product is about saving money, and doing it together. It set the app's personality: cream background, dark plum text and brand blue for actions. The whole system is documented in a single guide, with tokens, components, screen patterns and a decision log with date and reason.</span></p>
+        </header>
+        <div class="poupi-brand reveal-up">
+          <img src="../assets/img/poupi/logo.svg" alt="Logo do Poupí: um casal de porquinhos com uma moeda" width="320" height="320" loading="lazy">
+          <figure class="phone-shot"><img src="../assets/img/poupi/tela-escuro.webp" alt="Tela Início no tema escuro com os valores ocultos" width="598" height="1253" loading="lazy"><figcaption><span class="pt">Tema escuro e valores ocultos</span><span class="en">Dark theme and hidden amounts</span></figcaption></figure>
+        </div>
+        <div class="mini-palette mini-palette--6 reveal-up" aria-label="Paleta">
+          <span class="mini-palette__light" style="--sw:#faf6f1"><b>#FAF6F1</b><i class="pt">Creme · fundo</i><i class="en">Cream · background</i></span>
+          <span style="--sw:#2a1b27"><b>#2A1B27</b><i class="pt">Ameixa · texto</i><i class="en">Plum · text</i></span>
+          <span style="--sw:#3f5be6"><b>#3F5BE6</b><i class="pt">Azul · ações</i><i class="en">Blue · actions</i></span>
+          <span style="--sw:#16a34a"><b>#16A34A</b><i class="pt">Verde · receita</i><i class="en">Green · income</i></span>
+          <span style="--sw:#dc2626"><b>#DC2626</b><i class="pt">Vermelho · despesa</i><i class="en">Red · expense</i></span>
+          <span style="--sw:#d97706"><b>#D97706</b><i class="pt">Laranja · pendente</i><i class="en">Orange · pending</i></span>
+        </div>
+        <div class="ds">
+          <div class="ds__item reveal-up"><h3><span class="pt">Tipografia</span><span class="en">Typography</span></h3><p><span class="pt">Inter, com números tabulares para os valores ficarem alinhados nas colunas, e centavos menores nos destaques.</span><span class="en">Inter, with tabular figures so amounts line up in columns, and smaller cents in highlights.</span></p>
+            <div class="type-demo" aria-hidden="true"><span class="type-demo__aa" style="font-family:Inter,sans-serif">R$ 5.200<small style="font-size:.5em">,00</small></span></div></div>
+          <div class="ds__item reveal-up"><h3><span class="pt">Cores com um só sentido</span><span class="en">Colours with one meaning</span></h3><p><span class="pt">Verde e vermelho só significam receita e despesa. Nenhum outro elemento usa essas cores.</span><span class="en">Green and red only ever mean income and expense. Nothing else uses them.</span></p>
+            <div class="ds__demo" aria-hidden="true"><span class="tk-btn" style="--b:#16a34a">✓ Pago</span><span class="tk-btn" style="--b:#d97706">◷ Vence 20/11</span><span class="tk-btn" style="--b:#dc2626">! Venceu 07/11</span></div></div>
+          <div class="ds__item reveal-up"><h3><span class="pt">Raios e temas</span><span class="en">Radii and themes</span></h3><p><span class="pt">Raios de 8, 12, 16 e 20 px, de chips a modais. Tema claro, escuro ou automático, trocado por um único ícone.</span><span class="en">Radii of 8, 12, 16 and 20px, from chips to modals. Light, dark or automatic theme, switched with a single icon.</span></p></div>
+        </div>
+
+        <h3 class="case-h3 reveal-up qa-title"><span class="pt">Acessibilidade</span><span class="en">Accessibility</span></h3>
+        <div class="learnings learnings--4">
+          <article class="learning reveal-up"><span class="learning__n">01</span><h3><span class="pt">Contraste calculado</span><span class="en">Calculated contrast</span></h3>
+            <p><span class="pt">Mínimo de 4,5:1 para textos e 3:1 para ícones e bordas. Branco sobre o azul da marca tem 5,45:1.</span><span class="en">At least 4.5:1 for text and 3:1 for icons and borders. White on brand blue is 5.45:1.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">02</span><h3><span class="pt">Nunca só cor</span><span class="en">Never colour alone</span></h3>
+            <p><span class="pt">Status com ícone e texto, saldo negativo com sinal de menos e gráficos com legenda e tabela.</span><span class="en">Status with icon and text, negative balance with a minus sign, and charts with legend and table.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">03</span><h3><span class="pt">Foco e movimento</span><span class="en">Focus and motion</span></h3>
+            <p><span class="pt">Foco sempre visível, uma hierarquia de títulos por tela e respeito a reduzir animações.</span><span class="en">Always-visible focus, one heading hierarchy per screen and respect for reduced motion.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">04</span><h3><span class="pt">Leitores de tela</span><span class="en">Screen readers</span></h3>
+            <p><span class="pt">Valores com descrição completa, para serem lidos corretamente.</span><span class="en">Amounts with full descriptions, so they're read correctly.</span></p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 10 ITERAÇÃO ============ -->
+    <section class="case-section" id="iteracao">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>10</span> <span class="pt">Iteração com uso real</span><span class="en">Iteration from real use</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Cada dia de uso, <em>um teste</em></span><span class="en">Every day of use, <em>a test</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Como eu e minha esposa somos usuárias de verdade, cada dia virou um teste de usabilidade. Cada mudança foi registrada no guia do design system, com data e motivo.</span>
+            <span class="en">Since my wife and I are real users, every day became a usability test. Each change was logged in the design system guide, with date and reason.</span></p>
+        </header>
+        <div class="kv kv--wide">
+          <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Barras no lugar da rosca</span><span class="en">Bars instead of doughnut</span></p><p><span class="pt">Com 12 categorias, as fatias ficavam pequenas demais para comparar.</span><span class="en">With 12 categories, slices were too small to compare.</span></p></div>
+          <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Card da Poupança no Início</span><span class="en">Savings card on Home</span></p><p><span class="pt">Saber quanto está guardado era mais importante que o medidor de contas pagas.</span><span class="en">Knowing what's saved mattered more than a paid-bills gauge.</span></p></div>
+          <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Olho para ocultar valores</span><span class="en">Eye to hide amounts</span></p><p><span class="pt">Pedido do uso real, "igual aos apps de banco".</span><span class="en">Requested in real use, "like banking apps".</span></p></div>
+          <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Indicadores viraram atalhos</span><span class="en">Indicators became shortcuts</span></p><p><span class="pt">O gesto natural era tocar no número para ver os detalhes.</span><span class="en">The natural gesture was tapping the number to see details.</span></p></div>
+          <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Faixa "Sem conexão" com texto escuro</span><span class="en">Dark text on "Offline" banner</span></p><p><span class="pt">Branco sobre laranja tinha contraste de 3,2:1, abaixo do mínimo.</span><span class="en">White on orange had 3.2:1 contrast, below the minimum.</span></p></div>
+          <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Cartões, categorias e família livres</span><span class="en">Open cards, categories and family</span></p><p><span class="pt">Família de até 4 pessoas, para abrir o app a outras famílias.</span><span class="en">Families of up to 4 people, to open the app to other families.</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 11 RESULTADOS ============ -->
+    <section class="case-section" id="resultados">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>11</span> <span class="pt">Resultados, aprendizados e próximos passos</span><span class="en">Results, learnings and next steps</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">No ar e <em>usado todos os dias</em></span><span class="en">Live and <em>used every day</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">O Poupí está instalado no iPhone como um app e é usado todos os dias por mim e pela minha esposa.</span><span class="en">Poupí is installed on the iPhone as an app and used every day by my wife and me.</span></p>
+        </header>
+
+        <div class="bt">
+          <div class="bt__row bt__row--head" aria-hidden="true"><span></span><span><span class="pt">Antes</span><span class="en">Before</span></span><span><span class="pt">Depois</span><span class="en">After</span></span></div>
+          <div class="bt__row reveal-up"><strong><span class="pt">Lançamentos</span><span class="en">Logging</span></strong><p class="bt__old"><span class="pt">Uma pessoa lançava tudo, e a outra perguntava</span><span class="en">One person logged everything, the other asked</span></p><p class="bt__new"><span class="pt">As duas lançam e acompanham o mesmo ambiente, em tempo real</span><span class="en">Both log and follow the same space, in real time</span></p></div>
+          <div class="bt__row reveal-up"><strong><span class="pt">Contas</span><span class="en">Bills</span></strong><p class="bt__old"><span class="pt">"Já pagou a luz?"</span><span class="en">"Did you pay the electricity?"</span></p><p class="bt__new"><span class="pt">O status está na lista, e o aviso chega um dia antes</span><span class="en">The status is in the list, and the alert comes a day early</span></p></div>
+          <div class="bt__row reveal-up"><strong><span class="pt">Parcelas</span><span class="en">Instalments</span></strong><p class="bt__old"><span class="pt">Esquecidas na fatura</span><span class="en">Forgotten on the statement</span></p><p class="bt__new"><span class="pt">Cada parcela no mês certo, com quantas faltam</span><span class="en">Each instalment in the right month, with how many remain</span></p></div>
+          <div class="bt__row reveal-up"><strong><span class="pt">Reserva</span><span class="en">Savings</span></strong><p class="bt__old"><span class="pt">Controlada de cabeça</span><span class="en">Tracked in our heads</span></p><p class="bt__new"><span class="pt">Saldo, histórico e quem fez cada movimentação</span><span class="en">Balance, history and who made each move</span></p></div>
+        </div>
+
+        <h3 class="case-h3 reveal-up qa-title"><span class="pt">Indicadores que acompanho</span><span class="en">Metrics I track</span></h3>
+        <div class="kv kv--wide">
+          <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Uso a dois</span><span class="en">Shared use</span></p><p><span class="pt">As duas pessoas lançam gastos toda semana, não só uma.</span><span class="en">Both people log expenses every week, not just one.</span></p></div>
+          <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Contas em dia</span><span class="en">Bills on time</span></p><p><span class="pt">Número de despesas que chegam ao vencimento sem estar pagas.</span><span class="en">Number of expenses reaching their due date unpaid.</span></p></div>
+          <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Tempo para lançar</span><span class="en">Time to log</span></p><p><span class="pt">Poucos segundos, do toque no + até salvar.</span><span class="en">A few seconds, from tapping + to saving.</span></p></div>
+        </div>
+
+        <div class="learnings learnings--4">
+          <article class="learning reveal-up"><span class="learning__n">01</span><h3><span class="pt">Validar a dor pessoal</span><span class="en">Validate the personal pain</span></h3>
+            <p><span class="pt">As entrevistas mostraram que a dor era comum e revelaram o ponto cego das parcelas.</span><span class="en">Interviews showed the pain was common and revealed the instalment blind spot.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">02</span><h3><span class="pt">Dois papéis, um app</span><span class="en">Two roles, one app</span></h3>
+            <p><span class="pt">Projetar para quem organiza e quem acompanha deixou o app completo para um e simples para o outro.</span><span class="en">Designing for organiser and follower made the app complete for one and simple for the other.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">03</span><h3><span class="pt">Design system acelera</span><span class="en">A design system speeds things up</span></h3>
+            <p><span class="pt">Com regras claras e a IA como parceira, foram cinco dias da ideia ao app, sem perder qualidade.</span><span class="en">With clear rules and AI as a partner, it took five days from idea to app, without losing quality.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">04</span><h3><span class="pt">Uso real é o melhor teste</span><span class="en">Real use is the best test</span></h3>
+            <p><span class="pt">As melhores melhorias vieram do dia a dia, não da prancheta.</span><span class="en">The best improvements came from daily life, not the drawing board.</span></p></article>
+        </div>
+
+        <h3 class="case-h3 reveal-up qa-title"><span class="pt">Próximos passos</span><span class="en">Next steps</span></h3>
+        <ul class="chips chips--next reveal-up">
+          <li><span class="pt">Metas do casal com progresso visual</span><span class="en">Couple goals with visual progress</span></li>
+          <li><span class="pt">Divisão de despesas em proporções diferentes</span><span class="en">Splitting expenses in different proportions</span></li>
+          <li><span class="pt">Importação de extratos e faturas</span><span class="en">Importing bank and card statements</span></li>
+          <li><span class="pt">Onboarding guiado para outras famílias</span><span class="en">Guided onboarding for other families</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMO PROJETO + CONTATO ============ -->
+    <a href="aplicativo-hospital.html" class="next-project" data-cursor>
+      <div class="container">
+        <p class="eyebrow"><span class="pt">Próximo projeto</span><span class="en">Next project</span></p>
+        <p class="next-project__title">Aplicativo Hospital
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+      </div>
+    </a>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="contact.eyebrow">Contato</p>
+        <h2 class="contact__title">
+          <span class="line"><span class="split" data-i18n="contact.t1">Vamos criar</span></span>
+          <span class="line"><em class="split" data-i18n="contact.t2">algo juntos?</em></span>
+        </h2>
+        <div class="contact__links">
+          <a href="mailto:antunessbrunaa@gmail.com" class="contact__mail magnetic">antunessbrunaa@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span class="year">2026</span> Bruna Antunes</p>
+      <p data-i18n="footer.made">Desenhado com cuidado no Brasil</p>
+      <a href="#" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../js/brand.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

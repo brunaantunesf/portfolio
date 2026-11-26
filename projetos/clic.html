@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clic | Bruna Antunes</title>
+  <meta name="description" content="Projeto: Clic, site do programa de ideias de uma farmacêutica multinacional, com entrevistas, persona, jornada da ideia, inscrição passo a passo, loja de pontos e UI desktop, por Bruna Antunes.">
+  <meta property="og:title" content="Clic | Bruna Antunes">
+  <meta property="og:description" content="O programa de ideias de uma farmacêutica saiu do e-mail e das planilhas e virou um site com inscrição guiada, pontos e loja de brindes.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') d.setAttribute('lang', 'en');
+      d.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Open+Sans:wght@400;600;700&family=Jost:wght@200&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/case.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name">Clic</span>
+    <span class="loader__count">0</span>
+  </div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-i18n="cursor.view">Ver projeto</span></div>
+
+  <header class="header">
+    <a href="../index.html" class="logo" aria-label="Bruna Antunes — início">
+      <span class="brand-sign" data-brand-sign="header"></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html" class="nav__link" data-i18n="nav.home">Home</a>
+      <a href="../projetos.html" class="nav__link" data-i18n="nav.work">Projetos</a>
+      <a href="../index.html#sobre" class="nav__link" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" class="nav__link" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro" data-i18n-aria="theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="../index.html" data-i18n="nav.home">Home</a>
+    <a href="../projetos.html" data-i18n="nav.work">Projetos</a>
+    <a href="../index.html#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#contato" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main id="conteudo">
+    <!-- ============ CAPA ============ -->
+    <section class="hero hero--case">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <a href="../projetos.html#produtos" class="back reveal-up">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span class="pt">Todos os projetos</span><span class="en">All projects</span>
+        </a>
+        <p class="eyebrow reveal-up"><span class="pt">Produtos Digitais · Programa de ideias · Site interno</span><span class="en">Digital Products · Ideas programme · Internal site</span></p>
+        <h1 class="hero__title case__title" aria-label="Clic">
+          <span class="line"><span class="split">Clic</span></span>
+        </h1>
+        <p class="case__subtitle reveal-up">
+          <span class="pt">O programa de ideias de uma farmacêutica multinacional saiu do e-mail e das planilhas e virou um site onde os colaboradores inscrevem ideias, ganham pontos e trocam por brindes.</span>
+          <span class="en">A multinational pharma company's ideas programme moved off email and spreadsheets into a site where employees submit ideas, earn points and swap them for gifts.</span>
+        </p>
+        <div class="result-badge reveal-up">
+          <span class="result-badge__num" data-count="8">0</span>
+          <span class="result-badge__label"><span class="pt">entrevistas com colaboradores e gestores definiram o produto</span><span class="en">interviews with employees and managers shaped the product</span></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="case__cover media-reveal">
+        <img src="../assets/img/clic/capa.jpg" alt="Telas do Clic: home, inscrição de ideia e loja de brindes">
+      </figure>
+    </div>
+
+    <!-- ============ VISÃO GERAL ============ -->
+    <section class="case-section" id="visao-geral">
+      <div class="container case-grid">
+        <dl class="meta">
+          <div class="meta__item reveal-up"><dt><span class="pt">Cliente</span><span class="en">Client</span></dt>
+            <dd><span class="pt">Farmacêutica multinacional</span><span class="en">Multinational pharma company</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Empresa</span><span class="en">Company</span></dt><dd><span class="pt">Empresa de tecnologia</span><span class="en">Technology company</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Prazo</span><span class="en">Timeline</span></dt><dd><span class="pt">2 meses · 2023</span><span class="en">2 months · 2023</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Plataforma</span><span class="en">Platform</span></dt>
+            <dd><span class="pt">Site desktop, em português e espanhol</span><span class="en">Desktop site, in Portuguese and Spanish</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Usuários</span><span class="en">Users</span></dt>
+            <dd><span class="pt">Colaboradores e administradores do programa</span><span class="en">Employees and programme administrators</span></dd></div>
+          <div class="meta__item reveal-up"><dt>Status</dt><dd><span class="pt">Lançado e em uso</span><span class="en">Launched and in use</span></dd></div>
+        </dl>
+
+        <div class="case-body">
+          <p class="lead-text reveal-up">
+            <span class="pt">No Clic, os colaboradores inscrevem ideias para melhorar o trabalho ou ajudar a empresa a economizar. As ideias são analisadas e premiadas ao longo do ano, e cada participação vale pontos, que viram brindes em uma loja dentro do próprio site. Os campeões gerais também recebem um incentivo financeiro.</span>
+            <span class="en">On Clic, employees submit ideas to improve their work or help the company save money. Ideas are reviewed and awarded throughout the year, and every contribution earns points that become gifts in a store inside the site. Overall winners also receive a financial bonus.</span>
+          </p>
+          <div class="role reveal-up">
+            <h2 class="role__label"><span class="pt">Meu papel</span><span class="en">My role</span></h2>
+            <p><span class="pt">UX/UI Designer, com o Product Owner e o analista de requisitos, da pesquisa à interface final.</span>
+              <span class="en">UX/UI Designer, with the Product Owner and the requirements analyst, from research to the final interface.</span></p>
+            <ul class="chips"><li><span class="pt">Entrevistas</span><span class="en">Interviews</span></li><li>Persona</li><li><span class="pt">Jornada</span><span class="en">Journey</span></li><li><span class="pt">Arquitetura</span><span class="en">Architecture</span></li><li>UI</li><li><span class="pt">Gamificação</span><span class="en">Gamification</span></li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 PROBLEMA ============ -->
+    <section class="case-section" id="problema">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>01</span> <span class="pt">O problema</span><span class="en">The problem</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Um programa preso no <em>e-mail e nas planilhas</em></span><span class="en">A programme stuck in <em>email and spreadsheets</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Com o tempo, o jeito antigo virou um gargalo para os dois lados do programa.</span>
+            <span class="en">Over time, the old way became a bottleneck for both sides of the programme.</span></p>
+        </header>
+
+        <div class="statements">
+          <div class="statement reveal-up">
+            <p class="statement__label"><span class="pt">Para os colaboradores</span><span class="en">For employees</span></p>
+            <p class="statement__text"><span class="pt">Não havia um caminho claro para inscrever uma ideia. Quem tinha uma sugestão não sabia para quem mandar nem como, e muitas ideias simplesmente não chegavam.</span>
+              <span class="en">There was no clear way to submit an idea. People with a suggestion didn't know who to send it to or how, and many ideas simply never arrived.</span></p>
+          </div>
+          <div class="statement statement--accent reveal-up">
+            <p class="statement__label"><span class="pt">Para os gestores do programa</span><span class="en">For programme managers</span></p>
+            <p class="statement__text"><span class="pt">Informação incompleta e espalhada: difícil saber quem era o responsável por cada projeto, de qual setor, e quantos pontos cada um tinha.</span>
+              <span class="en">Incomplete, scattered information: hard to know who owned each project, which department it came from and how many points each person had.</span></p>
+          </div>
+        </div>
+
+        <div class="learnings learnings--4">
+          <article class="learning reveal-up"><span class="learning__n">01</span><h3><span class="pt">E-mails perdidos</span><span class="en">Lost emails</span></h3>
+            <p><span class="pt">As ideias se misturavam com outras mensagens e se perdiam.</span><span class="en">Ideas got mixed up with other messages and lost.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">02</span><h3><span class="pt">Planilhas incompletas</span><span class="en">Incomplete spreadsheets</span></h3>
+            <p><span class="pt">As inscrições chegavam mal preenchidas, com informações faltando.</span><span class="en">Submissions arrived poorly filled in, with missing information.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">03</span><h3><span class="pt">Sem responsável</span><span class="en">No clear owner</span></h3>
+            <p><span class="pt">Muitas vezes não se sabia quem tinha proposto a ideia nem de qual setor era.</span><span class="en">It was often unclear who proposed an idea or which department it came from.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">04</span><h3><span class="pt">Pontos à mão</span><span class="en">Points by hand</span></h3>
+            <p><span class="pt">Controlar pontos e premiações ao longo do ano era trabalhoso e sujeito a erro.</span><span class="en">Tracking points and awards over the year was laborious and error-prone.</span></p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 PESQUISA ============ -->
+    <section class="case-section" id="pesquisa">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>02</span> <span class="pt">Processo · Entrevistas</span><span class="en">Process · Interviews</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Ouvir <em>os dois lados</em> antes de desenhar</span><span class="en">Hearing <em>both sides</em> before designing</span></h2>
+        </header>
+        <div class="case-grid">
+          <div class="big-stats">
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="6">0</span><p><span class="pt">colaboradores que participam ou poderiam participar</span><span class="en">employees who take part or could</span></p></div>
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="2">0</span><p><span class="pt">gestores de premiações</span><span class="en">awards managers</span></p></div>
+          </div>
+          <div class="case-body">
+            <p class="reveal-up"><span class="pt">Entrevistas individuais, com uma pergunta-chave para cada grupo.</span>
+              <span class="en">One-to-one interviews, with a key question for each group.</span></p>
+            <div class="kv">
+              <div class="kv__row reveal-up">
+                <p class="kv__k"><span class="pt">Colaboradores</span><span class="en">Employees</span></p>
+                <p><strong><span class="pt">"Quando você tem uma ideia para melhorar o seu trabalho, o que você faz com ela hoje?"</span><span class="en">"When you have an idea to improve your work, what do you do with it today?"</span></strong>
+                  <span class="pt">Principal dor: não saber por onde inscrever a ideia.</span><span class="en">Main pain: not knowing where to submit the idea.</span></p>
+              </div>
+              <div class="kv__row reveal-up">
+                <p class="kv__k"><span class="pt">Gestores</span><span class="en">Managers</span></p>
+                <p><strong><span class="pt">"Como vocês recebem e organizam as ideias inscritas hoje?"</span><span class="en">"How do you receive and organise submitted ideas today?"</span></strong>
+                  <span class="pt">Principal dor: encontrar todos os projetos em um só lugar e preenchidos corretamente.</span><span class="en">Main pain: finding every project in one place, filled in correctly.</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="statements">
+          <div class="statement reveal-up">
+            <p class="statement__label"><span class="pt">O que a pesquisa mostrou</span><span class="en">What the research showed</span></p>
+            <p class="statement__text"><span class="pt">A falta de ideias não era falta de vontade: os colaboradores tinham sugestões, mas não sabiam o caminho. Para os gestores, o problema era a qualidade e a organização da informação, não a quantidade.</span>
+              <span class="en">The lack of ideas wasn't a lack of will: employees had suggestions but didn't know the way. For managers, the problem was the quality and organisation of information, not the amount.</span></p>
+          </div>
+          <div class="statement statement--accent reveal-up">
+            <p class="statement__label"><span class="pt">Principal descoberta</span><span class="en">Key finding</span></p>
+            <p class="statement__text"><span class="pt">As duas dores tinham o mesmo remédio: uma porta de entrada única e um formulário que guiasse o preenchimento. O colaborador sabe onde ir, e o gestor recebe a ideia completa.</span>
+              <span class="en">Both pains had the same cure: a single front door and a form that guides people through it. Employees know where to go, and managers get the complete idea.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 PERSONA ============ -->
+    <section class="case-section" id="personas">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>03</span> <span class="pt">Processo · Persona</span><span class="en">Process · Persona</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Desenhado para o <em>chão de fábrica</em></span><span class="en">Designed for the <em>factory floor</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">A pesquisa mostrou quem o site precisava atender primeiro: o colaborador da produção, que passa o dia longe do computador.</span>
+            <span class="en">Research showed who the site had to serve first: the production worker, who spends the day away from a computer.</span></p>
+        </header>
+        <div class="personas3 personas3--2">
+          <article class="persona3 reveal-up">
+            <span class="persona3__icon" aria-hidden="true">🏭</span>
+            <h3><span class="pt">Colaborador da produção</span><span class="en">Production worker</span></h3>
+            <p class="persona3__k"><span class="pt">Quem é</span><span class="en">Who they are</span></p>
+            <p><span class="pt">Homens de 24 a 38 anos, de origem humilde, em trabalho operacional, longe do computador e do e-mail corporativo na maior parte do dia.</span><span class="en">Men aged 24 to 38, from modest backgrounds, in operational roles, away from a computer and corporate email most of the day.</span></p>
+            <p class="persona3__k"><span class="pt">Motivação</span><span class="en">Motivation</span></p>
+            <p><span class="pt">Ser reconhecido pelo que conhece do próprio trabalho e ganhar prêmios.</span><span class="en">Being recognised for what they know about their own work, and winning prizes.</span></p>
+            <p class="persona3__k"><span class="pt">Barreira</span><span class="en">Barrier</span></p>
+            <p><span class="pt">Não saber como nem onde inscrever uma ideia, e achar que só "grandes ideias" valem a pena.</span><span class="en">Not knowing how or where to submit an idea, and thinking only "big ideas" are worth it.</span></p>
+            <p class="persona3__k"><span class="pt">O que o faria participar</span><span class="en">What would make them take part</span></p>
+            <p class="persona3__a"><span class="pt">Um caminho simples e a certeza de que qualquer melhoria conta</span><span class="en">A simple path and the certainty that any improvement counts</span></p>
+          </article>
+          <article class="persona3 reveal-up">
+            <span class="persona3__icon" aria-hidden="true">📋</span>
+            <h3><span class="pt">Gestor do programa</span><span class="en">Programme manager</span></h3>
+            <p class="persona3__k"><span class="pt">Quem é</span><span class="en">Who they are</span></p>
+            <p><span class="pt">Recebe as ideias de várias unidades e países, acompanha a análise e define as premiações do ano.</span><span class="en">Receives ideas from many units and countries, follows the review and decides the year's awards.</span></p>
+            <p class="persona3__k"><span class="pt">Objetivo</span><span class="en">Goal</span></p>
+            <p><span class="pt">Ter todos os projetos em um só lugar, com responsável, setor e unidade identificados.</span><span class="en">Have every project in one place, with owner, department and unit identified.</span></p>
+            <p class="persona3__k"><span class="pt">Dor</span><span class="en">Pain point</span></p>
+            <p><span class="pt">E-mails perdidos, planilhas incompletas e pontos controlados à mão.</span><span class="en">Lost emails, incomplete spreadsheets and points tracked by hand.</span></p>
+            <p class="persona3__k"><span class="pt">O que o faria usar</span><span class="en">What would make them use it</span></p>
+            <p class="persona3__a"><span class="pt">Ideias chegando completas e um painel para acompanhar tudo</span><span class="en">Ideas arriving complete and a dashboard to follow everything</span></p>
+          </article>
+        </div>
+        <div class="statements">
+          <div class="statement reveal-up">
+            <p class="statement__label"><span class="pt">O que mudou no design</span><span class="en">What changed in the design</span></p>
+            <p class="statement__text"><span class="pt">Linguagem simples e direta, poucos passos, botões grandes e uma mensagem clara de que qualquer melhoria conta, como diz a seção "O programa Clic foi desenvolvido para você".</span>
+              <span class="en">Plain, direct language, few steps, big buttons and a clear message that any improvement counts, as the "The Clic programme was made for you" section says.</span></p>
+          </div>
+          <div class="statement statement--accent reveal-up">
+            <p class="statement__label"><span class="pt">Como poderíamos…</span><span class="en">How might we…</span></p>
+            <p class="statement__text"><span class="pt">fazer o colaborador da produção inscrever a ideia dele sem ajuda, e o gestor recebê-la completa?</span>
+              <span class="en">help production workers submit their idea without help, and managers receive it complete?</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 JORNADA ============ -->
+    <section class="case-section" id="jornada">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>04</span> <span class="pt">Processo · Jornada da ideia</span><span class="en">Process · Idea journey</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Da ideia ao brinde, <em>reconhecido em cada etapa</em></span><span class="en">From idea to gift, <em>recognised at every step</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Desenhei a jornada completa de uma ideia para que o colaborador entendesse, desde o início, o que acontece com ela e o que ele ganha em cada etapa. Ele ganha pontos ao inscrever, ao ter a ideia aprovada e ao ser premiado. A mesma jornada aparece na home, em poucas frases, na seção "Você busca reconhecimento?".</span>
+            <span class="en">I designed an idea's full journey so employees understand from the start what happens to it and what they earn at each step. They earn points on submitting, on approval and on being awarded. The same journey appears on the home page, in a few sentences, in the "Looking for recognition?" section.</span></p>
+        </header>
+
+        <div class="flow">
+          <ol class="flow__steps flow__steps--6">
+            <li class="flow__step"><span>1</span><p><span class="pt">Inscreve a ideia, passo a passo, e já ganha pontos</span><span class="en">Submits the idea step by step and earns points</span></p></li>
+            <li class="flow__step"><span>2</span><p><span class="pt">Os responsáveis analisam e atualizam o status</span><span class="en">Owners review it and update the status</span></p></li>
+            <li class="flow__step"><span>3</span><p><span class="pt">A ideia implementada entra na vitrine do site</span><span class="en">The implemented idea joins the site's showcase</span></p></li>
+            <li class="flow__step"><span>4</span><p><span class="pt">Premiação: mais pontos, e incentivo financeiro para os campeões</span><span class="en">Awards: more points, and a bonus for winners</span></p></li>
+            <li class="flow__step"><span>5</span><p><span class="pt">Troca os pontos por brindes na loja</span><span class="en">Swaps points for gifts in the store</span></p></li>
+            <li class="flow__step"><span>6</span><p><span class="pt">Retira o brinde com a ajuda do gerente</span><span class="en">Picks up the gift with their manager's help</span></p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 DECISÕES ============ -->
+    <section class="case-section" id="decisoes">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>05</span> <span class="pt">Solução · Funcionalidades e decisões</span><span class="en">Solution · Features and decisions</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Um caminho único e <em>guiado</em></span><span class="en">One <em>guided</em> path</span></h2>
+        </header>
+        <div class="decisions">
+          <ul>
+            <li class="reveal-up"><strong><span class="pt">01 · Uma porta de entrada clara</span><span class="en">01 · A clear front door</span></strong><span class="pt">Dois botões grandes na primeira dobra da home: Inscreva sua ideia Clic (melhoria ou economia para a empresa) e Inscreva sua ideia Kaizen (melhoria contínua no próprio setor). Ninguém precisa procurar por onde começar.</span><span class="en">Two big buttons above the fold: Submit your Clic idea (an improvement or saving for the company) and Submit your Kaizen idea (continuous improvement in your own area). Nobody has to look for where to start.</span></li>
+            <li class="reveal-up"><strong><span class="pt">02 · Acesso com o RE</span><span class="en">02 · Sign-in with employee ID</span></strong><span class="pt">Além do login corporativo, o colaborador entra com o seu RE (registro do empregado). Muitos colaboradores da produção não usam e-mail no dia a dia, e essa opção tira uma barreira de entrada.</span><span class="en">Besides corporate sign-in, employees can use their employee ID. Many production workers don't use email day to day, so this removes an entry barrier.</span></li>
+            <li class="reveal-up"><strong><span class="pt">03 · Inscrição passo a passo</span><span class="en">03 · Step-by-step submission</span></strong><span class="pt">Em vez de um formulário longo, uma pergunta por vez, com o número da etapa em destaque e um indicador de progresso: desafio, país e unidade, problema atual, possível solução e coautores.</span><span class="en">Instead of a long form, one question at a time, with the step number highlighted and a progress indicator: challenge, country and unit, current problem, possible solution and co-authors.</span></li>
+            <li class="reveal-up"><strong><span class="pt">04 · Pontos sempre à vista</span><span class="en">04 · Points always visible</span></strong><span class="pt">O saldo de Meus pontos fica no topo de todas as telas, como um lembrete constante do que a pessoa já conquistou.</span><span class="en">The My points balance sits at the top of every screen, a constant reminder of what the person has earned.</span></li>
+            <li class="reveal-up"><strong><span class="pt">05 · Vitrine de ideias implementadas</span><span class="en">05 · Implemented ideas showcase</span></strong><span class="pt">As últimas ideias implementadas, com filtros por país, unidade e palavra-chave e um selo para as premiadas. Ver ideias reais de colegas, muitas vezes simples, incentiva novas inscrições.</span><span class="en">The latest implemented ideas, with filters by country, unit and keyword and a badge for award winners. Seeing colleagues' real, often simple ideas encourages new submissions.</span></li>
+            <li class="reveal-up"><strong><span class="pt">06 · Loja sem surpresas</span><span class="en">06 · A store with no surprises</span></strong><span class="pt">O topo da loja mostra em tempo real o saldo atual, o total que será debitado e o saldo que vai sobrar. No extrato, cada troca tem status, previsão de retirada e a opção de cancelar.</span><span class="en">The top of the store shows, in real time, the current balance, the amount to be debited and what will remain. In the statement, each swap has a status, a pickup date and a cancel option.</span></li>
+            <li class="reveal-up"><strong><span class="pt">07 · Área do administrador</span><span class="en">07 · Admin area</span></strong><span class="pt">Um painel para analisar as ideias, atualizar o status, definir premiações, cadastrar brindes, acompanhar o ranking e gerar relatórios. Tudo o que estava em e-mails e planilhas ficou em um só lugar.</span><span class="en">A dashboard to review ideas, update statuses, set awards, add gifts, follow the ranking and generate reports. Everything that lived in emails and spreadsheets moved to one place.</span></li>
+            <li class="reveal-up"><strong><span class="pt">08 · Português e espanhol</span><span class="en">08 · Portuguese and Spanish</span></strong><span class="pt">O programa atende unidades em vários países, por isso todas as telas têm troca de idioma.</span><span class="en">The programme serves units in many countries, so every screen has a language switch.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 UI ============ -->
+    <section class="case-section case-section--tint" id="ui">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>06</span> <span class="pt">Solução · Style guide</span><span class="en">Solution · Style guide</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Um tom <em>motivador</em></span><span class="en">A <em>motivating</em> tone</span></h2>
+          <p class="case-intro reveal-up"><span class="pt">A identidade segue as cores da empresa, com fotos de pessoas, frases curtas e destaques em amarelo, como no título da home: "Em um Clic tudo pode mudar para melhor!". O símbolo é uma lâmpada formando a letra C, que representa a ideia.</span>
+            <span class="en">The identity follows the company's colours, with photos of people, short sentences and yellow highlights, like the home headline: "In one Clic everything can change for the better!". The symbol is a light bulb shaped like the letter C, standing for the idea.</span></p>
+        </header>
+        <div class="mini-palette reveal-up" aria-label="Paleta">
+          <span style="--sw:#032e58"><b>#032E58</b><i class="pt">Azul-marinho · cabeçalho, rodapé e etapas</i><i class="en">Navy · header, footer and steps</i></span>
+          <span class="mini-palette__light" style="--sw:#fae100"><b>#FAE100</b><i class="pt">Amarelo · botões e destaques</i><i class="en">Yellow · buttons and highlights</i></span>
+          <span style="--sw:#139828"><b>#139828</b><i class="pt">Verde · entregue e item adicionado</i><i class="en">Green · delivered and item added</i></span>
+          <span style="--sw:#ce6700"><b>#CE6700</b><i class="pt">Laranja · pendente</i><i class="en">Orange · pending</i></span>
+          <span style="--sw:#ae0003"><b>#AE0003</b><i class="pt">Vermelho · cancelado e pontos debitados</i><i class="en">Red · cancelled and points debited</i></span>
+        </div>
+        <div class="ds">
+          <div class="ds__item reveal-up"><h3><span class="pt">Botões grandes</span><span class="en">Big buttons</span></h3><p><span class="pt">As ações principais têm áreas generosas e textos diretos, pensados para quem usa o site poucas vezes.</span><span class="en">Main actions have generous areas and direct labels, designed for people who visit the site only occasionally.</span></p>
+            <div class="ds__demo" aria-hidden="true"><span class="tk-btn" style="--b:#fae100;color:#032e58">Inscreva sua ideia Clic</span></div></div>
+          <div class="ds__item reveal-up"><h3><span class="pt">Status em uma olhada</span><span class="en">Status at a glance</span></h3><p><span class="pt">No extrato, verde, laranja e vermelho mostram a situação de cada troca sem precisar ler a linha inteira.</span><span class="en">In the statement, green, orange and red show each swap's status without reading the whole row.</span></p>
+            <div class="ds__demo" aria-hidden="true"><span class="tk-btn" style="--b:#139828">Entregue</span><span class="tk-btn" style="--b:#ce6700">Pendente</span><span class="tk-btn" style="--b:#ae0003">Cancelado</span></div></div>
+          <div class="ds__item reveal-up"><h3><span class="pt">Componentes</span><span class="en">Components</span></h3><p><span class="pt">Cards de ideias com selo de premiada, cards de produtos com seletor de quantidade e tabela de extrato com status coloridos.</span><span class="en">Idea cards with an award badge, product cards with a quantity selector and a statement table with coloured statuses.</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 07 UI FINAL ============ -->
+    <section class="case-section" id="telas">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>07</span> <span class="pt">Solução · UI final</span><span class="en">Solution · Final UI</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Do acesso <em>ao brinde</em></span><span class="en">From sign-in <em>to gift</em></span></h2>
+        </header>
+
+        <h3 class="screen-group reveal-up"><span>A</span> <span class="pt">Acesso e home</span><span class="en">Sign-in and home</span></h3>
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/clic/login.jpg" alt="Tela de acesso com as opções de login corporativo e acesso via RE" width="1600" height="796" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Duas formas de entrar</span><span class="en">Two ways in</span></strong><span class="pt">Login corporativo ou RE, lado a lado e com o mesmo peso. Quem não usa e-mail no dia a dia não fica de fora.</span><span class="en">Corporate sign-in or employee ID, side by side with equal weight. People who don't use email daily aren't left out.</span></li>
+          </ul>
+        </div>
+
+        <div class="browser reveal-up">
+          <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>Clic</span></div>
+          <div class="browser__screen" data-scroll-shot>
+            <img src="../assets/img/clic/home.jpg" alt="Home completa do Clic: botões de inscrição, o programa, vitrine de ideias implementadas, jornada de reconhecimento e Clic News" loading="lazy">
+          </div>
+        </div>
+        <p class="strip-hint browser__hint"><span class="pt">Role para ver a home inteira passando na tela</span><span class="en">Scroll to watch the full home page move across the screen</span></p>
+
+        <h3 class="screen-group reveal-up"><span>B</span> <span class="pt">Inscrição da ideia</span><span class="en">Idea submission</span></h3>
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/clic/inscricao-desafio.jpg" alt="Etapa 01 da inscrição: escolher um desafio e descrever o problema e a solução" width="1600" height="1165" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Uma pergunta por vez</span><span class="en">One question at a time</span></strong><span class="pt">À esquerda, o número da etapa e a pergunta em letras grandes. À direita, só os campos daquela etapa.</span><span class="en">On the left, the step number and the question in large type. On the right, only that step's fields.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Ideia completa</span><span class="en">A complete idea</span></strong><span class="pt">Título, problema atual, possível solução, RE e coautores: tudo o que o gestor precisava e não recebia por e-mail.</span><span class="en">Title, current problem, possible solution, employee ID and co-authors: everything managers needed and never got by email.</span></li>
+          </ul>
+        </div>
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/clic/inscricao-pais.jpg" alt="Etapa 04 da inscrição: selecionar o país pela bandeira" width="1600" height="861" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Escolher pela bandeira</span><span class="en">Pick by flag</span></strong><span class="pt">O país é escolhido pela bandeira, sem digitar, e cada ideia chega identificada com país e unidade.</span><span class="en">The country is chosen by flag, with no typing, and every idea arrives tagged with country and unit.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Progresso com a marca</span><span class="en">Branded progress</span></strong><span class="pt">Os pontos que levam à lâmpada do Clic mostram quanto falta para terminar.</span><span class="en">The dots leading to the Clic bulb show how much is left.</span></li>
+          </ul>
+        </div>
+
+        <h3 class="screen-group reveal-up"><span>C</span> <span class="pt">Loja e extrato</span><span class="en">Store and statement</span></h3>
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/clic/loja.jpg" alt="Loja de brindes com saldo, total a debitar e saldo restante no topo" width="1600" height="1310" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">A conta sempre à vista</span><span class="en">The maths always visible</span></strong><span class="pt">Saldo atual, total a debitar e saldo restante mudam em tempo real a cada item adicionado.</span><span class="en">Current balance, amount to debit and remaining balance update in real time with each item added.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Item adicionado</span><span class="en">Item added</span></strong><span class="pt">O card selecionado fica verde e entra na lista de itens, que leva direto para finalizar a troca.</span><span class="en">The selected card turns green and joins the item list, which leads straight to checkout.</span></li>
+          </ul>
+        </div>
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/clic/extrato.jpg" alt="Extrato de movimentação com pontos ganhos, trocas e status coloridos" width="1600" height="853" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Tudo em um extrato</span><span class="en">All in one statement</span></strong><span class="pt">Pontos ganhos e trocas feitas, com status, previsão de retirada e a opção de cancelar uma troca pendente.</span><span class="en">Points earned and swaps made, with status, pickup date and the option to cancel a pending swap.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 RESULTADOS ============ -->
+    <section class="case-section" id="resultados">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>08</span> <span class="pt">Resultados e aprendizados</span><span class="en">Results and learnings</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Mais ideias, <em>mais controle</em></span><span class="en">More ideas, <em>more control</em></span></h2>
+        </header>
+
+        <div class="case-grid">
+          <div class="case-body">
+            <p class="reveal-up"><span class="pt">O Clic foi lançado e está em uso, com resultados para os dois lados do programa.</span>
+              <span class="en">Clic launched and is in use, with results for both sides of the programme.</span></p>
+          </div>
+          <div class="kv kv--wide">
+            <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Colaboradores</span><span class="en">Employees</span></p><p><span class="pt">Mais inscrições de ideias, com um caminho claro para participar</span><span class="en">More idea submissions, with a clear way to take part</span></p></div>
+            <div class="kv__row reveal-up"><p class="kv__k"><span class="pt">Gestores</span><span class="en">Managers</span></p><p><span class="pt">Todos os projetos em um só lugar, preenchidos corretamente e com responsável e setor identificados</span><span class="en">Every project in one place, filled in correctly, with owner and department identified</span></p></div>
+          </div>
+        </div>
+
+        <div class="learnings">
+          <article class="learning reveal-up"><span class="learning__n">01</span><h3><span class="pt">Dois lados, um problema</span><span class="en">Two sides, one problem</span></h3>
+            <p><span class="pt">A dor do colaborador e a do gestor tinham a mesma solução: um caminho único e guiado.</span><span class="en">The employee's pain and the manager's had the same solution: one guided path.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">02</span><h3><span class="pt">A persona muda o produto</span><span class="en">The persona shapes the product</span></h3>
+            <p><span class="pt">Pensar no colaborador da produção levou ao login com RE, à linguagem simples e à inscrição em etapas.</span><span class="en">Thinking about production workers led to employee-ID sign-in, plain language and step-by-step submission.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">03</span><h3><span class="pt">Reconhecimento visível engaja</span><span class="en">Visible recognition engages</span></h3>
+            <p><span class="pt">Pontos à vista, vitrine de premiadas e brindes reais transformam a participação em algo concreto.</span><span class="en">Visible points, a showcase of winners and real gifts make taking part feel concrete.</span></p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMO PROJETO + CONTATO ============ -->
+    <a href="prefeitura-digital.html" class="next-project" data-cursor>
+      <div class="container">
+        <p class="eyebrow"><span class="pt">Próximo projeto</span><span class="en">Next project</span></p>
+        <p class="next-project__title">Prefeitura Digital
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+      </div>
+    </a>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="contact.eyebrow">Contato</p>
+        <h2 class="contact__title">
+          <span class="line"><span class="split" data-i18n="contact.t1">Vamos criar</span></span>
+          <span class="line"><em class="split" data-i18n="contact.t2">algo juntos?</em></span>
+        </h2>
+        <div class="contact__links">
+          <a href="mailto:antunessbrunaa@gmail.com" class="contact__mail magnetic">antunessbrunaa@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span class="year">2026</span> Bruna Antunes</p>
+      <p data-i18n="footer.made">Desenhado com cuidado no Brasil</p>
+      <a href="#" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../js/brand.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

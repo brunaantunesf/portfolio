@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bruna Antunes — Product Designer | UX/UI</title>
+  <meta name="description" content="Bruna Antunes, Product Designer e UX/UI Designer. Produtos digitais, UX research, arquitetura da informação, design systems, acessibilidade e e-commerce (VTEX, Tray, Nuvemshop, WordPress).">
+  <meta property="og:title" content="Bruna Antunes — Product Designer | UX/UI">
+  <meta property="og:description" content="Transformo problemas de negócio em produtos digitais claros, bonitos e fáceis de usar.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Bruna Antunes",
+    "jobTitle": "Product Designer | UX/UI Designer",
+    "email": "mailto:antunessbrunaa@gmail.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/bruna-antunes-27a93572/"
+    ],
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "Graduação",
+        "name": "Design Gráfico"
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "Pós-graduação",
+        "name": "Marketing e Negócios"
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "Pós-graduação (em andamento)",
+        "name": "Gestão de Projetos"
+      }
+    ],
+    "knowsAbout": [
+      "UX/UI Design",
+      "Product Design",
+      "User Flows",
+      "Jornada do Usuário",
+      "Arquitetura da Informação",
+      "Wireframing",
+      "Prototipação",
+      "Usabilidade e Heurísticas",
+      "Acessibilidade",
+      "Design Responsivo",
+      "Testes de Usabilidade",
+      "Discovery",
+      "Design Centrado no Usuário",
+      "UI Design",
+      "Design Systems",
+      "Componentização",
+      "Style Guides",
+      "Auto Layout",
+      "Variants e Componentes",
+      "Protótipos de Alta Fidelidade",
+      "HTML",
+      "CSS",
+      "Conceitos de Front-end",
+      "E-commerce",
+      "VTEX",
+      "Tray",
+      "Nuvemshop",
+      "Wap.Store",
+      "WordPress",
+      "Metodologias Ágeis / Scrum",
+      "Figma",
+      "Adobe XD",
+      "Photoshop",
+      "Illustrator",
+      "IA aplicada ao Design"
+    ]
+  }
+  </script>
+
+  <!-- Aplica tema e idioma salvos antes de renderizar (evita "piscar") -->
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') d.setAttribute('lang', 'en');
+      d.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Jost:wght@200&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+
+  <!-- Tela de carregamento -->
+  <div class="loader loader--brand" aria-hidden="true">
+    <span class="brand-sign loader__sign" data-brand-sign="intro"></span>
+    <p class="loader__slogan"><span class="loader__typed"></span><span class="loader__dot">.</span><span class="loader__caret"></span></p>
+  </div>
+
+  <!-- Cursor personalizado (só em desktop) -->
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-i18n="cursor.view">Ver projeto</span></div>
+
+  <header class="header">
+    <a href="index.html" class="logo" aria-label="Bruna Antunes — início">
+      <span class="brand-sign" data-brand-sign="header"></span>
+    </a>
+
+    <nav class="nav" aria-label="Principal">
+      <a href="#" class="nav__link" data-i18n="nav.home" aria-current="page">Home</a>
+      <a href="projetos.html" class="nav__link" data-i18n="nav.work">Projetos</a>
+      <a href="#sobre" class="nav__link" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" class="nav__link" data-i18n="nav.contact">Contato</a>
+    </nav>
+
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro" data-i18n-aria="theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria="menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menu mobile -->
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="#" data-i18n="nav.home">Home</a>
+    <a href="projetos.html" data-i18n="nav.work">Projetos</a>
+    <a href="#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#contato" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main id="conteudo">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <p class="hero__status reveal-up">
+          <span class="dot"></span><span data-i18n="hero.status">Disponível para novos desafios</span>
+        </p>
+        <h1 class="hero__title" data-i18n-aria="hero.aria" aria-label="Product Designer · UX/UI · Web &amp; E-commerce · Mídias Digitais · Design System">
+          <span class="line" aria-hidden="true"><span class="hero__type"><span class="split hero__word" data-roles>Product Designer</span><span class="hero__caret"></span></span></span>
+        </h1>
+        <div class="hero__bottom">
+          <p class="hero__lead reveal-up" data-i18n="hero.lead">Transformo problemas de negócio em produtos digitais claros, bonitos e fáceis de usar.</p>
+          <div class="hero__ctas reveal-up">
+            <a href="#projetos" class="btn btn--primary magnetic"><span data-i18n="hero.cta">Ver projetos</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+            <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <!-- FAIXA EM MOVIMENTO (o que faço, na mesma tela) -->
+      <div class="marquee marquee--hero" aria-hidden="true">
+      <div class="marquee__track">
+        <span data-i18n="marquee.1">UX Research</span><b>✦</b>
+        <span data-i18n="marquee.2">Design de Interface</span><b>✦</b>
+        <span data-i18n="marquee.3">Design System</span><b>✦</b>
+        <span data-i18n="marquee.4">Prototipagem</span><b>✦</b>
+        <span data-i18n="marquee.5">Estratégia de Produto</span><b>✦</b>
+        <span data-i18n="marquee.6">IA no processo</span><b>✦</b>
+      </div>
+    </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="intro" id="sobre">
+      <div class="container">
+        <p class="eyebrow reveal-up"><span>01</span> <span data-i18n="intro.eyebrow">Sobre mim</span></p>
+        <p class="intro__text reveal-words" data-i18n="intro.text">Há mais de 16 anos transformo necessidades de clientes em projetos de qualidade, do design gráfico a produtos digitais de ponta a ponta, sempre priorizando a usabilidade e acessibilidade dos projetos.</p>
+
+        <div class="about">
+          <div class="about__col">
+            <h3 class="about__title reveal-up" data-i18n="about.edu">Formação</h3>
+            <ol class="edu">
+              <li class="edu__item reveal-up">
+                <span class="edu__level" data-i18n="about.edu1.level">Graduação</span>
+                <h4 class="edu__name" data-i18n="about.edu1.name">Design Gráfico</h4>
+                <p data-i18n="about.edu1.desc">A base de tudo: tipografia, composição, cor e identidade visual.</p>
+              </li>
+              <li class="edu__item reveal-up">
+                <span class="edu__level" data-i18n="about.edu2.level">Pós-graduação</span>
+                <h4 class="edu__name" data-i18n="about.edu2.name">Marketing e Negócios</h4>
+                <p data-i18n="about.edu2.desc">Estratégia, posicionamento e métricas para conectar design a resultado.</p>
+              </li>
+              <li class="edu__item edu__item--now reveal-up">
+                <span class="edu__level"><span data-i18n="about.edu3.level">Pós-graduação</span> <em class="badge-now" data-i18n="about.now">Cursando</em></span>
+                <h4 class="edu__name" data-i18n="about.edu3.name">Gestão de Projetos</h4>
+                <p data-i18n="about.edu3.desc">Planejamento, priorização e condução de entregas do começo ao fim.</p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="about__col">
+            <h3 class="about__title reveal-up" data-i18n="about.career">Carreira</h3>
+            <ol class="career">
+              <li class="career__step reveal-up">
+                <span class="career__n">01</span>
+                <div>
+                  <h4 class="career__name" data-i18n="about.c1.name">Design Gráfico</h4>
+                  <p data-i18n="about.c1.desc">Onde tudo começou: identidade visual e peças digitais e impressas para marcas de vários segmentos.</p>
+                </div>
+              </li>
+              <li class="career__step reveal-up">
+                <span class="career__n">02</span>
+                <div>
+                  <h4 class="career__name" data-i18n="about.c2.name">UI Designer</h4>
+                  <p data-i18n="about.c2.desc">Do impresso para a tela: interfaces de sites e lojas virtuais em agência, com foco em visual e conversão.</p>
+                </div>
+              </li>
+              <li class="career__step career__step--now reveal-up">
+                <span class="career__n">03</span>
+                <div>
+                  <h4 class="career__name"><span data-i18n="about.c3.name">UX/UI Designer</span> <em class="badge-now" data-i18n="about.today">Hoje</em></h4>
+                  <p data-i18n="about.c3.desc">Produtos digitais em empresa de tecnologia: pesquisa, fluxos, interface e design system, do problema à entrega.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        <details class="skills reveal-up">
+          <summary class="skills__summary">
+            <span class="skills__title" data-i18n="skills.title">Competências</span>
+            <span class="skills__toggle"><span class="skills__open" data-i18n="skills.open">Ver todas</span><span class="skills__close" data-i18n="skills.close">Recolher</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+          </summary>
+          <div class="skills__grid">
+            <div class="skills__group">
+              <h4 class="skills__h" data-i18n="skills.g1">UX & Product Design</h4>
+              <ul class="skills__list"><li>UX/UI Design</li><li>Product Design</li><li>User Flows</li><li data-i18n="skills.i1">Jornada do Usuário</li><li data-i18n="skills.i2">Arquitetura da Informação</li><li>Wireframing</li><li data-i18n="skills.i3">Prototipação</li><li data-i18n="skills.i4">Usabilidade e Heurísticas</li><li data-i18n="skills.i5">Acessibilidade</li><li data-i18n="skills.i6">Design Responsivo</li><li data-i18n="skills.i7">Testes de Usabilidade</li><li>Discovery</li><li data-i18n="skills.i8">Design Centrado no Usuário</li></ul>
+            </div>
+            <div class="skills__group">
+              <h4 class="skills__h" data-i18n="skills.g2">UI & Design System</h4>
+              <ul class="skills__list"><li>UI Design</li><li>Design Systems</li><li data-i18n="skills.i9">Componentização</li><li>Style Guides</li><li>Auto Layout</li><li data-i18n="skills.i10">Variants e Componentes</li><li data-i18n="skills.i11">Protótipos de Alta Fidelidade</li></ul>
+            </div>
+            <div class="skills__group">
+              <h4 class="skills__h" data-i18n="skills.g3">Tecnologia & Web</h4>
+              <ul class="skills__list"><li>HTML</li><li>CSS</li><li data-i18n="skills.i12">Conceitos de Front-end</li><li>E-commerce</li><li>VTEX</li><li>Tray</li><li>Nuvemshop</li><li>Wap.Store</li><li>WordPress</li><li data-i18n="skills.i13">Metodologias Ágeis / Scrum</li></ul>
+            </div>
+            <div class="skills__group">
+              <h4 class="skills__h" data-i18n="skills.g4">Ferramentas</h4>
+              <ul class="skills__list"><li>Figma</li><li>Adobe XD</li><li>Photoshop</li><li>Illustrator</li><li data-i18n="skills.i14">IA aplicada ao Design</li></ul>
+            </div>
+          </div>
+        </details>
+
+        <a href="#contato" class="link-arrow reveal-up"><span data-i18n="intro.cta">Vamos conversar</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section class="work" id="projetos">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal-up"><span>02</span> <span data-i18n="work.eyebrow">Trabalhos selecionados</span></p>
+          <h2 class="section-title reveal-up" data-i18n-html="work.title">Projetos que unem <em>estratégia</em> e interface</h2>
+        </div>
+
+        <div class="carousel reveal-up" data-carousel>
+          <div class="carousel__head">
+            <h3 class="category__title"><span class="category__n">01</span> <span data-i18n="cat1.title">Produtos Digitais</span> <em data-i18n="cat1.sub">do problema à interface</em></h3>
+            <div class="carousel__ctrl">
+              <button class="carousel__btn" data-dir="-1" aria-label="Anterior" data-i18n-aria="car.prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+              <button class="carousel__btn" data-dir="1" aria-label="Próximo" data-i18n-aria="car.next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+              <a href="projetos.html#produtos" class="carousel__all"><span data-i18n="car.all">Ver todos</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </div>
+          <div class="carousel__track" tabindex="0">
+              <a href="projetos/poupi.html" class="ccard" data-cursor>
+                <span class="ccard__media"><img src="assets/img/poupi/capa.jpg" alt="Logo do Poupí e telas do app de finanças" data-i18n-alt="p27.alt" loading="lazy"></span>
+                <span class="ccard__info">
+                  <span class="ccard__title" data-i18n="p27.title">Poupí · Finanças para casais</span>
+                  <span class="ccard__meta">PWA · Desktop · IA · 2026</span>
+                </span>
+              </a>
+              <a href="projetos/aplicativo-hospital.html" class="ccard" data-cursor>
+                <span class="ccard__media"><img src="assets/img/aplicativo-hospital/capa.jpg" alt="App do paciente e app do médico" data-i18n-alt="p16.alt" loading="lazy"></span>
+                <span class="ccard__info">
+                  <span class="ccard__title" data-i18n="p16.title">Aplicativo Hospital · Pacientes e médicos</span>
+                  <span class="ccard__meta">Mobile · iOS & Android · 2024</span>
+                </span>
+              </a>
+              <a href="projetos/sim-maternidade.html" class="ccard" data-cursor>
+                <span class="ccard__media"><img src="assets/img/sim-maternidade/capa.svg" alt="Telas do aplicativo SIM Maternidade" data-i18n-alt="p1.alt" loading="lazy"></span>
+                <span class="ccard__info">
+                  <span class="ccard__title" data-i18n="p1.title">SIM Maternidade · Aplicativo para gestantes</span>
+                  <span class="ccard__meta">Mobile · Web · 2024</span>
+                </span>
+              </a>
+          </div>
+        </div>
+
+        <div class="carousel reveal-up" data-carousel>
+          <div class="carousel__head">
+            <h3 class="category__title"><span class="category__n">02</span> <span data-i18n="cat2.title">Web & E-commerce</span> <em data-i18n="cat2.sub">lojas que vendem</em></h3>
+            <div class="carousel__ctrl">
+              <button class="carousel__btn" data-dir="-1" aria-label="Anterior" data-i18n-aria="car.prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+              <button class="carousel__btn" data-dir="1" aria-label="Próximo" data-i18n-aria="car.next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+              <a href="projetos.html#ecommerce" class="carousel__all"><span data-i18n="car.all">Ver todos</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </div>
+          <div class="carousel__track" tabindex="0">
+              <a href="projetos/pecas-automotivas.html" class="ccard" data-cursor>
+                <span class="ccard__media"><img src="assets/img/pecas-automotivas/capa.jpg" alt="Loja de autopeças em celular e notebook, com um carro vermelho ao fundo" data-i18n-alt="p9.alt" loading="lazy"></span>
+                <span class="ccard__info">
+                  <span class="ccard__title" data-i18n="p9.title">E-commerce de Peças Automotivas</span>
+                  <span class="ccard__meta">VTEX · 2022</span>
+                </span>
+              </a>
+              <a href="projetos/influencer-digital.html" class="ccard" data-cursor>
+                <span class="ccard__media"><img src="assets/img/influencer-digital/capa.jpg" alt="Loja de moda em notebook, sacola lateral e celular, em tons de preto e branco" data-i18n-alt="p8.alt" loading="lazy"></span>
+                <span class="ccard__info">
+                  <span class="ccard__title" data-i18n="p8.title">E-commerce Influencer Digital</span>
+                  <span class="ccard__meta">Nuvemshop · 2022</span>
+                </span>
+              </a>
+              <a href="projetos/orbit-ads.html" class="ccard" data-cursor>
+                <span class="ccard__media"><img src="assets/img/orbit-ads/capa.jpg" alt="Site da Orbit Ads em notebook e celular" data-i18n-alt="p3.alt" loading="lazy"></span>
+                <span class="ccard__info">
+                  <span class="ccard__title" data-i18n="p3.title">Orbit Ads · Landing page</span>
+                  <span class="ccard__meta">WordPress · 2022</span>
+                </span>
+              </a>
+          </div>
+        </div>
+
+        <div class="carousel reveal-up" data-carousel>
+          <div class="carousel__head">
+            <h3 class="category__title"><span class="category__n">03</span> <span data-i18n="cat3.title">Mídias Digitais</span> <em data-i18n="cat3.sub">campanhas e redes sociais</em></h3>
+            <div class="carousel__ctrl">
+              <button class="carousel__btn" data-dir="-1" aria-label="Anterior" data-i18n-aria="car.prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+              <button class="carousel__btn" data-dir="1" aria-label="Próximo" data-i18n-aria="car.next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+              <a href="projetos.html#midias" class="carousel__all"><span data-i18n="car.all">Ver todos</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </div>
+          <div class="carousel__track" tabindex="0">
+              <a href="projetos/acessorios-beleza.html" class="ccard" data-cursor>
+                <span class="ccard__media"><img src="assets/img/acessorios-beleza/capa.jpg" alt="Posts coloridos para uma loja de acessórios e produtos de beleza" data-i18n-alt="p22.alt" loading="lazy"></span>
+                <span class="ccard__info">
+                  <span class="ccard__title" data-i18n="p22.title">Acessórios e Beleza · Redes sociais</span>
+                  <span class="ccard__meta">Social media · Banners · 2023</span>
+                </span>
+              </a>
+              <a href="projetos/materiais-construcao.html" class="ccard" data-cursor>
+                <span class="ccard__media"><img src="assets/img/construcao/capa.jpg" alt="Peças de campanha de ofertas para uma loja de materiais de construção" data-i18n-alt="p23.alt" loading="lazy"></span>
+                <span class="ccard__info">
+                  <span class="ccard__title" data-i18n="p23.title">Materiais de Construção · Campanhas</span>
+                  <span class="ccard__meta">Social media · Ads · 2022</span>
+                </span>
+              </a>
+              <a href="projetos/servicos-automotivos.html" class="ccard" data-cursor>
+                <span class="ccard__media"><img src="assets/img/servicos-automotivos/capa.jpg" alt="Posts para redes sociais de uma empresa de serviços automotivos" data-i18n-alt="p21.alt" loading="lazy"></span>
+                <span class="ccard__info">
+                  <span class="ccard__title" data-i18n="p21.title">Serviços Automotivos · Redes sociais</span>
+                  <span class="ccard__meta">Social media · Freelance · 2022</span>
+                </span>
+              </a>
+          </div>
+        </div>
+        <div class="work__more reveal-up">
+          <a href="projetos.html" class="btn btn--primary magnetic"><span data-i18n="work.allbtn">Ver todos os projetos</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal-up"><span>03</span> <span data-i18n="contact.eyebrow">Contato</span></p>
+        <h2 class="contact__title">
+          <span class="line"><span class="split" data-i18n="contact.t1">Vamos criar</span></span>
+          <span class="line"><em class="split" data-i18n="contact.t2">algo juntos?</em></span>
+        </h2>
+        <div class="contact__links">
+          <a href="mailto:antunessbrunaa@gmail.com" class="contact__mail magnetic">antunessbrunaa@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span class="year">2026</span> Bruna Antunes</p>
+      <p data-i18n="footer.made">Desenhado com cuidado no Brasil</p>
+      <a href="#" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/brand.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

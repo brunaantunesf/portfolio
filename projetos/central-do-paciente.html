@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Central do Paciente | Bruna Antunes</title>
+  <meta name="description" content="Projeto: app hospitalar que reúne dez serviços do hospital em uma única home, com arquitetura da informação pelo objetivo do paciente, por Bruna Antunes.">
+  <meta property="og:title" content="Central do Paciente | Bruna Antunes">
+  <meta property="og:description" content="Tudo o que o paciente precisa do hospital, reunido em uma única tela.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') d.setAttribute('lang', 'en');
+      d.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Open+Sans:wght@400;600;700&family=Jost:wght@200&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/case.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name">Central do Paciente</span>
+    <span class="loader__count">0</span>
+  </div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-i18n="cursor.view">Ver projeto</span></div>
+
+  <header class="header">
+    <a href="../index.html" class="logo" aria-label="Bruna Antunes — início">
+      <span class="brand-sign" data-brand-sign="header"></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html" class="nav__link" data-i18n="nav.home">Home</a>
+      <a href="../projetos.html" class="nav__link" data-i18n="nav.work">Projetos</a>
+      <a href="../index.html#sobre" class="nav__link" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" class="nav__link" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro" data-i18n-aria="theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="../index.html" data-i18n="nav.home">Home</a>
+    <a href="../projetos.html" data-i18n="nav.work">Projetos</a>
+    <a href="../index.html#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#contato" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main id="conteudo">
+    <!-- ============ CAPA ============ -->
+    <section class="hero hero--case">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <a href="../projetos.html#produtos" class="back reveal-up">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span class="pt">Todos os projetos</span><span class="en">All projects</span>
+        </a>
+        <p class="eyebrow reveal-up"><span class="pt">Produtos Digitais · Saúde</span><span class="en">Digital Products · Healthcare</span></p>
+        <h1 class="hero__title case__title" aria-label="Central do Paciente">
+          <span class="line"><span class="split">Central do</span></span>
+          <span class="line"><span class="split">Paciente</span></span>
+        </h1>
+        <p class="case__subtitle reveal-up">
+          <span class="pt">Tudo o que o paciente precisa do hospital, reunido em uma única tela.</span>
+          <span class="en">Everything a patient needs from the hospital, gathered on a single screen.</span>
+        </p>
+        <div class="result-badge reveal-up">
+          <span class="result-badge__num" data-count="10">0</span>
+          <span class="result-badge__label"><span class="pt">serviços em uma só home</span><span class="en">services on a single home screen</span></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="case__cover media-reveal">
+        <img src="../assets/img/central-do-paciente/capa.jpg" alt="Telas de login, home com os serviços e tempo de espera do pronto atendimento">
+      </figure>
+    </div>
+
+    <!-- ============ VISÃO GERAL ============ -->
+    <section class="case-section" id="visao-geral">
+      <div class="container case-grid">
+        <dl class="meta">
+          <div class="meta__item reveal-up"><dt><span class="pt">Cliente</span><span class="en">Client</span></dt>
+            <dd><span class="pt">Hospital com consultas, exames, check-up e pronto atendimento</span><span class="en">Hospital offering consultations, tests, check-ups and emergency care</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Empresa</span><span class="en">Company</span></dt><dd><span class="pt">Empresa de tecnologia</span><span class="en">Technology company</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Prazo</span><span class="en">Timeline</span></dt><dd><span class="pt">2 meses · 2023</span><span class="en">2 months · 2023</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Plataforma</span><span class="en">Platform</span></dt>
+            <dd><span class="pt">App mobile para pacientes</span><span class="en">Mobile app for patients</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Tecnologia</span><span class="en">Technology</span></dt>
+            <dd><span class="pt">Plataforma low-code</span><span class="en">Low-code platform</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Ferramentas</span><span class="en">Tools</span></dt><dd>Figma</dd></div>
+          <div class="meta__item reveal-up"><dt>Status</dt><dd><span class="status-dot"></span><span class="pt">Publicado e em uso</span><span class="en">Live and in use</span></dd></div>
+        </dl>
+
+        <div class="case-body">
+          <p class="lead-text reveal-up">
+            <span class="pt">As informações e os serviços do hospital estavam espalhados por canais diferentes. A necessidade era clara: centralizar tudo em um só lugar. Desenhei um app cuja home funciona como uma central de serviços, com dez funcionalidades organizadas pelo objetivo do paciente, de agendar uma consulta a encontrar o pronto atendimento.</span>
+            <span class="en">The hospital's information and services were scattered across different channels. The need was clear: bring everything into one place. I designed an app whose home screen works as a service hub, with ten features organised by what the patient wants to do, from booking an appointment to finding emergency care.</span>
+          </p>
+          <div class="role reveal-up">
+            <h2 class="role__label"><span class="pt">Meu papel</span><span class="en">My role</span></h2>
+            <p><span class="pt">Designer UX/UI: arquitetura da informação, fluxos, protótipos e UI, em parceria com o PO e os desenvolvedores.</span>
+              <span class="en">UX/UI Designer: information architecture, flows, prototypes and UI, in partnership with the PO and developers.</span></p>
+            <ul class="chips"><li><span class="pt">Arquitetura da informação</span><span class="en">Information architecture</span></li><li><span class="pt">Fluxos</span><span class="en">Flows</span></li><li><span class="pt">Protótipos</span><span class="en">Prototypes</span></li><li>UI</li><li><span class="pt">Acessibilidade</span><span class="en">Accessibility</span></li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 PROBLEMA ============ -->
+    <section class="case-section" id="problema">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>01</span> <span class="pt">O problema</span><span class="en">The problem</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Serviços <em>espalhados</em> por todo lado</span><span class="en">Services <em>scattered</em> everywhere</span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Para o paciente, isso significava procurar em lugares diferentes para resolver cada coisa. Para o hospital, manter tudo atualizado em cada canal, com risco de informações desencontradas.</span>
+            <span class="en">For patients, it meant looking in different places to sort out each thing. For the hospital, it meant keeping every channel up to date, with the risk of conflicting information.</span></p>
+        </header>
+
+        <div class="before-after">
+          <div class="before-after__row reveal-up">
+            <p class="before-after__old"><span class="pt">Serviços espalhados por vários canais</span><span class="en">Services spread across several channels</span></p>
+            <p class="before-after__new"><span class="pt">Uma única home com todos os serviços</span><span class="en">A single home screen with every service</span></p>
+          </div>
+          <div class="before-after__row reveal-up">
+            <p class="before-after__old"><span class="pt">O paciente precisava saber onde procurar</span><span class="en">Patients had to know where to look</span></p>
+            <p class="before-after__new"><span class="pt">Cada serviço a um toque, com ícone e nome claros</span><span class="en">Every service one tap away, with a clear icon and name</span></p>
+          </div>
+          <div class="before-after__row reveal-up">
+            <p class="before-after__old"><span class="pt">Informações difíceis de manter atualizadas em cada canal</span><span class="en">Information hard to keep up to date on each channel</span></p>
+            <p class="before-after__new"><span class="pt">Uma única fonte de informação, sempre atualizada</span><span class="en">A single source of information, always up to date</span></p>
+          </div>
+        </div>
+
+        <blockquote class="challenge reveal-up">
+          <p class="challenge__label"><span class="pt">Desafio de design</span><span class="en">Design challenge</span></p>
+          <p class="challenge__text"><span class="pt">Como reunir dez serviços diferentes em um app sem transformá-lo em um menu confuso?</span>
+            <span class="en">How might we bring ten different services into one app without turning it into a confusing menu?</span></p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ 02 ARQUITETURA ============ -->
+    <section class="case-section" id="arquitetura">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>02</span> <span class="pt">Arquitetura da informação</span><span class="en">Information architecture</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Organizado pelo <em>objetivo do paciente</em></span><span class="en">Organised by <em>what the patient wants</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Na tela, os dez serviços aparecem juntos na home. Na estrutura, cada grupo responde a uma pergunta: "quando?", "como está minha saúde?", "quem me atende?" e "preciso de ajuda".</span>
+            <span class="en">On screen, the ten services sit together on the home screen. In the structure, each group answers a question: "when?", "how is my health?", "who sees me?" and "I need help".</span></p>
+        </header>
+
+        <div class="tree reveal-up" aria-label="Arquitetura do app">
+          <div class="tree__node tree__node--root">Login</div>
+          <div class="tree__stem"></div>
+          <div class="tree__node tree__node--home"><span class="pt">Home: central de serviços</span><span class="en">Home: service hub</span></div>
+          <div class="tree__branches">
+            <div class="tree__col tree__col--hl"><span class="tree__node"><span class="pt">Agenda</span><span class="en">Schedule</span></span><span class="tree__leaf"><span class="pt">Agendar consulta</span><span class="en">Book appointment</span></span><span class="tree__leaf"><span class="pt">Minha agenda</span><span class="en">My schedule</span></span></div>
+            <div class="tree__col"><span class="tree__node"><span class="pt">Minha saúde</span><span class="en">My health</span></span><span class="tree__leaf"><span class="pt">Meus exames</span><span class="en">My tests</span></span><span class="tree__leaf">Check-up</span><span class="tree__leaf"><span class="pt">Receituário</span><span class="en">Prescriptions</span></span></div>
+            <div class="tree__col"><span class="tree__node"><span class="pt">Atendimento</span><span class="en">Care</span></span><span class="tree__leaf"><span class="pt">Médicos e especialistas</span><span class="en">Doctors and specialists</span></span><span class="tree__leaf"><span class="pt">Pronto Atendimento</span><span class="en">Emergency care</span></span><span class="tree__leaf"><span class="pt">Convênios</span><span class="en">Health plans</span></span></div>
+            <div class="tree__col"><span class="tree__node"><span class="pt">Ajuda</span><span class="en">Help</span></span><span class="tree__leaf"><span class="pt">Informações úteis</span><span class="en">Useful info</span></span><span class="tree__leaf"><span class="pt">Fale conosco</span><span class="en">Contact us</span></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 DECISÕES ============ -->
+    <section class="case-section" id="decisoes">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>03</span> <span class="pt">Decisões de design</span><span class="en">Design decisions</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Dez serviços que <em>parecem fáceis</em></span><span class="en">Ten services that <em>feel easy</em></span></h2>
+        </header>
+
+        <div class="decisions">
+          <ul>
+            <li class="reveal-up"><strong><span class="pt">Home em grade de cards</span><span class="en">A home grid of cards</span></strong><span class="pt">Os dez serviços visíveis de uma vez, em duas colunas, sem menus escondidos. O paciente reconhece o que precisa em segundos.</span><span class="en">All ten services visible at once, in two columns, with no hidden menus. Patients recognise what they need in seconds.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Ícone sempre com nome</span><span class="en">Icons always with a name</span></strong><span class="pt">Ícone de linha simples e um nome curto e direto. Ninguém precisa adivinhar o que um ícone significa.</span><span class="en">A simple line icon and a short, direct name. Nobody has to guess what an icon means.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Cards grandes e iguais</span><span class="en">Large, equal cards</span></strong><span class="pt">Áreas de toque amplas facilitam o uso por qualquer pessoa, inclusive idosos e quem tem dificuldade motora.</span><span class="en">Large touch areas make it easy for anyone, including older people and those with motor difficulties.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Ordem pelas tarefas mais comuns</span><span class="en">Ordered by the most common tasks</span></strong><span class="pt">Agendar e consultar a agenda no topo, onde o polegar alcança primeiro; ajuda e contato no fim.</span><span class="en">Booking and checking the schedule at the top, where the thumb reaches first; help and contact at the end.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Pronto Atendimento sempre visível</span><span class="en">Emergency care always visible</span></strong><span class="pt">Numa situação urgente, endereço e tempo de espera estão direto na home, sem navegar.</span><span class="en">In an emergency, address and waiting time are right on the home screen, no navigation needed.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Uma cor de destaque</span><span class="en">One accent colour</span></strong><span class="pt">O vermelho da marca só nos ícones, sobre fundo branco. Os serviços se destacam sem deixar a tela pesada.</span><span class="en">The brand red only on icons, on a white background. Services stand out without making the screen heavy.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 UI FINAL ============ -->
+    <section class="case-section" id="telas">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>04</span> <span class="pt">UI final</span><span class="en">Final UI</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Cada tela, <em>uma decisão</em></span><span class="en">Every screen, <em>a decision</em></span></h2>
+        </header>
+
+        <div class="screens">
+          <figure class="screen">
+            <div class="device device--lg media-reveal"><img src="../assets/img/central-do-paciente/home.jpg" alt="Home com os dez serviços em cards" loading="lazy"></div>
+            <figcaption><span class="screen__n">01</span><strong>Home</strong><span class="pt">Os dez serviços em uma grade previsível, na ordem das tarefas mais comuns.</span><span class="en">All ten services in a predictable grid, ordered by the most common tasks.</span></figcaption>
+          </figure>
+          <figure class="screen">
+            <div class="device device--lg media-reveal"><img src="../assets/img/central-do-paciente/agendar.jpg" alt="Agendar consulta com filtros por convênio, especialidade, médico e data" loading="lazy"></div>
+            <figcaption><span class="screen__n">02</span><strong><span class="pt">Agendar consulta</span><span class="en">Book an appointment</span></strong><span class="pt">Filtros em sequência: o convênio define as especialidades e os médicos que aparecem.</span><span class="en">Filters in sequence: the health plan defines which specialties and doctors appear.</span></figcaption>
+          </figure>
+          <figure class="screen">
+            <div class="device device--lg media-reveal"><img src="../assets/img/central-do-paciente/exames.jpg" alt="Meus exames agrupados por data" loading="lazy"></div>
+            <figcaption><span class="screen__n">03</span><strong><span class="pt">Meus exames</span><span class="en">My tests</span></strong><span class="pt">Agrupados por data, com o tipo de exame logo abaixo do nome.</span><span class="en">Grouped by date, with the type of test right below its name.</span></figcaption>
+          </figure>
+          <figure class="screen">
+            <div class="device device--lg media-reveal"><img src="../assets/img/central-do-paciente/medicos.jpg" alt="Lista de médicos por especialidade com convênios atendidos" loading="lazy"></div>
+            <figcaption><span class="screen__n">04</span><strong><span class="pt">Médicos e especialistas</span><span class="en">Doctors and specialists</span></strong><span class="pt">Por especialidade, com CRM e convênios atendidos, e atalho direto para agendar.</span><span class="en">By specialty, with licence number and accepted plans, plus a direct shortcut to book.</span></figcaption>
+          </figure>
+          <figure class="screen">
+            <div class="device device--lg media-reveal"><img src="../assets/img/central-do-paciente/receitas.jpg" alt="Receitas médicas com aviso sobre versões digitais" loading="lazy"></div>
+            <figcaption><span class="screen__n">05</span><strong><span class="pt">Receitas médicas</span><span class="en">Prescriptions</span></strong><span class="pt">Um aviso claro no topo explica quando a receita digital não vale para a compra do medicamento.</span><span class="en">A clear notice at the top explains when a digital prescription isn't valid for buying medicine.</span></figcaption>
+          </figure>
+          <figure class="screen">
+            <div class="device device--lg media-reveal"><img src="../assets/img/central-do-paciente/espera.jpg" alt="Tempo de espera estimado no pronto atendimento" loading="lazy"></div>
+            <figcaption><span class="screen__n">06</span><strong><span class="pt">Tempo de espera</span><span class="en">Waiting time</span></strong><span class="pt">O tempo estimado em destaque, para o paciente decidir antes de sair de casa.</span><span class="en">The estimated time front and centre, so patients can decide before leaving home.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 RESULTADO ============ -->
+    <section class="case-section" id="resultados">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>05</span> <span class="pt">Resultado e aprendizado</span><span class="en">Result and learning</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Um único ponto de <em>contato digital</em></span><span class="en">A single point of <em>digital contact</em></span></h2>
+        </header>
+
+        <div class="case-grid">
+          <div class="big-stats">
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="10">0</span><p><span class="pt">serviços reunidos em uma só tela</span><span class="en">services gathered on one screen</span></p></div>
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="1">0</span><p><span class="pt">canal para manter tudo atualizado</span><span class="en">channel to keep everything up to date</span></p></div>
+          </div>
+          <div class="case-body">
+            <p class="lead-text reveal-up"><span class="pt">O hospital passou a ter um único ponto de contato digital com o paciente. Agendamento, exames, receitas, check-up, convênios, médicos, pronto atendimento e informações úteis ficaram reunidos em uma só tela, e as informações passaram a ser mantidas em um só lugar.</span>
+              <span class="en">The hospital now has a single digital point of contact with patients. Booking, tests, prescriptions, check-ups, health plans, doctors, emergency care and useful information sit on one screen, and the information is maintained in one place.</span></p>
+            <p class="insight reveal-up"><span class="pt">Centralizar não é juntar tudo em uma tela, e sim organizar pelo jeito que o paciente pensa.</span><span class="en">Centralising isn't putting everything on one screen; it's organising it the way the patient thinks.</span></p>
+          </div>
+        </div>
+
+        <div class="next-steps reveal-up">
+          <p class="info-card__label"><span class="pt">Próximo passo</span><span class="en">Next step</span></p>
+          <p><span class="pt">Testar a home com pacientes e medir o uso de cada serviço para validar a ordem dos cards.</span>
+            <span class="en">Test the home screen with patients and measure the use of each service to validate the order of the cards.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMO PROJETO + CONTATO ============ -->
+    <a href="talkers.html" class="next-project" data-cursor>
+      <div class="container">
+        <p class="eyebrow"><span class="pt">Próximo projeto</span><span class="en">Next project</span></p>
+        <p class="next-project__title">Talkers
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+      </div>
+    </a>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="contact.eyebrow">Contato</p>
+        <h2 class="contact__title">
+          <span class="line"><span class="split" data-i18n="contact.t1">Vamos criar</span></span>
+          <span class="line"><em class="split" data-i18n="contact.t2">algo juntos?</em></span>
+        </h2>
+        <div class="contact__links">
+          <a href="mailto:antunessbrunaa@gmail.com" class="contact__mail magnetic">antunessbrunaa@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span class="year">2026</span> Bruna Antunes</p>
+      <p data-i18n="footer.made">Desenhado com cuidado no Brasil</p>
+      <a href="#" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../js/brand.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

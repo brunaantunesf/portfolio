@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E-commerce Sex Shop | Bruna Antunes</title>
+  <meta name="description" content="Projeto: e-commerce de bem-estar íntimo na Tray, com estudo de usabilidade, discrição, sigilo e um visual acolhedor, por Bruna Antunes.">
+  <meta property="og:title" content="E-commerce Sex Shop | Bruna Antunes">
+  <meta property="og:description" content="Uma loja de bem-estar íntimo fácil de usar, segura e discreta, pensada para a cliente comprar sem constrangimento.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') d.setAttribute('lang', 'en');
+      d.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Jost:wght@200&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/case.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name">Sex Shop</span>
+    <span class="loader__count">0</span>
+  </div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-i18n="cursor.view">Ver projeto</span></div>
+
+  <header class="header">
+    <a href="../index.html" class="logo" aria-label="Bruna Antunes — início">
+      <span class="brand-sign" data-brand-sign="header"></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html" class="nav__link" data-i18n="nav.home">Home</a>
+      <a href="../projetos.html" class="nav__link" data-i18n="nav.work">Projetos</a>
+      <a href="../index.html#sobre" class="nav__link" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" class="nav__link" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro" data-i18n-aria="theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="../index.html" data-i18n="nav.home">Home</a>
+    <a href="../projetos.html" data-i18n="nav.work">Projetos</a>
+    <a href="../index.html#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#contato" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main id="conteudo">
+    <!-- ============ CAPA ============ -->
+    <section class="hero hero--case">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <a href="../projetos.html#ecommerce" class="back reveal-up">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span class="pt">Todos os projetos</span><span class="en">All projects</span>
+        </a>
+        <p class="eyebrow reveal-up">Web &amp; E-commerce</p>
+        <h1 class="hero__title case__title" aria-label="Sex Shop">
+          <span class="line"><span class="split">Sex</span></span>
+          <span class="line"><span class="split">Shop</span></span>
+        </h1>
+        <p class="case__subtitle reveal-up">
+          <span class="pt">Uma loja de bem-estar íntimo fácil de usar, segura e discreta, pensada para a cliente comprar sem constrangimento.</span>
+          <span class="en">An intimate wellness store that is easy to use, safe and discreet, designed so customers can shop without embarrassment.</span>
+        </p>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="case__cover media-reveal">
+        <img src="../assets/img/sex-shop/capa.jpg" alt="Loja de bem-estar íntimo em notebook e celular, em tons de coral e rosa">
+      </figure>
+    </div>
+
+    <!-- ============ VISÃO GERAL ============ -->
+    <section class="case-section" id="visao-geral">
+      <div class="container case-grid">
+        <dl class="meta">
+          <div class="meta__item reveal-up"><dt><span class="pt">Cliente</span><span class="en">Client</span></dt>
+            <dd><span class="pt">Sex shop com loja física e Mercado Livre · Agência</span><span class="en">Adult store with a physical shop and Mercado Livre · Agency</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Prazo e plataforma</span><span class="en">Timeline and platform</span></dt><dd><span class="pt">5 dias · 2022 · Tray</span><span class="en">5 days · 2022 · Tray</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Meu papel</span><span class="en">My role</span></dt><dd><span class="pt">Estudo de usabilidade, fluxograma, layout e banners</span><span class="en">Usability study, flowchart, layout and banners</span></dd></div>
+        </dl>
+
+        <div class="case-body">
+          <p class="lead-text reveal-up">
+            <span class="pt">A loja queria um e-commerce próprio de produtos ligados à intimidade, ao prazer e ao bem-estar. Fiz um estudo de usabilidade com uma pequena amostra de usuárias e desenhei uma loja leve e acolhedora, que não parece um sex shop à primeira vista e deixa claro, em cada etapa, que a compra é sigilosa.</span>
+            <span class="en">The store wanted its own e-commerce for intimacy, pleasure and wellness products. I ran a usability study with a small sample of users and designed a light, welcoming store that doesn't look like an adult shop at first glance and makes clear, at every step, that the purchase is confidential.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 PROBLEMA ============ -->
+    <section class="case-section" id="problema">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>01</span> <span class="pt">O problema</span><span class="en">The problem</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">"Alguém vai ver <em>isso na minha tela</em>?"</span><span class="en">"Will someone see <em>this on my screen</em>?"</span></h2>
+        </header>
+        <div class="case-grid">
+          <div></div>
+          <div class="case-body">
+            <p class="reveal-up"><span class="pt">Comprar produtos íntimos ainda envolve tabu. Online, o medo é de exposição: quem vai ver a embalagem, o que vai aparecer na fatura, o que alguém vai pensar se olhar a tela. E muitos sites do segmento têm um visual escuro e apelativo, que afasta justamente quem está começando.</span>
+              <span class="en">Buying intimate products still carries a taboo. Online, the fear is exposure: who will see the package, what will show on the bill, what someone will think if they glance at the screen. And many sites in this segment look dark and explicit, driving away exactly the people who are just starting.</span></p>
+          </div>
+        </div>
+
+        <blockquote class="challenge reveal-up">
+          <p class="challenge__label"><span class="pt">Desafio de design</span><span class="en">Design challenge</span></p>
+          <p class="challenge__text"><span class="pt">Como criar uma loja de produtos íntimos que transmita confiança e bem-estar, e não constrangimento?</span>
+            <span class="en">How might we create an intimate products store that conveys trust and wellbeing, not embarrassment?</span></p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ 02 SOLUÇÃO ============ -->
+    <section class="case-section" id="solucao">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>02</span> <span class="pt">A solução</span><span class="en">The solution</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Bem-estar, <em>não tabu</em></span><span class="en">Wellbeing, <em>not taboo</em></span></h2>
+        </header>
+
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/sex-shop/desktop-topo.jpg" alt="Topo da loja com aviso de embalagem discreta, menu, banner e vitrine" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Discrição e sigilo</span><span class="en">Discretion and confidentiality</span></strong><span class="pt">O site avisa de forma clara que a embalagem é discreta e que o nome na fatura é neutro, antes mesmo do checkout. O aviso de conteúdo +18 deixa a cliente segura de que está em um ambiente adulto e responsável.</span><span class="en">The site clearly states that packaging is discreet and the billing name is neutral, even before checkout. The 18+ notice reassures customers they are in a responsible adult space.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Visual que não parece sex shop</span><span class="en">A look that doesn't scream adult store</span></strong><span class="pt">Coral e rosa, com fotos de produto em fundo limpo, deixam a loja com cara de marca de bem-estar. Se alguém olhar de relance, não vê nada apelativo.</span><span class="en">Coral and pink, with products on clean backgrounds, give the store the feel of a wellness brand. A passing glance shows nothing explicit.</span></li>
+          </ul>
+        </div>
+
+        <div class="ux-block">
+          <figure class="shot media-reveal"><img src="../assets/img/sex-shop/produto-topo.jpg" alt="Página de produto com galeria, cores, tamanhos, mensagem para presente, Comprar e frete" loading="lazy"></figure>
+          <ul class="ux-notes">
+            <li class="reveal-up"><strong><span class="pt">Linguagem leve</span><span class="en">Light language</span></strong><span class="pt">Vitrines como "Os Queridinhos" e "Descontos Exclusivos" deixam a navegação mais próxima e menos constrangedora.</span><span class="en">Showcases like "Favourites" and "Exclusive Deals" make browsing friendlier and less awkward.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Produto que tira dúvidas</span><span class="en">A product page that answers questions</span></strong><span class="pt">Fotos em fundo limpo, variações de cor, Compre junto e descrição completa, para tirar dúvidas de uso antes da compra.</span><span class="en">Clean-background photos, colour variations, Buy together and a full description, to answer usage questions before buying.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 VISUAL E MOBILE ============ -->
+    <section class="case-section case-section--tint" id="visual">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>03</span> <span class="pt">Visual e mobile</span><span class="en">Visuals and mobile</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Leveza, feminilidade e <em>confiança</em></span><span class="en">Lightness, femininity and <em>trust</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">Uma paleta quente e acolhedora, tipografia Roboto e muito espaço em branco. Muitas clientes compram pelo celular justamente pela privacidade: no mobile, o menu lateral organiza as categorias e as vitrines deslizam para o lado.</span>
+            <span class="en">A warm, welcoming palette, Roboto typography and plenty of white space. Many customers shop on their phones precisely for privacy: on mobile, the side menu organises categories and showcases swipe sideways.</span></p>
+        </header>
+
+        <!-- Cores medidas nas telas do layout -->
+        <div class="mini-palette mini-palette--4 reveal-up" aria-label="Paleta">
+          <span style="--sw:#f16b6a"><b>#F16B6A</b><i class="pt">Coral · cabeçalho e destaques</i><i class="en">Coral · header and highlights</i></span>
+          <span style="--sw:#070707"><b>#070707</b><i class="pt">Preto · aviso e newsletter</i><i class="en">Black · notice and newsletter</i></span>
+          <span style="--sw:#077c19"><b>#077C19</b><i class="pt">Verde · Comprar</i><i class="en">Green · Buy</i></span>
+          <span style="--sw:#fafafa" class="mini-palette__light"><b>#FAFAFA</b><i class="pt">Cinza-claro · fundos</i><i class="en">Light grey · backgrounds</i></span>
+        </div>
+
+        <div class="phone-solo">
+          <div class="device device--lg phone-scroll media-reveal">
+            <div class="phone-scroll__screen" data-scroll-shot><img src="../assets/img/sex-shop/mobile-pagina.jpg" alt="Home completa da loja no celular" loading="lazy"></div>
+          </div>
+          <p class="strip-hint phone-solo__hint"><span class="pt">Role para ver a home mobile inteira passando na tela</span><span class="en">Scroll to watch the full mobile home move across the screen</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 RESULTADO ============ -->
+    <section class="case-section" id="resultados">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>04</span> <span class="pt">Resultado</span><span class="en">Result</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Discrição, sigilo e <em>acolhimento</em></span><span class="en">Discretion, confidentiality and <em>welcome</em></span></h2>
+        </header>
+
+        <div class="case-grid">
+          <div class="big-stats">
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="5">0</span><p><span class="pt">dias de design, publicado na Tray</span><span class="en">days of design, launched on Tray</span></p></div>
+          </div>
+          <div class="case-body">
+            <p class="lead-text reveal-up"><span class="pt">A loja ganhou seu e-commerce próprio, além da loja física e do Mercado Livre, publicado com as respostas que o estudo de usabilidade apontou: discrição, sigilo e um ambiente acolhedor.</span>
+              <span class="en">The store got its own e-commerce, alongside its physical shop and Mercado Livre, launched with the answers the usability study revealed: discretion, confidentiality and a welcoming space.</span></p>
+            <p class="insight reveal-up"><span class="pt">Em temas sensíveis, conforto é a principal funcionalidade.</span><span class="en">On sensitive topics, comfort is the main feature.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMO PROJETO + CONTATO ============ -->
+    <a href="servicos-automotivos.html" class="next-project" data-cursor>
+      <div class="container">
+        <p class="eyebrow"><span class="pt">Próximo projeto</span><span class="en">Next project</span></p>
+        <p class="next-project__title">Serviços Automotivos
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+      </div>
+    </a>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="contact.eyebrow">Contato</p>
+        <h2 class="contact__title">
+          <span class="line"><span class="split" data-i18n="contact.t1">Vamos criar</span></span>
+          <span class="line"><em class="split" data-i18n="contact.t2">algo juntos?</em></span>
+        </h2>
+        <div class="contact__links">
+          <a href="mailto:antunessbrunaa@gmail.com" class="contact__mail magnetic">antunessbrunaa@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span class="year">2026</span> Bruna Antunes</p>
+      <p data-i18n="footer.made">Desenhado com cuidado no Brasil</p>
+      <a href="#" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../js/brand.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

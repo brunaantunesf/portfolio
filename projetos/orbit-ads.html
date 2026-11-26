@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orbit Ads | Bruna Antunes</title>
+  <meta name="description" content="Projeto: landing page em WordPress para a agência de performance Orbit Ads. Pesquisa, estrutura de conversão, UI, ilustrações animadas e montagem por Bruna Antunes.">
+  <meta property="og:title" content="Orbit Ads | Bruna Antunes">
+  <meta property="og:description" content="O primeiro site de uma agência de performance digital, pensado para transformar visitas em conversas no WhatsApp.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') d.setAttribute('lang', 'en');
+      d.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Open+Sans:wght@400;600;700;800&family=Jost:wght@200&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/case.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name">Orbit Ads</span>
+    <span class="loader__count">0</span>
+  </div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-i18n="cursor.view">Ver projeto</span></div>
+
+  <header class="header">
+    <a href="../index.html" class="logo" aria-label="Bruna Antunes — início">
+      <span class="brand-sign" data-brand-sign="header"></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html" class="nav__link" data-i18n="nav.home">Home</a>
+      <a href="../projetos.html" class="nav__link" data-i18n="nav.work">Projetos</a>
+      <a href="../index.html#sobre" class="nav__link" data-i18n="nav.about">Sobre</a>
+      <a href="#contato" class="nav__link" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+        <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro" data-i18n-aria="theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="../index.html" data-i18n="nav.home">Home</a>
+    <a href="../projetos.html" data-i18n="nav.work">Projetos</a>
+    <a href="../index.html#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#contato" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main id="conteudo">
+    <!-- ============ CAPA ============ -->
+    <section class="hero hero--case">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <a href="../projetos.html#ecommerce" class="back reveal-up">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span class="pt">Todos os projetos</span><span class="en">All projects</span>
+        </a>
+        <p class="eyebrow reveal-up">Web &amp; E-commerce</p>
+        <h1 class="hero__title case__title" aria-label="Orbit Ads">
+          <span class="line"><span class="split">Orbit</span> <span class="split">Ads</span></span>
+        </h1>
+        <p class="case__subtitle reveal-up">
+          <span class="pt">O primeiro site de uma agência de performance digital, pensado para transformar visitas em conversas no WhatsApp.</span>
+          <span class="en">The first website of a digital performance agency, designed to turn visits into WhatsApp conversations.</span>
+        </p>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="case__cover media-reveal">
+        <img src="../assets/img/orbit-ads/capa.jpg" alt="Site da Orbit Ads em notebook e celular">
+      </figure>
+    </div>
+
+    <!-- ============ VISÃO GERAL ============ -->
+    <section class="case-section" id="visao-geral">
+      <div class="container case-grid">
+        <dl class="meta">
+          <div class="meta__item reveal-up"><dt><span class="pt">Cliente</span><span class="en">Client</span></dt>
+            <dd><span class="pt">Orbit Ads, agência de marketing e performance digital</span><span class="en">Orbit Ads, a digital marketing and performance agency</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Empresa</span><span class="en">Company</span></dt><dd><span class="pt">Agência</span><span class="en">Agency</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Prazo</span><span class="en">Timeline</span></dt><dd><span class="pt">1 mês · 2022</span><span class="en">1 month · 2022</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Plataforma</span><span class="en">Platform</span></dt>
+            <dd><span class="pt">Site responsivo em WordPress (desktop, tablet e mobile)</span><span class="en">Responsive WordPress website (desktop, tablet and mobile)</span></dd></div>
+          <div class="meta__item reveal-up"><dt><span class="pt">Ferramentas</span><span class="en">Tools</span></dt><dd>Figma, Photoshop, Illustrator, WordPress</dd></div>
+        </dl>
+
+        <div class="case-body">
+          <p class="lead-text reveal-up">
+            <span class="pt">A Orbit Ads era uma agência nova, sem presença na web. Criei o site do zero, com um conceito visual espacial que nasce do próprio nome da marca, e uma estrutura pensada para levar pequenas empresas a pedir orçamento pelo WhatsApp.</span>
+            <span class="en">Orbit Ads was a new agency with no web presence. I created the website from scratch, with a space-themed visual concept born from the brand's own name, and a structure designed to lead small businesses to request a quote via WhatsApp.</span>
+          </p>
+          <div class="role reveal-up">
+            <h2 class="role__label"><span class="pt">Meu papel</span><span class="en">My role</span></h2>
+            <p><span class="pt">Designer única do projeto, de ponta a ponta: pesquisa, estrutura, UI, ilustrações animadas e montagem no WordPress.</span>
+              <span class="en">Sole designer on the project, end to end: research, structure, UI, animated illustrations and WordPress build.</span></p>
+            <ul class="chips"><li><span class="pt">Pesquisa</span><span class="en">Research</span></li><li><span class="pt">Arquitetura de conversão</span><span class="en">Conversion architecture</span></li><li>UI</li><li><span class="pt">Ilustração e animação</span><span class="en">Illustration and motion</span></li><li>WordPress</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 DESAFIO ============ -->
+    <section class="case-section" id="desafio">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>01</span> <span class="pt">Contexto e problema</span><span class="en">Context and problem</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Uma agência de marketing <em>sem site</em></span><span class="en">A marketing agency <em>with no website</em></span></h2>
+        </header>
+        <div class="case-grid">
+          <div></div>
+          <div class="case-body">
+            <p class="reveal-up"><span class="pt">Uma agência de marketing sem site perde credibilidade logo no primeiro contato: se ela não cuida da própria presença digital, por que cuidaria da do cliente?</span>
+              <span class="en">A marketing agency without a website loses credibility at first contact: if it doesn't take care of its own digital presence, why would it take care of a client's?</span></p>
+          </div>
+        </div>
+
+        <h3 class="case-h3 reveal-up needs-title"><span class="pt">O que o site precisava fazer</span><span class="en">What the website needed to do</span></h3>
+        <ol class="needs">
+          <li class="reveal-up"><span class="needs__n">01</span><strong><span class="pt">Apresentar a agência</span><span class="en">Introduce the agency</span></strong><span class="pt">e passar confiança para quem ainda não a conhecia.</span><span class="en">and build trust with people who didn't know it yet.</span></li>
+          <li class="reveal-up"><span class="needs__n">02</span><strong><span class="pt">Explicar os serviços</span><span class="en">Explain the services</span></strong><span class="pt">de forma clara para pequenos empresários, que nem sempre dominam termos de marketing.</span><span class="en">clearly for small business owners, who don't always know marketing jargon.</span></li>
+          <li class="reveal-up"><span class="needs__n">03</span><strong><span class="pt">Mostrar portfólio e resultados</span><span class="en">Show portfolio and results</span></strong><span class="pt">para provar a capacidade da equipe.</span><span class="en">to prove what the team can do.</span></li>
+          <li class="reveal-up"><span class="needs__n">04</span><strong><span class="pt">Gerar contatos</span><span class="en">Generate leads</span></strong><span class="pt">levando o visitante a pedir orçamento.</span><span class="en">by leading visitors to request a quote.</span></li>
+          <li class="reveal-up"><span class="needs__n">05</span><strong><span class="pt">Se destacar</span><span class="en">Stand out</span></strong><span class="pt">entre concorrentes com sites parecidos entre si.</span><span class="en">among competitors whose websites all looked alike.</span></li>
+        </ol>
+
+        <blockquote class="challenge reveal-up">
+          <p class="challenge__label"><span class="pt">Desafio de design</span><span class="en">Design challenge</span></p>
+          <p class="challenge__text"><span class="pt">Como criar uma marca memorável na web e, ao mesmo tempo, um caminho curto até o contato?</span>
+            <span class="en">How might we create a memorable brand on the web and, at the same time, a short path to contact?</span></p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ 02 PESQUISA ============ -->
+    <section class="case-section" id="pesquisa">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>02</span> <span class="pt">Processo · Pesquisa</span><span class="en">Process · Research</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Entender a agência e <em>quem compra</em> dela</span><span class="en">Understanding the agency and <em>who buys</em> from it</span></h2>
+        </header>
+
+        <div class="two-cards">
+          <article class="info-card reveal-up">
+            <p class="info-card__label"><span class="pt">Sobre a agência</span><span class="en">About the agency</span></p>
+            <p><span class="pt">Levantei com a equipe os serviços, os valores, o público-alvo e o diferencial da Orbit Ads: foco em performance e resultado mensurável.</span>
+              <span class="en">With the team, I mapped Orbit Ads' services, values, target audience and differentiator: a focus on performance and measurable results.</span></p>
+          </article>
+          <article class="info-card reveal-up">
+            <p class="info-card__label"><span class="pt">Público-alvo: pequenas empresas</span><span class="en">Target audience: small businesses</span></p>
+            <p><span class="pt">Donos de negócio com pouco tempo, que querem vender mais mas nem sempre sabem o que é tráfego pago ou SEO. Eles decidem rápido e preferem conversar direto, de preferência pelo WhatsApp.</span>
+              <span class="en">Busy business owners who want to sell more but don't always know what paid traffic or SEO means. They decide fast and prefer to talk directly, ideally on WhatsApp.</span></p>
+          </article>
+        </div>
+
+        <div class="competitors">
+          <h3 class="case-h3 reveal-up"><span class="pt">Análise de concorrência</span><span class="en">Competitive analysis</span></h3>
+          <p class="case-intro reveal-up competitors__intro"><span class="pt">Analisei sites de agências de marketing digital da região e de referência nacional.</span><span class="en">I analysed websites of digital marketing agencies, both local and nationally recognised.</span></p>
+          <div class="competitors__grid">
+            <article class="competitor reveal-up">
+              <p class="competitor__name"><span class="pt">Concorrente A</span><span class="en">Competitor A</span></p>
+              <p class="competitor__good"><span class="pt">Serviços logo no topo</span><span class="en">Services right at the top</span></p>
+              <p class="competitor__bad"><span class="pt">Visual genérico, igual a templates prontos</span><span class="en">Generic look, just like off-the-shelf templates</span></p>
+            </article>
+            <article class="competitor reveal-up">
+              <p class="competitor__name"><span class="pt">Concorrente B</span><span class="en">Competitor B</span></p>
+              <p class="competitor__good"><span class="pt">Cases com números de resultado</span><span class="en">Case studies with result numbers</span></p>
+              <p class="competitor__bad"><span class="pt">Formulário longo, com muitos campos</span><span class="en">Long form with too many fields</span></p>
+            </article>
+            <article class="competitor reveal-up">
+              <p class="competitor__name"><span class="pt">Concorrente C</span><span class="en">Competitor C</span></p>
+              <p class="competitor__good"><span class="pt">Botão de WhatsApp visível</span><span class="en">Visible WhatsApp button</span></p>
+              <p class="competitor__bad"><span class="pt">Textos técnicos, difíceis para leigos</span><span class="en">Technical copy, hard for non-experts</span></p>
+            </article>
+          </div>
+        </div>
+
+        <div class="statement statement--accent takeaway reveal-up">
+          <p class="statement__label"><span class="pt">O que levei para o projeto</span><span class="en">What I took into the project</span></p>
+          <p class="statement__text"><span class="pt">Serviços em destaque logo no início, linguagem simples, contato a um clique pelo WhatsApp e uma identidade visual que fugisse do padrão "template de agência".</span>
+            <span class="en">Services featured right at the start, plain language, contact one click away on WhatsApp, and a visual identity that broke away from the "agency template" look.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 ARQUITETURA E CONVERSÃO ============ -->
+    <section class="case-section" id="arquitetura">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>03</span> <span class="pt">Processo · Arquitetura e estratégia de conversão</span><span class="en">Process · Architecture and conversion strategy</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Uma página que segue o <em>raciocínio</em> de quem visita</span><span class="en">A page that follows the visitor's <em>train of thought</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">A ordem das seções partiu das referências da concorrência e segue o raciocínio de quem visita:</span>
+            <span class="en">The section order came from the competitive references and follows the visitor's reasoning:</span></p>
+        </header>
+
+        <ol class="reasoning">
+          <li class="reveal-up"><span class="pt">O que vocês fazem?</span><span class="en">What do you do?</span></li>
+          <li class="reveal-up"><span class="pt">Por que confiar?</span><span class="en">Why trust you?</span></li>
+          <li class="reveal-up"><span class="pt">Como falo com vocês?</span><span class="en">How do I reach you?</span></li>
+        </ol>
+
+        <div class="stack" role="table" aria-label="Estrutura da página">
+          <div class="stack__row stack__row--head" role="row">
+            <span role="columnheader">#</span>
+            <span role="columnheader"><span class="pt">Seção</span><span class="en">Section</span></span>
+            <span role="columnheader"><span class="pt">Papel na jornada</span><span class="en">Role in the journey</span></span>
+            <span role="columnheader">CTA</span>
+          </div>
+          <div class="stack__row reveal-up" role="row">
+            <span class="stack__n" role="cell">1</span>
+            <strong role="cell"><span class="pt">Hero: "Performance digital" + mascote</span><span class="en">Hero: "Digital performance" + mascot</span></strong>
+            <span role="cell"><span class="pt">Chamar atenção e dizer o que a agência faz</span><span class="en">Grab attention and say what the agency does</span></span>
+            <span class="stack__cta" role="cell"><span class="pt">Falar no WhatsApp</span><span class="en">Chat on WhatsApp</span></span>
+          </div>
+          <div class="stack__row reveal-up" role="row">
+            <span class="stack__n" role="cell">2</span>
+            <strong role="cell"><span class="pt">Serviços em destaque</span><span class="en">Featured services</span></strong>
+            <span role="cell"><span class="pt">Mostrar rápido o que a agência oferece</span><span class="en">Quickly show what the agency offers</span></span>
+            <span class="stack__cta" role="cell"><span class="pt">Pedir orçamento</span><span class="en">Request a quote</span></span>
+          </div>
+          <div class="stack__row reveal-up" role="row">
+            <span class="stack__n" role="cell">3</span>
+            <strong role="cell"><span class="pt">Sobre nós</span><span class="en">About us</span></strong>
+            <span role="cell"><span class="pt">História, equipe, valores e experiência: gerar confiança</span><span class="en">Story, team, values and experience: build trust</span></span>
+            <span class="stack__cta stack__cta--none" role="cell">—</span>
+          </div>
+          <div class="stack__row reveal-up" role="row">
+            <span class="stack__n" role="cell">4</span>
+            <strong role="cell"><span class="pt">Contato (perto do rodapé)</span><span class="en">Contact (near the footer)</span></strong>
+            <span role="cell"><span class="pt">Formulário curto para quem prefere e-mail</span><span class="en">Short form for those who prefer email</span></span>
+            <span class="stack__cta" role="cell"><span class="pt">Enviar</span><span class="en">Send</span></span>
+          </div>
+          <div class="stack__row reveal-up" role="row">
+            <span class="stack__n" role="cell">5</span>
+            <strong role="cell"><span class="pt">Rodapé</span><span class="en">Footer</span></strong>
+            <span role="cell"><span class="pt">Redes sociais e newsletter</span><span class="en">Social media and newsletter</span></span>
+            <span class="stack__cta" role="cell"><span class="pt">Inscrever-se</span><span class="en">Subscribe</span></span>
+          </div>
+        </div>
+
+        <div class="decisions">
+          <h3 class="case-h3 reveal-up"><span class="pt">Decisões de conversão</span><span class="en">Conversion decisions</span></h3>
+          <ul>
+            <li class="reveal-up"><strong><span class="pt">WhatsApp como ação principal</span><span class="en">WhatsApp as the primary action</span></strong><span class="pt">Pequenos empresários preferem conversar a preencher formulário. Por isso o WhatsApp aparece em vários pontos da página, e o formulário fica como alternativa.</span><span class="en">Small business owners would rather chat than fill in a form. So WhatsApp appears at several points on the page, with the form as an alternative.</span></li>
+            <li class="reveal-up"><strong><span class="pt">CTAs espalhados</span><span class="en">CTAs throughout</span></strong><span class="pt">O visitante não precisa chegar ao fim da página para entrar em contato. Em cada seção há uma ação clara para quem já decidiu.</span><span class="en">Visitors don't need to reach the bottom of the page to get in touch. Every section has a clear action for those who have already decided.</span></li>
+            <li class="reveal-up"><strong><span class="pt">Navegação</span><span class="en">Navigation</span></strong><span class="pt">Menu sempre visível e simples, para o visitante pular direto para o que procura.</span><span class="en">A simple, always-visible menu so visitors can jump straight to what they need.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 CONCEITO VISUAL E STYLE GUIDE ============ -->
+    <section class="case-section case-section--tint" id="conceito">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>04</span> <span class="pt">Solução · Conceito visual e style guide</span><span class="en">Solution · Visual concept and style guide</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">"Ultrapasse as fronteiras do <em>cosmos</em>"</span><span class="en">"Go beyond the frontiers of the <em>cosmos</em>"</span></h2>
+        </header>
+
+        <div class="case-grid">
+          <figure class="concept-shot media-reveal"><img src="../assets/img/orbit-ads/desktop-sobre.jpg" alt="Seção Sobre nós com o astronauta mascote" loading="lazy"></figure>
+          <div class="case-body">
+            <p class="lead-text reveal-up"><span class="pt">O tema espacial nasceu do nome Orbit e virou a metáfora da agência: levar pequenos negócios mais longe.</span>
+              <span class="en">The space theme was born from the name Orbit and became the agency's metaphor: taking small businesses further.</span></p>
+            <p class="reveal-up"><span class="pt">Um astronauta acompanha o visitante pela página, em poses diferentes para cada seção (trabalhando no notebook, comemorando, descansando na lua). Isso deixa a marca simpática e memorável, longe do visual frio de muitas agências.</span>
+              <span class="en">An astronaut guides visitors through the page, in a different pose for each section (working on a laptop, celebrating, resting on the moon). This makes the brand friendly and memorable, far from the cold look of many agencies.</span></p>
+            <p class="reveal-up"><strong><span class="pt">Movimento:</span><span class="en">Motion:</span></strong> <span class="pt">ícones e ilustrações animadas, integrados ao WordPress, ajudam a entender o conteúdo e dão vida à página sem pesar o carregamento.</span>
+              <span class="en">animated icons and illustrations, built into WordPress, help explain the content and bring the page to life without slowing it down.</span></p>
+          </div>
+        </div>
+
+        <div class="palette palette--3">
+          <div class="swatch reveal-up" style="--sw:#0083f8"><span class="swatch__chip"></span><p class="swatch__name"><span class="pt">Azul · Primária</span><span class="en">Blue · Primary</span></p><p class="swatch__hex">#0083F8</p><p class="swatch__use"><span class="pt">Energia e tecnologia: fundos, destaques e botões</span><span class="en">Energy and technology: backgrounds, highlights and buttons</span></p></div>
+          <div class="swatch reveal-up" style="--sw:#3a3a3a"><span class="swatch__chip"></span><p class="swatch__name"><span class="pt">Cinza · Secundária</span><span class="en">Grey · Secondary</span></p><p class="swatch__hex">#3A3A3A</p><p class="swatch__use"><span class="pt">Textos e contraste</span><span class="en">Text and contrast</span></p></div>
+          <div class="swatch reveal-up" style="--sw:#ffffff"><span class="swatch__chip"></span><p class="swatch__name"><span class="pt">Branco · Apoio</span><span class="en">White · Support</span></p><p class="swatch__hex">#FFFFFF</p><p class="swatch__use"><span class="pt">Respiro e leitura</span><span class="en">Breathing room and readability</span></p></div>
+        </div>
+
+        <div class="ds">
+          <div class="ds__item reveal-up"><h3><span class="pt">Tipografia</span><span class="en">Typography</span></h3><p><span class="pt">Open Sans, do título ao texto corrido: legível em qualquer tela.</span><span class="en">Open Sans, from headlines to body text: readable on any screen.</span></p>
+            <div class="type-demo" aria-hidden="true"><span class="type-demo__aa" style="font-weight:800">Aa</span><span class="type-demo__info">Open Sans<br><small>Regular · Bold · ExtraBold</small></span></div></div>
+          <div class="ds__item reveal-up"><h3><span class="pt">Ícones</span><span class="en">Icons</span></h3><p><span class="pt">Redes sociais em formas orgânicas, como planetas, e atalhos de WhatsApp e e-mail.</span><span class="en">Social icons in organic, planet-like shapes, plus WhatsApp and email shortcuts.</span></p>
+            <div class="blob-icons" aria-hidden="true"><span>f</span><span>in</span><span>ig</span></div></div>
+          <div class="ds__item reveal-up"><h3><span class="pt">Botões</span><span class="en">Buttons</span></h3><p><span class="pt">Arredondados, em azul sólido para ações principais e contorno para secundárias.</span><span class="en">Rounded, solid blue for primary actions and outlined for secondary ones.</span></p>
+            <div class="ds__demo" aria-hidden="true"><span class="orbit-btn"><span class="pt">Fale com a Orbit</span><span class="en">Talk to Orbit</span></span><span class="orbit-btn orbit-btn--ghost"><span class="pt">Nossos serviços</span><span class="en">Our services</span></span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 TELAS DESKTOP ============ -->
+    <section class="case-section" id="desktop">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>05</span> <span class="pt">Solução · Telas desktop</span><span class="en">Solution · Desktop screens</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">A página inteira, <em>do hero ao rodapé</em></span><span class="en">The whole page, <em>from hero to footer</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">O site é responsivo: a mesma estrutura se adapta a desktop, tablet e smartphone, com o menu sempre acessível. Role para ver a página passando na tela.</span>
+            <span class="en">The website is responsive: the same structure adapts to desktop, tablet and smartphone, with the menu always within reach. Scroll to watch the page move across the screen.</span></p>
+        </header>
+
+        <!-- Notebook: a imagem rola dentro da tela conforme a página rola -->
+        <div class="laptop reveal-up">
+          <div class="laptop__screen" data-scroll-shot>
+            <img src="../assets/img/orbit-ads/desktop-pagina.jpg" alt="Página completa do site da Orbit Ads" loading="lazy">
+          </div>
+          <div class="laptop__base" aria-hidden="true"></div>
+        </div>
+
+        <div class="sections-list">
+          <figure class="section-shot">
+            <div class="shot media-reveal"><img src="../assets/img/orbit-ads/desktop-hero.jpg" alt="Hero do site da Orbit Ads" loading="lazy"></div>
+            <figcaption><span class="screen__n">01</span><strong>Hero</strong><span class="pt">"Performance digital para você ultrapassar as fronteiras do cosmos", com o astronauta e o CTA do WhatsApp.</span><span class="en">"Digital performance for you to go beyond the frontiers of the cosmos", with the astronaut and the WhatsApp CTA.</span></figcaption>
+          </figure>
+          <figure class="section-shot">
+            <div class="shot media-reveal"><img src="../assets/img/orbit-ads/desktop-servicos.jpg" alt="Seção de serviços com quatro cards" loading="lazy"></div>
+            <figcaption><span class="screen__n">02</span><strong><span class="pt">Serviços</span><span class="en">Services</span></strong><span class="pt">Cards lado a lado, fáceis de comparar.</span><span class="en">Side-by-side cards, easy to compare.</span></figcaption>
+          </figure>
+          <figure class="section-shot">
+            <div class="shot media-reveal"><img src="../assets/img/orbit-ads/desktop-sobre.jpg" alt="Seção Sobre nós com fotos da equipe" loading="lazy"></div>
+            <figcaption><span class="screen__n">03</span><strong><span class="pt">Sobre nós</span><span class="en">About us</span></strong><span class="pt">Foto da equipe para humanizar a agência.</span><span class="en">Team photos to humanise the agency.</span></figcaption>
+          </figure>
+          <figure class="section-shot">
+            <div class="shot media-reveal"><img src="../assets/img/orbit-ads/desktop-contato.jpg" alt="Formulário de contato" loading="lazy"></div>
+            <figcaption><span class="screen__n">04</span><strong><span class="pt">Contato</span><span class="en">Contact</span></strong><span class="pt">Formulário curto, só com o essencial.</span><span class="en">A short form with only the essentials.</span></figcaption>
+          </figure>
+          <figure class="section-shot">
+            <div class="shot media-reveal"><img src="../assets/img/orbit-ads/desktop-rodape.jpg" alt="Rodapé com redes sociais" loading="lazy"></div>
+            <figcaption><span class="screen__n">05</span><strong><span class="pt">Rodapé</span><span class="en">Footer</span></strong><span class="pt">Redes sociais em formas de planeta e o convite final: "Ultrapasse as fronteiras do Cosmos você também!"</span><span class="en">Planet-shaped social icons and the final invitation to go beyond the frontiers of the cosmos.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 MOBILE ============ -->
+    <section class="case-section" id="mobile">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>06</span> <span class="pt">Solução · Mobile</span><span class="en">Solution · Mobile</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">No celular, uma <em>rolagem contínua</em></span><span class="en">On mobile, one <em>continuous scroll</em></span></h2>
+          <p class="case-intro reveal-up"><span class="pt">As seções viram uma rolagem contínua, com os cards empilhados e o contato pelo WhatsApp sempre a um toque.</span>
+            <span class="en">Sections become one continuous scroll, with stacked cards and WhatsApp contact always one tap away.</span></p>
+        </header>
+      </div>
+
+      <div class="mobile-strip" tabindex="0" aria-label="Sequência de telas mobile">
+        <figure class="device media-reveal"><img src="../assets/img/orbit-ads/mobile-menu.jpg" alt="Menu mobile" loading="lazy"><figcaption>Menu</figcaption></figure>
+        <figure class="device media-reveal"><img src="../assets/img/orbit-ads/mobile-1.jpg" alt="Tela mobile 1: hero" loading="lazy"><figcaption>Hero</figcaption></figure>
+        <figure class="device media-reveal"><img src="../assets/img/orbit-ads/mobile-2.jpg" alt="Tela mobile 2: serviços" loading="lazy"><figcaption><span class="pt">Serviços</span><span class="en">Services</span></figcaption></figure>
+        <figure class="device media-reveal"><img src="../assets/img/orbit-ads/mobile-3.jpg" alt="Tela mobile 3: cards de serviço" loading="lazy"><figcaption><span class="pt">Cards empilhados</span><span class="en">Stacked cards</span></figcaption></figure>
+        <figure class="device media-reveal"><img src="../assets/img/orbit-ads/mobile-4.jpg" alt="Tela mobile 4" loading="lazy"><figcaption><span class="pt">Serviços</span><span class="en">Services</span></figcaption></figure>
+        <figure class="device media-reveal"><img src="../assets/img/orbit-ads/mobile-5.jpg" alt="Tela mobile 5: sobre nós" loading="lazy"><figcaption><span class="pt">Sobre nós</span><span class="en">About us</span></figcaption></figure>
+        <figure class="device media-reveal"><img src="../assets/img/orbit-ads/mobile-6.jpg" alt="Tela mobile 6" loading="lazy"><figcaption><span class="pt">Equipe</span><span class="en">Team</span></figcaption></figure>
+        <figure class="device media-reveal"><img src="../assets/img/orbit-ads/mobile-7.jpg" alt="Tela mobile 7: contato" loading="lazy"><figcaption><span class="pt">Contato</span><span class="en">Contact</span></figcaption></figure>
+        <figure class="device media-reveal"><img src="../assets/img/orbit-ads/mobile-8.jpg" alt="Tela mobile 8: rodapé" loading="lazy"><figcaption><span class="pt">Rodapé</span><span class="en">Footer</span></figcaption></figure>
+      </div>
+      <p class="container strip-hint" aria-hidden="true"><span class="pt">Arraste para o lado →</span><span class="en">Swipe sideways →</span></p>
+
+      <div class="container">
+        <div class="proto reveal-up">
+          <a href="https://www.figma.com/proto/r0hsUPFBedIna7v1GIRhp5?kind=proto&amp;node-id=130-57874&amp;page-id=1:41&amp;scaling=scale-down&amp;t=5AiPIlSggdEgqzhJ-1&amp;type=design&amp;viewport=869,659,0.08" target="_blank" rel="noopener" class="btn btn--primary magnetic">
+            <span class="pt">Ver protótipo navegável</span><span class="en">View clickable prototype</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 07 RESULTADOS ============ -->
+    <section class="case-section" id="resultados">
+      <div class="container">
+        <header class="case-head">
+          <p class="eyebrow reveal-up"><span>07</span> <span class="pt">Resultados e aprendizados</span><span class="en">Results and learnings</span></p>
+          <h2 class="case-h2 reveal-up"><span class="pt">Do zero a um site <em>publicado</em></span><span class="en">From zero to a <em>live</em> website</span></h2>
+        </header>
+
+        <div class="case-grid">
+          <div class="big-stats">
+            <div class="big-stat reveal-up"><span class="big-stat__num" data-count="1">0</span><p><span class="pt">mês do briefing ao site no ar</span><span class="en">month from brief to launch</span></p></div>
+          </div>
+          <div class="case-body">
+            <p class="lead-text reveal-up"><span class="pt">Em 1 mês, a Orbit Ads saiu do zero para um site publicado, com identidade própria e um caminho direto até o WhatsApp. O cliente aprovou o resultado e destacou as animações, que deram movimento e personalidade à marca.</span>
+              <span class="en">In 1 month, Orbit Ads went from nothing to a live website, with its own identity and a direct path to WhatsApp. The client approved the result and highlighted the animations, which gave the brand movement and personality.</span></p>
+          </div>
+        </div>
+
+        <div class="learnings">
+          <article class="learning reveal-up"><span class="learning__n">01</span><h3><span class="pt">Conceito forte vende a marca</span><span class="en">A strong concept sells the brand</span></h3>
+            <p><span class="pt">Partir do nome Orbit deu ao site uma história que o visitante entende em segundos.</span><span class="en">Starting from the name Orbit gave the website a story visitors grasp in seconds.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">02</span><h3><span class="pt">O canal certo encurta a conversão</span><span class="en">The right channel shortens conversion</span></h3>
+            <p><span class="pt">Para pequenos empresários, o WhatsApp funciona melhor que um formulário longo.</span><span class="en">For small business owners, WhatsApp works better than a long form.</span></p></article>
+          <article class="learning reveal-up"><span class="learning__n">03</span><h3><span class="pt">Fazer o design e a montagem</span><span class="en">Designing and building it myself</span></h3>
+            <p><span class="pt">Me fez desenhar pensando nos limites reais do WordPress, sem perder qualidade visual.</span><span class="en">Made me design within WordPress's real constraints, without losing visual quality.</span></p></article>
+        </div>
+
+        <div class="next-steps reveal-up">
+          <p class="info-card__label"><span class="pt">O que eu faria hoje</span><span class="en">What I would do today</span></p>
+          <p><span class="pt">Criaria um botão de WhatsApp fixo no mobile e mediria os cliques em cada CTA, para saber qual seção converte mais.</span>
+            <span class="en">Add a sticky WhatsApp button on mobile and track clicks on every CTA, to learn which section converts best.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMO PROJETO + CONTATO ============ -->
+    <a href="moveis-decoracao.html" class="next-project" data-cursor>
+      <div class="container">
+        <p class="eyebrow"><span class="pt">Próximo projeto</span><span class="en">Next project</span></p>
+        <p class="next-project__title">Móveis e Decoração
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+      </div>
+    </a>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal-up" data-i18n="contact.eyebrow">Contato</p>
+        <h2 class="contact__title">
+          <span class="line"><span class="split" data-i18n="contact.t1">Vamos criar</span></span>
+          <span class="line"><em class="split" data-i18n="contact.t2">algo juntos?</em></span>
+        </h2>
+        <div class="contact__links">
+          <a href="mailto:antunessbrunaa@gmail.com" class="contact__mail magnetic">antunessbrunaa@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bruna-antunes-27a93572/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span class="year">2026</span> Bruna Antunes</p>
+      <p data-i18n="footer.made">Desenhado com cuidado no Brasil</p>
+      <a href="#" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../js/brand.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
