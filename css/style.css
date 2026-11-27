@@ -576,3 +576,11 @@ html:not(.js) .loader { display: none; }
   .carousel__all { margin-left: 0; }
   .ccard__info { flex-direction: column; gap: 4px; }
 }
+
+/* ---------- "Reduzir movimento": versão suave, só com esmaecer ---------- */
+html.soft .soft-hide { opacity: 0; }
+html.soft .reveal-up, html.soft .media-reveal, html.soft .hero__title .line { transition: opacity .9s ease !important; }
+.loader.loader--soft.is-out { opacity: 0; transition: opacity .6s ease !important; }
+.loader--soft .loader__sign { transform: translateY(-6vh) scale(.5); }
+.loader--soft .loader__slogan { font-size: clamp(24px, 4.5vw, 56px); text-align: center; }
+@media (max-width: 699px) { .loader--soft .loader__sign { transform: translateY(-5vh) scale(.7); } }

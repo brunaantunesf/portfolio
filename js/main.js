@@ -246,13 +246,42 @@
     next();
   }
 
+  /* ---------- "Reduzir movimento" ligado: só esmaecer, sem deslizar nem dar zoom ---------- */
+  function softMotion() {
+    root.classList.add("soft");
+    var els = $$(".reveal-up, .media-reveal, .hero__title .line");
+    els.forEach(function (el) { el.classList.add("soft-hide"); });
+    var io = "IntersectionObserver" in window ? new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.remove("soft-hide"); io.unobserve(e.target); } });
+    }, { rootMargin: "0px 0px -8% 0px" }) : null;
+    function start() {
+      root.classList.remove("js");
+      if (io) els.forEach(function (el) { io.observe(el); });
+      else els.forEach(function (el) { el.classList.remove("soft-hide"); });
+      startRoles();
+    }
+    if (!loader) return start();
+    // home: assinatura pronta e o slogan inteiro de uma vez; demais páginas: só um instante
+    var slogan = $(".loader__slogan"), typed = $(".loader__typed"), dot = $(".loader__dot");
+    if (slogan && typed) {
+      var d = (window.I18N || {})[currentLang] || {};
+      typed.textContent = ["loader.w1", "loader.w2", "loader.w3"].map(function (k) { return d[k]; }).filter(Boolean).join(". ");
+      if (dot) dot.classList.add("is-on");
+    }
+    loader.classList.add("loader--soft");
+    setTimeout(function () {
+      loader.classList.add("is-out");
+      setTimeout(function () { loader.remove(); start(); }, 650);
+    }, slogan ? 1800 : 300);
+  }
+
   /* ---------- Sem animação: mostra tudo e encerra ---------- */
   var loader = $(".loader");
   if (!animate) {
     $$(".bar__fill").forEach(function (el) { el.style.setProperty("--v", el.getAttribute("data-value")); });
     $$("[data-count]").forEach(function (el) { el.textContent = el.getAttribute("data-count"); });
-    if (loader) loader.remove();
-    root.classList.remove("js");
+    if (reduceMotion) softMotion();
+    else { if (loader) loader.remove(); root.classList.remove("js"); }
     // assinatura já completa, sem animação (preferência de redução de movimento)
     if (window.BrandSign) window.BrandSign.ready().then(function () {
       $$('[data-brand-sign]').forEach(function (h) { if (h.isConnected && h.getClientRects().length) window.BrandSign.finish(window.BrandSign.mount(h)); });
