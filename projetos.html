@@ -86,6 +86,29 @@
       if (l === 'en') d.setAttribute('lang', 'en');
       d.classList.add('js');
     })();
+    // Diagnóstico: abra o site com ?diag no fim do endereço para ver por que as animações não rodam
+    if (/[?&]diag\b/.test(location.search)) {
+      window.__diagErr = [];
+      window.addEventListener('error', function (e) { window.__diagErr.push((e.message || 'erro') + ' @ ' + (e.filename || '').split('/').pop() + ':' + (e.lineno || '')); });
+      window.addEventListener('load', function () {
+        setTimeout(function () {
+          var mm = function (q) { return window.matchMedia(q).matches ? 'sim' : 'não'; };
+          var lines = [
+            'Reduzir movimento: ' + mm('(prefers-reduced-motion: reduce)'),
+            'GSAP carregou: ' + (window.gsap ? 'sim' : 'não'),
+            'ScrollTrigger: ' + (window.ScrollTrigger ? 'sim' : 'não'),
+            'Lenis: ' + (window.Lenis ? 'sim' : 'não'),
+            'Modo suave: ' + (document.documentElement.classList.contains('soft') ? 'sim' : 'não'),
+            'Erros: ' + (window.__diagErr.length ? window.__diagErr.join(' | ') : 'nenhum'),
+            'Navegador: ' + navigator.userAgent
+          ];
+          var box = document.createElement('pre');
+          box.style.cssText = 'position:fixed;left:8px;right:8px;bottom:8px;z-index:2147483647;margin:0;padding:12px;background:#fff;color:#111;font:12px/1.5 monospace;white-space:pre-wrap;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.4)';
+          box.textContent = lines.join('\n');
+          document.body.appendChild(box);
+        }, 4000);
+      });
+    }
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
