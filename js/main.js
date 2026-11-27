@@ -280,8 +280,8 @@
   if (!animate) {
     $$(".bar__fill").forEach(function (el) { el.style.setProperty("--v", el.getAttribute("data-value")); });
     $$("[data-count]").forEach(function (el) { el.textContent = el.getAttribute("data-count"); });
-    if (reduceMotion) softMotion();
-    else { if (loader) loader.remove(); root.classList.remove("js"); }
+    // "Reduzir movimento" ligado ou biblioteca de animação indisponível: versão suave (entrada + esmaecer + digitação)
+    softMotion();
     // assinatura já completa, sem animação (preferência de redução de movimento)
     if (window.BrandSign) window.BrandSign.ready().then(function () {
       $$('[data-brand-sign]').forEach(function (h) { if (h.isConnected && h.getClientRects().length) window.BrandSign.finish(window.BrandSign.mount(h)); });

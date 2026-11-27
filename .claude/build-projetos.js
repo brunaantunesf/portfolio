@@ -215,7 +215,7 @@ const headEnd = index.indexOf('<main id="conteudo">'), tailStart = index.indexOf
 let head = index.slice(0, headEnd), tail = index.slice(tailStart);
 head = head.replace(/<title>[^<]*<\/title>/, "<title>Projetos | Bruna Antunes</title>")
   .replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="Projetos de Bruna Antunes, Product Designer: produtos digitais, web e e-commerce e mídias digitais.">')
-  .replace(/<link rel="stylesheet" href="css\/style.css">/, '<link rel="stylesheet" href="css/style.css">\n  <link rel="stylesheet" href="css/projetos.css">')
+  .replace(/<link rel="stylesheet" href="css\/style\.css(\?v=[^"]*)?">/, (m, q) => m + '\n  <link rel="stylesheet" href="css/projetos.css' + (q || '') + '">')
   .replace(/<div class="loader loader--brand" aria-hidden="true">[\s\S]*?<\/div>/, '<div class="loader" aria-hidden="true">\n    <span class="loader__name" data-i18n="nav.work">Projetos</span>\n    <span class="loader__count">0</span>\n  </div>')
   .replace('<a href="projetos.html" class="nav__link" data-i18n="nav.work">', '<a href="projetos.html" class="nav__link" data-i18n="nav.work" aria-current="page">')
   .replace(/<a href="#" class="nav__link" data-i18n="nav.home" aria-current="page">/, '<a href="index.html" class="nav__link" data-i18n="nav.home">')
